@@ -1,0 +1,208 @@
+// The Holy Expansion - new studios and publishers (appear in new campaigns).
+// Same format as Extern/Text/DATA/Publisher.txt, plus:
+//  [PIC]@file.png      logo from content/icons/logos (added after the game's own logos)
+//  [GENRE]@key         an expansion genre as the studio's main genre
+//  [REAL NAME]name     the real company it is based on, used when real companies are switched on
+
+[ID]@devolved
+[NAME EN]Devolved Digital
+[NAME CH]退化数字
+[NAME CT]退化数字
+[REAL NAME]Devolver Digital
+[DATE]OCT 2009
+[PIC]@devolved.png
+[DEVELOPER]false
+[PUBLISHER]true
+[MARKET]78
+[SHARE]11
+[GENRE]5
+[SPEED]0
+[COMVAL]9000000
+[NOTFORSALE]false
+[COUNTRY]0
+
+[ID]@annapurple
+[NAME EN]Annapurple Interactive
+[NAME CH]安娜紫互动
+[NAME CT]安娜紫互动
+[REAL NAME]Annapurna Interactive
+[DATE]JUN 2016
+[PIC]@annapurple.png
+[DEVELOPER]false
+[PUBLISHER]true
+[MARKET]84
+[SHARE]12
+[GENRE]2
+[SPEED]0
+[COMVAL]11000000
+[NOTFORSALE]false
+[COUNTRY]0
+
+[ID]@rawfurry
+[NAME EN]Raw Furry
+[NAME CH]原生毛茸茸
+[NAME CT]原生毛茸茸
+[REAL NAME]Raw Fury
+[DATE]MAR 2015
+[PIC]@rawfurry.png
+[DEVELOPER]false
+[PUBLISHER]true
+[MARKET]72
+[SHARE]11
+[GENRE]@roguelike
+[SPEED]0
+[COMVAL]6000000
+[NOTFORSALE]false
+[COUNTRY]12
+
+[ID]@chortlefish
+[NAME EN]Chortlefish
+[NAME CH]咯咯鱼
+[NAME CT]咯咯鱼
+[REAL NAME]Chucklefish
+[DATE]MAY 2011
+[PIC]@chortlefish.png
+[DEVELOPER]true
+[PUBLISHER]true
+[MARKET]70
+[SHARE]10
+[GENRE]@cozy
+[SPEED]3
+[COMVAL]5500000
+[NOTFORSALE]false
+[COUNTRY]2
+
+[ID]@teenybuild
+[NAME EN]teenyBuild
+[NAME CH]迷你建造
+[NAME CT]迷你建造
+[REAL NAME]tinyBuild
+[DATE]SEP 2013
+[PIC]@teenybuild.png
+[DEVELOPER]true
+[PUBLISHER]true
+[MARKET]66
+[SHARE]9
+[GENRE]7
+[SPEED]6
+[COMVAL]7000000
+[NOTFORSALE]false
+[COUNTRY]18
+
+[ID]@hoodedpony
+[NAME EN]Hooded Pony
+[NAME CH]兜帽小马
+[NAME CT]兜帽小马
+[REAL NAME]Hooded Horse
+[DATE]FEB 2021
+[PIC]@hoodedpony.png
+[DEVELOPER]false
+[PUBLISHER]true
+[MARKET]80
+[SHARE]12
+[GENRE]4
+[SPEED]0
+[COMVAL]8000000
+[NOTFORSALE]false
+[COUNTRY]0
+
+[ID]@kraftor
+[NAME EN]Kraftor
+[NAME CH]克拉夫托
+[NAME CT]克拉夫托
+[REAL NAME]Krafton
+[DATE]MAR 2007
+[PIC]@kraftor.png
+[DEVELOPER]true
+[PUBLISHER]true
+[MARKET]86
+[SHARE]9
+[GENRE]14
+[SPEED]5
+[COMVAL]22000000
+[NOTFORSALE]false
+[COUNTRY]4
+
+[ID]@mihoyum
+[NAME EN]MiHoYum
+[NAME CH]米哈游味
+[NAME CT]米哈游味
+[REAL NAME]miHoYo
+[DATE]APR 2012
+[PIC]@mihoyum.png
+[DEVELOPER]true
+[PUBLISHER]true
+[MARKET]88
+[SHARE]10
+[GENRE]@gacha
+[SPEED]6
+[COMVAL]26000000
+[NOTFORSALE]false
+[COUNTRY]3
+
+[ID]@humblebungle
+[NAME EN]Humble Bungle
+[NAME CH]谦逊乌龙
+[NAME CT]谦逊乌龙
+[REAL NAME]Humble Games
+[DATE]JAN 2017
+[PIC]@humblebungle.png
+[DEVELOPER]false
+[PUBLISHER]true
+[MARKET]70
+[SHARE]10
+[GENRE]1
+[SPEED]0
+[COMVAL]6500000
+[NOTFORSALE]false
+[COUNTRY]0
+
+[ID]@keplar
+[NAME EN]Keplar Interactive
+[NAME CH]开普勒互动
+[NAME CT]开普勒互动
+[REAL NAME]Kepler Interactive
+[DATE]AUG 2019
+[PIC]@keplar.png
+[DEVELOPER]false
+[PUBLISHER]true
+[MARKET]76
+[SHARE]11
+[GENRE]5
+[SPEED]0
+[COMVAL]7500000
+[NOTFORSALE]false
+[COUNTRY]2
+
+[ID]@ashen
+[NAME EN]Ashen Bonfire
+[NAME CH]灰烬篝火
+[NAME CT]灰烬篝火
+[DATE]NOV 2013
+[PIC]@ashen.png
+[DEVELOPER]true
+[PUBLISHER]false
+[MARKET]90
+[SHARE]9
+[GENRE]@soulslike
+[SPEED]2
+[COMVAL]14000000
+[NOTFORSALE]false
+[COUNTRY]1
+
+[ID]@pocketpals
+[NAME EN]Pocket Pals Studio
+[NAME CH]口袋伙伴工作室
+[NAME CT]口袋伙伴工作室
+[DATE]JUL 2014
+[PIC]@pocketpals.png
+[DEVELOPER]true
+[PUBLISHER]true
+[MARKET]62
+[SHARE]8
+[GENRE]1
+[ONLYMOBILE]true
+[SPEED]8
+[COMVAL]4000000
+[NOTFORSALE]false
+[COUNTRY]15

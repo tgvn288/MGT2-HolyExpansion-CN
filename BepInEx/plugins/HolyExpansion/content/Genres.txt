@@ -1,0 +1,612 @@
+// The Holy Expansion - new genres.
+// Same format as Extern/Text/DATA/Genres.txt, with three differences:
+//  - [ID]@key gives the entry a symbolic id; the real number is assigned after the game's own genres.
+//  - <@key> references another expansion genre (in [GENRE COMB] and in the other content files).
+//  - [PIC]@file.png loads the icon from content/icons/genres.
+// Extra tags (removed before the game reads the file):
+//  [HOLY_THEMES]   ; separated English theme names this genre also fits (added to those themes).
+//  [HOLY_GOOD]     ; separated English gameplay feature names that suit this genre.
+//  [HOLY_BAD]      ; separated English gameplay feature names that do not suit it.
+// Missing languages fall back to English.
+
+[ID]@survival_horror
+[NAME EN]Survival Horror
+[NAME GE]Survival-Horror
+[NAME CH]生存恐怖
+[NAME CT]生存恐怖
+[DESC EN]Scarce ammo, locked doors and something breathing<br>in the dark. Players must survive, not win.
+[DESC GE]Knappe Munition, verschlossene Türen und etwas, das<br>im Dunkeln atmet. Spieler müssen überleben, nicht gewinnen.
+[DESC CH]稀缺的弹药、反锁的大门与黑暗中低沉的喘息。<br>玩家的目标不是取胜，而是活下去。
+[DESC CT]稀缺的彈藥、反鎖的大門與黑暗中低沉的喘息。<br>玩家的目標不是取勝，而是活下去。
+[DATE]FEB 1992
+[RES POINTS]1350
+[PRICE]160000
+[DEV COSTS]3000
+[PIC]@iconHorror.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]25
+[GRAPHIC]35
+[SOUND]30
+[CONTROL]10
+[GENRE COMB]<2><5><12><16><18>
+[FOCUS0]6
+[FOCUS1]5
+[FOCUS2]3
+[FOCUS3]6
+[FOCUS4]8
+[FOCUS5]6
+[FOCUS6]9
+[FOCUS7]6
+[ALIGN0]3
+[ALIGN1]9
+[ALIGN2]7
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]60
+[P_PHONE]50
+[P_ARCADE]30
+[HOLY_THEMES]Horror;Zombies;Ghosts;Vampires;Werewolves;Demons;Viruses;Graveyards;Curses;Mummies;Monster;Hospital;Skeletons;Witches;Hell;Bunker;Radioactivity;End Times;Apocalypse;Mutants;Cults;Time Loops
+[HOLY_GOOD]Dynamic Music;Voice Acting;Cut scenes;Check Points;Multiple Ends;Random Story Events
+[HOLY_BAD]Online Leaderboards;E-Sport Mode;Splitscreen Multiplayer
+
+[ID]@rhythm
+[NAME EN]Rhythm Game
+[NAME GE]Rhythmusspiel
+[NAME CH]音乐节奏
+[NAME CT]音樂節奏
+[DESC EN]Hit the notes right on the beat. Great music<br>is half the game.
+[DESC GE]Triff die Noten genau im Takt. Gute Musik<br>ist das halbe Spiel.
+[DESC CH]踩准节拍击中每一个音符。<br>出色的音乐就是这款游戏的半壁江山。
+[DESC CT]踩準節拍擊中每一個音符。<br>出色的音樂就是這款遊戲的半壁江山。
+[DATE]DEC 1996
+[RES POINTS]1450
+[PRICE]220000
+[DEV COSTS]3000
+[PIC]@iconRhythm.png
+[TGROUP]<KID><TEEN><ADULT><ALL>
+[GAMEPLAY]25
+[GRAPHIC]15
+[SOUND]45
+[CONTROL]15
+[GENRE COMB]<0><6><15><@cozy>
+[FOCUS0]3
+[FOCUS1]4
+[FOCUS2]8
+[FOCUS3]7
+[FOCUS4]2
+[FOCUS5]5
+[FOCUS6]6
+[FOCUS7]4
+[ALIGN0]8
+[ALIGN1]0
+[ALIGN2]6
+[P_PC]70
+[P_CONSOLE]100
+[P_HANDHELD]100
+[P_PHONE]100
+[P_ARCADE]100
+[HOLY_THEMES]Music;Singing;Dancing;Rockstars;Musical Instrument;Parties;Showbiz;Anime;Television;Fitness
+[HOLY_GOOD]Instrument Support;Dance pad support;Dynamic Music;Orchestral Soundtrack;Online Leaderboards;Local High Scores;Motion Camera Support
+[HOLY_BAD]Cut scenes;Side Quests;Character Progression
+
+[ID]@stealth
+[NAME EN]Stealth
+[NAME GE]Stealth
+[NAME CH]潜行暗杀
+[NAME CT]潛行暗殺
+[DESC EN]Stay in the shadows, avoid guards and finish<br>the mission without ever being seen.
+[DESC GE]Bleib im Schatten, weiche Wachen aus und erfülle<br>die Mission, ohne je gesehen zu werden.
+[DESC CH]隐匿于阴影之中，避开守卫视线，<br>在神不知鬼不觉中完成任务。
+[DESC CT]隱匿於陰影之中，避開守衛視線，<br>在神不知鬼不覺中完成任務。
+[DATE]JUL 1998
+[RES POINTS]1550
+[PRICE]260000
+[DEV COSTS]3000
+[PIC]@iconStealth.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]35
+[GRAPHIC]25
+[SOUND]25
+[CONTROL]15
+[GENRE COMB]<2><5><14><16><@survival_horror>
+[FOCUS0]6
+[FOCUS1]8
+[FOCUS2]3
+[FOCUS3]6
+[FOCUS4]6
+[FOCUS5]5
+[FOCUS6]9
+[FOCUS7]9
+[ALIGN0]2
+[ALIGN1]6
+[ALIGN2]8
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]70
+[P_PHONE]50
+[P_ARCADE]20
+[HOLY_THEMES]Ninjas;Espionage;Agents;Assassins;Thieves;Contract Killer;Special Forces;Samurai;Secret Society;Saboteurs;Heists;Megacorporations
+[HOLY_GOOD]Check Points;Secrets;Dynamic Level of Difficulty;Skill Trees;Multiple Ends;Quick Time Events
+[HOLY_BAD]Splitscreen Multiplayer;Lightgun Support;Dance pad support
+
+[ID]@roguelike
+[NAME EN]Roguelike
+[NAME GE]Roguelike
+[NAME CH]肉鸽地牢
+[NAME CT]肉鴿地牢
+[DESC EN]Randomly generated runs, permanent death and<br>"just one more try".
+[DESC GE]Zufällig erzeugte Durchläufe, permanenter Tod und<br>"nur noch ein Versuch".
+[DESC CH]随机生成的冒险流程、永久死亡惩罚，<br>以及让人欲罢不能的“再来最后一把”。
+[DESC CT]隨機生成的冒險流程、永久死亡懲罰，<br>以及讓人欲罷不能的「再來最後一把」。
+[DATE]AUG 1981
+[RES POINTS]750
+[PRICE]65000
+[DEV COSTS]3000
+[PIC]@iconRoguelike.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]55
+[GRAPHIC]10
+[SOUND]10
+[CONTROL]25
+[GENRE COMB]<3><5><6><4><@deckbuilder><@metroidvania>
+[FOCUS0]5
+[FOCUS1]9
+[FOCUS2]3
+[FOCUS3]8
+[FOCUS4]2
+[FOCUS5]4
+[FOCUS6]8
+[FOCUS7]4
+[ALIGN0]2
+[ALIGN1]5
+[ALIGN2]9
+[P_PC]100
+[P_CONSOLE]90
+[P_HANDHELD]100
+[P_PHONE]90
+[P_ARCADE]30
+[HOLY_THEMES]Dungeons;Fantasy;Wizards;Skeletons;Goblins;Labyrinth;Space;Spaceships;Demons;Hell;Gods;Curses;Treasure;Time Loops;Asteroids
+[HOLY_GOOD]Procedurally Created Game World;Character Progression;Skill Trees;Online Leaderboards;Secrets;New Game Plus
+[HOLY_BAD]Save Games;Cut scenes;Interactive Story;Check Points
+
+[ID]@metroidvania
+[NAME EN]Metroidvania
+[NAME GE]Metroidvania
+[NAME CH]类银河恶魔城
+[NAME CT]類銀河惡魔城
+[DESC EN]One big interconnected world. New abilities<br>open old paths.
+[DESC GE]Eine große zusammenhängende Welt. Neue Fähigkeiten<br>öffnen alte Wege.
+[DESC CH]庞大而环环相扣的立体地图，<br>习得新能力即可解锁曾经无法抵达的捷径。
+[DESC CT]龐大而環環相扣的立體地圖，<br>習得新能力即可解鎖曾經無法抵達的捷徑。
+[DATE]AUG 1986
+[RES POINTS]1000
+[PRICE]90000
+[DEV COSTS]3000
+[PIC]@iconMetroidvania.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]35
+[GRAPHIC]25
+[SOUND]15
+[CONTROL]25
+[GENRE COMB]<5><6><2><@roguelike><@soulslike>
+[FOCUS0]7
+[FOCUS1]7
+[FOCUS2]4
+[FOCUS3]6
+[FOCUS4]5
+[FOCUS5]5
+[FOCUS6]10
+[FOCUS7]4
+[ALIGN0]3
+[ALIGN1]5
+[ALIGN2]7
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]100
+[P_PHONE]60
+[P_ARCADE]30
+[HOLY_THEMES]Space;Aliens;Castles;Vampires;Robots;Cyborgs;Ancient;Atlantis;Planets;Mecha;Underwater Cities;Space Stations
+[HOLY_GOOD]Secrets;Character Progression;Skill Trees;Check Points;Easter Eggs;Save Games
+[HOLY_BAD]Online Multiplayer;Splitscreen Multiplayer;Procedurally Created Game World
+
+[ID]@tower_defense
+[NAME EN]Tower Defense
+[NAME GE]Tower Defense
+[NAME CH]塔防策略
+[NAME CT]塔防策略
+[DESC EN]Build towers along the path and stop<br>wave after wave of enemies.
+[DESC GE]Baue Türme entlang des Weges und stoppe<br>Welle um Welle von Gegnern.
+[DESC CH]沿路线部署防御塔，<br>阻挡如潮水般涌来的一波波敌人。
+[DESC CT]沿路線部署防禦塔，<br>阻擋如潮水般湧來的一波波敵人。
+[DATE]FEB 2007
+[RES POINTS]1650
+[PRICE]290000
+[DEV COSTS]3000
+[PIC]@iconTowerDefense.png
+[TGROUP]<KID><TEEN><ADULT><OLD><ALL>
+[GAMEPLAY]55
+[GRAPHIC]20
+[SOUND]10
+[CONTROL]15
+[GENRE COMB]<4><13><11><1><@auto_battler>
+[FOCUS0]4
+[FOCUS1]7
+[FOCUS2]8
+[FOCUS3]5
+[FOCUS4]2
+[FOCUS5]3
+[FOCUS6]8
+[FOCUS7]6
+[ALIGN0]8
+[ALIGN1]3
+[ALIGN2]6
+[P_PC]100
+[P_CONSOLE]60
+[P_HANDHELD]90
+[P_PHONE]100
+[P_ARCADE]20
+[HOLY_THEMES]Castles;Orcs;Goblins;Fantasy;Aliens;Zombies;Robots;Plants;Insects;Military;Kaiju;Knights;Dwarfs
+[HOLY_GOOD]Character Progression;Online Leaderboards;Skill Trees;Achievements;Sandbox Mode
+[HOLY_BAD]Voice Acting;Interactive Story;Cut scenes
+
+[ID]@moba
+[NAME EN]MOBA
+[NAME GE]MOBA
+[NAME CH]MOBA 竞技
+[NAME CT]MOBA 競技
+[DESC EN]Two teams, three lanes, one base to destroy.<br>Easy to learn, impossible to master.
+[DESC GE]Zwei Teams, drei Lanes, eine Basis zum Zerstören.<br>Leicht zu lernen, unmöglich zu meistern.
+[DESC CH]两支队伍、三条兵线、一座待摧毁的基地。<br>易于上手，难于精通。
+[DESC CT]兩支隊伍、三條兵線、一座待摧毀的基地。<br>易於上手，難於精通。
+[DATE]JUL 2009
+[RES POINTS]1750
+[PRICE]320000
+[DEV COSTS]3000
+[PIC]@iconMoba.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]45
+[GRAPHIC]20
+[SOUND]10
+[CONTROL]25
+[GENRE COMB]<13><5><3><@hero_shooter><@auto_battler>
+[FOCUS0]5
+[FOCUS1]10
+[FOCUS2]2
+[FOCUS3]5
+[FOCUS4]2
+[FOCUS5]8
+[FOCUS6]8
+[FOCUS7]2
+[ALIGN0]1
+[ALIGN1]6
+[ALIGN2]9
+[P_PC]100
+[P_CONSOLE]50
+[P_HANDHELD]30
+[P_PHONE]80
+[P_ARCADE]10
+[HOLY_THEMES]Fantasy;Wizards;Orcs;Elves;Dragons;Gods;Demons;Robots;Esports;Mythology;Greek Mythology;Superheroes;Mecha
+[HOLY_GOOD]Online Multiplayer;Multiplayer Matchmaker;E-Sport Mode;Voice Over IP;Online Leaderboards;See Replay Function;Streaming Platform Integration
+[HOLY_BAD]Save Games;Interactive Story;Cut scenes;Multiple Ends;Pause Function
+
+[ID]@soulslike
+[NAME EN]Soulslike
+[NAME GE]Soulslike
+[NAME CH]类魂动作
+[NAME CT]類魂動作
+[DESC EN]Brutal bosses, cryptic worlds and a bonfire<br>that feels like home. Every death teaches.
+[DESC GE]Brutale Bosse, rätselhafte Welten und ein Lagerfeuer,<br>das sich wie Zuhause anfühlt. Jeder Tod lehrt.
+[DESC CH]残酷的 Boss、晦涩的世界观与如归宿般的篝火。<br>每一次死亡都是最好的老师。
+[DESC CT]殘酷的 Boss、晦澀的世界觀與如歸宿般的篝火。<br>每一次死亡都是最好的老師。
+[DATE]OCT 2011
+[RES POINTS]1850
+[PRICE]350000
+[DEV COSTS]3000
+[PIC]@iconSoulslike.png
+[TGROUP]<ADULT>
+[GAMEPLAY]40
+[GRAPHIC]30
+[SOUND]15
+[CONTROL]15
+[GENRE COMB]<3><5><16><@metroidvania><@roguelike>
+[FOCUS0]8
+[FOCUS1]9
+[FOCUS2]1
+[FOCUS3]6
+[FOCUS4]4
+[FOCUS5]7
+[FOCUS6]10
+[FOCUS7]5
+[ALIGN0]0
+[ALIGN1]8
+[ALIGN2]10
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]50
+[P_PHONE]20
+[P_ARCADE]10
+[HOLY_THEMES]Middle Ages;Knights;Dragons;Demons;Castles;Curses;Gods;Undead;Skeletons;Samurai;Fantasy;Hell;Barbarians;Witches;Ancient;Cults
+[HOLY_GOOD]Character Progression;Skill Trees;Secrets;New Game Plus;Online Multiplayer;Check Points
+[HOLY_BAD]Dynamic Level of Difficulty;Tutorial;Pause Function;Cheat Codes
+
+[ID]@battle_royale
+[NAME EN]Battle Royale
+[NAME GE]Battle Royale
+[NAME CH]大逃杀
+[NAME CT]大逃殺
+[DESC EN]One hundred players drop in, one walks out.<br>The zone keeps shrinking.
+[DESC GE]Hundert Spieler springen ab, einer gewinnt.<br>Die Zone wird immer kleiner.
+[DESC CH]百人空降战场，唯有一人笑到最后。<br>安全区正在不断缩小。
+[DESC CT]百人空降戰場，唯有一人笑到最後。<br>安全區正在不斷縮小。
+[DATE]MAR 2017
+[RES POINTS]2100
+[PRICE]420000
+[DEV COSTS]3000
+[PIC]@iconBattleRoyale.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]40
+[GRAPHIC]30
+[SOUND]10
+[CONTROL]20
+[GENRE COMB]<14><16><18><5><@hero_shooter><@extraction>
+[FOCUS0]4
+[FOCUS1]6
+[FOCUS2]5
+[FOCUS3]7
+[FOCUS4]1
+[FOCUS5]6
+[FOCUS6]9
+[FOCUS7]2
+[ALIGN0]4
+[ALIGN1]7
+[ALIGN2]7
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]60
+[P_PHONE]100
+[P_ARCADE]10
+[HOLY_THEMES]Military;Islands;Survivalism;Special Forces;Mercenary;Apocalypse;End Times;Zombies;Esports;Cities;Desert;Jungle;Superheroes
+[HOLY_GOOD]Online Multiplayer;Multiplayer Matchmaker;Voice Over IP;E-Sport Mode;Streaming Platform Integration;Character Customization;Dynamic & Destructible World
+[HOLY_BAD]Save Games;Interactive Story;Pause Function;Cut scenes;Splitscreen Multiplayer
+
+[ID]@deckbuilder
+[NAME EN]Deckbuilder
+[NAME GE]Deckbuilder
+[NAME CH]卡牌构筑
+[NAME CT]卡牌構築
+[DESC EN]Draft cards, build a deck and break the game<br>with the perfect combo.
+[DESC GE]Sammle Karten, baue ein Deck und knacke das Spiel<br>mit der perfekten Kombo.
+[DESC CH]招募卡牌、构筑牌组，<br>用逆天连招打出破局奇效。
+[DESC CT]招募卡牌、構築牌組，<br>用逆天連招打出破局奇效。
+[DATE]NOV 2017
+[RES POINTS]2150
+[PRICE]420000
+[DEV COSTS]3000
+[PIC]@iconDeckbuilder.png
+[TGROUP]<TEEN><ADULT><OLD>
+[GAMEPLAY]60
+[GRAPHIC]20
+[SOUND]10
+[CONTROL]10
+[GENRE COMB]<1><3><4><@roguelike><@auto_battler>
+[FOCUS0]5
+[FOCUS1]10
+[FOCUS2]5
+[FOCUS3]8
+[FOCUS4]2
+[FOCUS5]5
+[FOCUS6]3
+[FOCUS7]4
+[ALIGN0]4
+[ALIGN1]3
+[ALIGN2]7
+[P_PC]100
+[P_CONSOLE]70
+[P_HANDHELD]100
+[P_PHONE]100
+[P_ARCADE]5
+[HOLY_THEMES]Playing Cards;Deck Building;Wizards;Fantasy;Magic;Dungeons;Demons;Gambling;Casinos;Witches;Curses;Time Loops
+[HOLY_GOOD]Character Progression;Online Leaderboards;Achievements;New Game Plus;Procedurally Created Game World
+[HOLY_BAD]Voice Acting;Physics;Lightgun Support;Splitscreen Multiplayer
+
+[ID]@cozy
+[NAME EN]Cozy Life Sim
+[NAME GE]Gemütliche Lebenssimulation
+[NAME CH]温馨种田生活
+[NAME CT]溫馨種田生活
+[DESC EN]Farm, fish, decorate and make friends in a<br>small town. No pressure, just vibes.
+[DESC GE]Farmen, angeln, einrichten und Freunde finden in<br>einer kleinen Stadt. Kein Druck, nur gute Laune.
+[DESC CH]在宁静小镇种田、钓鱼、装点小屋、结交邻里。<br>毫无压力，只留治愈氛围。
+[DESC CT]在寧靜小鎮種田、釣魚、裝點小屋、結交鄰里。<br>毫無壓力，只留療癒氛圍。
+[DATE]FEB 2016
+[RES POINTS]2000
+[PRICE]380000
+[DEV COSTS]3000
+[PIC]@iconCozy.png
+[TGROUP]<KID><TEEN><ADULT><OLD><ALL>
+[GAMEPLAY]45
+[GRAPHIC]25
+[SOUND]20
+[CONTROL]10
+[GENRE COMB]<7><9><11><15><@rhythm>
+[FOCUS0]9
+[FOCUS1]6
+[FOCUS2]9
+[FOCUS3]4
+[FOCUS4]5
+[FOCUS5]7
+[FOCUS6]5
+[FOCUS7]5
+[ALIGN0]9
+[ALIGN1]0
+[ALIGN2]1
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]100
+[P_PHONE]90
+[P_ARCADE]5
+[HOLY_THEMES]Agriculture;Villages;Fishing;Animals;Pets;Cats;Dogs;Cooking;Plants;Islands;Everyday Life;Nature;Romance;Dating;Crafting;Fairies;Witches;Restaurants;Hotels;Vacation;Sheep;Chickens;Horses
+[HOLY_GOOD]Day-Night Cycle;Weather Effects;Character Customization;Sandbox Mode;Repeatable Quests;Side Quests;Save Games;Photo Mode
+[HOLY_BAD]E-Sport Mode;Online Leaderboards;Morale Mechanics;Quick Time Events
+
+[ID]@gacha
+[NAME EN]Gacha RPG
+[NAME GE]Gacha-RPG
+[NAME CH]抽卡 RPG
+[NAME CT]抽卡 RPG
+[DESC EN]Collect heroes from a lucky draw and build the<br>perfect team. Players keep coming back - and paying.
+[DESC GE]Sammle Helden per Glücksziehung und stelle das<br>perfekte Team zusammen. Spieler kommen wieder - und zahlen.
+[DESC CH]通过抽卡收集心仪角色并组建梦幻阵容。<br>让玩家流连忘返——并心甘情愿氪金。
+[DESC CT]透過抽卡收集心儀角色並組建夢幻陣容。<br>讓玩家流連忘返——並心甘情願課金。
+[DATE]FEB 2012
+[RES POINTS]1900
+[PRICE]360000
+[DEV COSTS]3000
+[PIC]@iconGacha.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]35
+[GRAPHIC]40
+[SOUND]15
+[CONTROL]10
+[GENRE COMB]<3><4><15><@deckbuilder><@auto_battler>
+[FOCUS0]8
+[FOCUS1]6
+[FOCUS2]8
+[FOCUS3]3
+[FOCUS4]6
+[FOCUS5]10
+[FOCUS6]4
+[FOCUS7]6
+[ALIGN0]7
+[ALIGN1]4
+[ALIGN2]4
+[P_PC]60
+[P_CONSOLE]50
+[P_HANDHELD]70
+[P_PHONE]100
+[P_ARCADE]5
+[HOLY_THEMES]Anime;Fantasy;Magic;Gods;Wizards;Dragons;Knights;Samurai;Mecha;Fairies;School;Greek Mythology;Angels;Demons
+[HOLY_GOOD]In-App Purchases;Character Progression;Character Customization;Repeatable Quests;Social Media Integration;Cloud Service
+[HOLY_BAD]Save Games;Pause Function;Cheat Codes;Splitscreen Multiplayer
+
+[ID]@extraction
+[NAME EN]Extraction Shooter
+[NAME GE]Extraction-Shooter
+[NAME CH]撤离射击
+[NAME CT]撤離射擊
+[DESC EN]Grab the loot, survive the raid and make it to<br>the exit. Die, and you lose everything.
+[DESC GE]Schnapp dir die Beute, überlebe den Raid und erreiche<br>den Ausgang. Stirb, und alles ist weg.
+[DESC CH]搜刮高价值物资、杀出重围抵达撤离点。<br>一旦阵亡，满身装备将化为乌有。
+[DESC CT]搜刮高價值物資、殺出重圍抵達撤離點。<br>一旦陣亡，滿身裝備將化為烏有。
+[DATE]MAY 2022
+[RES POINTS]2400
+[PRICE]500000
+[DEV COSTS]3000
+[PIC]@iconExtraction.png
+[TGROUP]<ADULT>
+[GAMEPLAY]40
+[GRAPHIC]30
+[SOUND]20
+[CONTROL]10
+[GENRE COMB]<14><16><18><@battle_royale><@survival_horror>
+[FOCUS0]6
+[FOCUS1]9
+[FOCUS2]1
+[FOCUS3]7
+[FOCUS4]2
+[FOCUS5]5
+[FOCUS6]9
+[FOCUS7]6
+[ALIGN0]0
+[ALIGN1]8
+[ALIGN2]10
+[P_PC]100
+[P_CONSOLE]80
+[P_HANDHELD]30
+[P_PHONE]30
+[P_ARCADE]5
+[HOLY_THEMES]Military;Mercenary;Special Forces;Bunker;Radioactivity;Apocalypse;End Times;Space Stations;Megacorporations;Heists;Survivalism;Treasure Hunters
+[HOLY_GOOD]Online Multiplayer;Multiplayer Matchmaker;Voice Over IP;Character Progression;Dynamic & Destructible World;Weather Effects
+[HOLY_BAD]Save Games;Pause Function;Splitscreen Multiplayer;Interactive Story
+
+[ID]@auto_battler
+[NAME EN]Auto Battler
+[NAME GE]Auto-Battler
+[NAME CH]自走棋
+[NAME CT]自走棋
+[DESC EN]Draft units, place them on the board and watch<br>them fight. Strategy without the clicking.
+[DESC GE]Wähle Einheiten, platziere sie auf dem Brett und sieh<br>ihnen beim Kämpfen zu. Strategie ohne Klickstress.
+[DESC CH]招募棋子、排兵布阵，看它们在棋盘上自动厮杀。<br>无需手速的纯粹策略博弈。
+[DESC CT]招募棋子、排兵布陣，看它們在棋盤上自動廝殺。<br>無需手速的純粹策略博弈。
+[DATE]JAN 2019
+[RES POINTS]2250
+[PRICE]450000
+[DEV COSTS]3000
+[PIC]@iconAutoBattler.png
+[TGROUP]<TEEN><ADULT><OLD>
+[GAMEPLAY]60
+[GRAPHIC]20
+[SOUND]10
+[CONTROL]10
+[GENRE COMB]<4><13><@moba><@deckbuilder><@tower_defense>
+[FOCUS0]4
+[FOCUS1]9
+[FOCUS2]6
+[FOCUS3]7
+[FOCUS4]1
+[FOCUS5]7
+[FOCUS6]3
+[FOCUS7]2
+[ALIGN0]5
+[ALIGN1]4
+[ALIGN2]6
+[P_PC]100
+[P_CONSOLE]50
+[P_HANDHELD]80
+[P_PHONE]100
+[P_ARCADE]5
+[HOLY_THEMES]Chess;Fantasy;Robots;Mecha;Esports;Gods;Animals;Knights;Wizards;Machines
+[HOLY_GOOD]Online Multiplayer;Multiplayer Matchmaker;Online Leaderboards;E-Sport Mode;Streaming Platform Integration
+[HOLY_BAD]Interactive Story;Cut scenes;Voice Acting
+
+[ID]@hero_shooter
+[NAME EN]Hero Shooter
+[NAME GE]Hero-Shooter
+[NAME CH]英雄射击
+[NAME CT]英雄射擊
+[DESC EN]Colorful heroes with unique abilities fight in<br>small teams. Pick your main.
+[DESC GE]Bunte Helden mit einzigartigen Fähigkeiten kämpfen in<br>kleinen Teams. Wähle deinen Main.
+[DESC CH]各具专属技能的个性英雄展开小队团战。<br>选出你的本命英雄吧。
+[DESC CT]各具專屬技能的個性英雄展開小隊團戰。<br>選出你的本命英雄吧。
+[DATE]MAY 2016
+[RES POINTS]2050
+[PRICE]400000
+[DEV COSTS]3000
+[PIC]@iconHeroShooter.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]40
+[GRAPHIC]30
+[SOUND]10
+[CONTROL]20
+[GENRE COMB]<14><16><5><@moba><@battle_royale>
+[FOCUS0]4
+[FOCUS1]8
+[FOCUS2]5
+[FOCUS3]7
+[FOCUS4]3
+[FOCUS5]10
+[FOCUS6]8
+[FOCUS7]3
+[ALIGN0]4
+[ALIGN1]5
+[ALIGN2]7
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]40
+[P_PHONE]50
+[P_ARCADE]10
+[HOLY_THEMES]Superheroes;Super Villains;Robots;Cyborgs;Androids;Esports;Mecha;Aliens;Cities;Mutants;Space
+[HOLY_GOOD]Online Multiplayer;Multiplayer Matchmaker;E-Sport Mode;Voice Over IP;See Replay Function;Character Customization;Online Leaderboards
+[HOLY_BAD]Save Games;Interactive Story;Pause Function;Splitscreen Multiplayer
+
+[EOF]

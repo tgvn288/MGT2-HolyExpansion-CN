@@ -1,0 +1,9 @@
+# Runtime caches & logs
+BepInEx/plugins/HolyExpansion/cache/
+BepInEx/LogOutput.log
+*.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini

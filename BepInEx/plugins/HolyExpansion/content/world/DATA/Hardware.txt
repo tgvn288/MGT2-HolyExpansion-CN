@@ -1,0 +1,4379 @@
+﻿////							 			HARDWARE		 								////
+// Parameters:                                                                                //
+//                                                                         					  //
+// [ID]int 					= The ID of the object.                                   		  //
+// [TYP]int					= The type of the hardware.                                       //
+// 							  	0 = CPU                                                       //
+//							  	1 = GPU                                                       //
+//							  	2 = RAM                                                       //
+//							  	3 = Storage                                                   //
+//							  	4 = Sound Chip                                                //
+//							  	5 = Vents                                                     //
+//							  	6 = ROM                                                       //
+//							  	7 = Controller                                                //
+//							  	8 = Case                                                      //
+// [NAME (LANG)]string 		= The name of the hardware in the respective language.     		  //
+// [DATE](MONTH) (YEAR) 	= The date when the hardware is available.     			  		  //
+// [RES POINTS]int			= Required research points.										  //
+// [PRICE]int				= How much the hardware costs.                 			  		  //
+// [DEV COSTS]int			= The development costs of the hardware.       			  		  //
+// [TECHLEVEL]int			= The tech level of the hardware.                                 //
+// [ONLY_STATIONARY]		= For stationary consoles only.                                   //
+// [ONLY_HANDHELD]			= For handheld consoles only.                                     //
+//                                                                                    		  //
+////////////////////////////////////////////////////////////////////////////////////////////////
+
+[ID]0
+[TYP]0
+[NAME EN]MGH T-1 CPU
+[NAME GE]1 Mhz CPU
+[NAME TU]1 Mhz İşlemci
+[NAME ES]CPU de 1 Mhz
+[NAME PB]CPU de 1 Mhz
+[NAME JA]1 Mhz CPU
+[NAME CH]1 Mhz 处理器
+[NAME CT]1 Mhz 處理器
+[NAME IT]CPU 1 Mhz
+[NAME FR]CPU 1 Mhz
+[NAME PL]Procesor 1 Mhz
+[NAME UA]Процесор 1 МГц
+[NAME CZ]1 Mhz procesor
+[NAME TH]ซีพียู 1 Mhz
+[NAME RU]1 Mhz CPU
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]0
+[DEV COSTS]400000
+[TECHLEVEL]1
+
+[ID]1
+[TYP]0
+[NAME EN]Zilog Z80
+[NAME GE]Zilog Z80
+[NAME TU]Zilog Z80
+[NAME ES]Zilog Z80
+[NAME PB]Zilog Z80
+[NAME JA]Zilog Z80
+[NAME CH]Zilog Z80
+[NAME CT]Zilog Z80
+[NAME IT]Zilog Z80
+[NAME FR]Zilog Z80
+[NAME PL]Zilog Z80
+[NAME UA]Zilog Z80
+[NAME CZ]Zilog Z80
+[NAME TH]Zilog Z80
+[NAME RU]Zilog Z80
+[DATE]JUL 1976
+[RES POINTS]294
+[PRICE]250000
+[DEV COSTS]400000
+[TECHLEVEL]1
+
+[ID]2
+[TYP]0
+[NAME EN]Intel 8086
+[NAME GE]Intel 8086
+[NAME TU]Intel 8086
+[NAME ES]Intel 8086
+[NAME PB]Intel 8086
+[NAME JA]Intel 8086
+[NAME CH]Intel 8086
+[NAME CT]Intel 8086
+[NAME IT]Intel 8086
+[NAME FR]Intel 8086
+[NAME PL]Intel 8086
+[NAME UA]Intel 8086
+[NAME CZ]Intel 8086
+[NAME TH]Intel 8086
+[NAME RU]Intel 8086
+[DATE]JUN 1978
+[RES POINTS]588
+[PRICE]300000
+[DEV COSTS]600000
+[TECHLEVEL]2
+
+[ID]3
+[TYP]0
+[NAME EN]Intel 80386
+[NAME GE]Intel 80386
+[NAME TU]Intel 80386
+[NAME ES]Intel 80386
+[NAME PB]Intel 80386
+[NAME JA]Intel 80386
+[NAME CH]Intel 80386
+[NAME CT]Intel 80386
+[NAME IT]Intel 80386
+[NAME FR]Intel 80386
+[NAME PL]Intel 80386
+[NAME UA]Intel 80386
+[NAME CZ]Intel 80386
+[NAME TH]Intel 80386
+[NAME RU]Intel 80386
+[DATE]OCT 1985
+[RES POINTS]882
+[PRICE]400000
+[DEV COSTS]800000
+[TECHLEVEL]3
+
+[ID]4
+[TYP]0
+[NAME EN]Intel Pentium
+[NAME GE]Intel Pentium
+[NAME TU]Intel Pentium
+[NAME ES]Intel Pentium
+[NAME PB]Intel Pentium
+[NAME JA]Intel Pentium
+[NAME CH]Intel 奔腾
+[NAME CT]Intel 奔騰
+[NAME IT]Intel Pentium
+[NAME FR]Intel Pentium
+[NAME PL]Intel Pentium
+[NAME UA]Intel Pentium
+[NAME CZ]Intel Pentium
+[NAME TH]Intel เพนเทียม
+[NAME RU]Intel Pentium
+[DATE]MAR 1993
+[RES POINTS]1176
+[PRICE]500000
+[DEV COSTS]1200000
+[TECHLEVEL]4
+
+[ID]5
+[TYP]0
+[NAME EN]Intel Pentium III
+[NAME GE]Intel Pentium III
+[NAME TU]Intel Pentium III
+[NAME ES]Intel Pentium III
+[NAME PB]Intel Pentium III
+[NAME JA]Intel Pentium III
+[NAME CH]Intel 奔腾 III
+[NAME CT]Intel 奔騰 III
+[NAME IT]Intel Pentium III
+[NAME FR]Intel Pentium III
+[NAME PL]Intel Pentium III
+[NAME UA]Intel Pentium III
+[NAME CZ]Intel Pentium III
+[NAME TH]Intel เพนเทียม III
+[NAME RU]Intel Pentium III
+[DATE]FEB 1999
+[RES POINTS]1470
+[PRICE]600000
+[DEV COSTS]1400000
+[TECHLEVEL]5
+
+[ID]6
+[TYP]0
+[NAME EN]AMD Athlon 64
+[NAME GE]AMD Athlon 64
+[NAME TU]AMD Athlon 64
+[NAME ES]AMD Athlon 64
+[NAME PB]AMD Athlon 64
+[NAME JA]AMD Athlon 64
+[NAME CH]AMD Athlon 64
+[NAME CT]AMD Athlon 64
+[NAME IT]AMD Athlon 64
+[NAME FR]AMD Athlon 64
+[NAME PL]AMD Athlon 64
+[NAME UA]AMD Athlon 64
+[NAME CZ]AMD Athlon 64
+[NAME TH]AMD Athlon 64
+[NAME RU]AMD Athlon 64
+[DATE]SEP 2003
+[RES POINTS]1764
+[PRICE]700000
+[DEV COSTS]1600000
+[TECHLEVEL]6
+
+[ID]7
+[TYP]0
+[NAME EN]Intel Core 2 Duo
+[NAME GE]Intel Core 2 Duo
+[NAME TU]Intel Core 2 Duo
+[NAME ES]Intel Core 2 Duo
+[NAME PB]Intel Core 2 Duo
+[NAME JA]Intel Core 2 Duo
+[NAME CH]Intel 酷睿 2 双核
+[NAME CT]Intel 酷睿 2 雙核
+[NAME IT]Intel Core 2 Duo
+[NAME FR]Intel Core 2 Duo
+[NAME PL]Intel Core 2 Duo
+[NAME UA]Intel Core 2 Duo
+[NAME CZ]Intel Core 2 Duo
+[NAME TH]Intel Core 2 Duo
+[NAME RU]Intel Core 2 Duo
+[DATE]JUL 2006
+[RES POINTS]2058
+[PRICE]800000
+[DEV COSTS]1800000
+[TECHLEVEL]6
+
+[ID]8
+[TYP]0
+[NAME EN]Intel Core i7
+[NAME GE]Intel Core i7
+[NAME TU]Intel Core i7
+[NAME ES]Intel Core i7
+[NAME PB]Intel Core i7
+[NAME JA]Intel Core i7
+[NAME CH]Intel 酷睿 i7
+[NAME CT]Intel 酷睿 i7
+[NAME IT]Intel Core i7
+[NAME FR]Intel Core i7
+[NAME PL]Intel Core i7
+[NAME UA]Intel Core i7
+[NAME CZ]Intel Core i7
+[NAME TH]Intel Core i7
+[NAME RU]Intel Core i7
+[DATE]NOV 2008
+[RES POINTS]2352
+[PRICE]900000
+[DEV COSTS]2000000
+[TECHLEVEL]7
+
+[ID]9
+[TYP]0
+[NAME EN]Intel Core i7-4790K
+[NAME GE]Intel Core i7-4790K
+[NAME TU]Intel Core i7-4790K
+[NAME ES]Intel Core i7-4790K
+[NAME PB]Intel Core i7-4790K
+[NAME JA]Intel Core i7-4790K
+[NAME CH]Intel 酷睿 i7-4790K
+[NAME CT]Intel 酷睿 i7-4790K
+[NAME IT]Intel Core i7-4790K
+[NAME FR]Intel Core i7-4790K
+[NAME PL]Intel Core i7-4790K
+[NAME UA]Intel Core i7-4790K
+[NAME CZ]Intel Core i7-4790K
+[NAME TH]Intel Core i7-4790K
+[NAME RU]Intel Core i7-4790K
+[DATE]JUN 2014
+[RES POINTS]2646
+[PRICE]1000000
+[DEV COSTS]2200000
+[TECHLEVEL]7
+
+[ID]10
+[TYP]0
+[NAME EN]AMD Ryzen 7 3700X
+[NAME GE]AMD Ryzen 7 3700X
+[NAME TU]AMD Ryzen 7 3700X
+[NAME ES]AMD Ryzen 7 3700X
+[NAME PB]AMD Ryzen 7 3700X
+[NAME JA]AMD Ryzen 7 3700X
+[NAME CH]AMD Ryzen 7 3700X
+[NAME CT]AMD Ryzen 7 3700X
+[NAME IT]AMD Ryzen 7 3700X
+[NAME FR]AMD Ryzen 7 3700X
+[NAME PL]AMD Ryzen 7 3700X
+[NAME UA]AMD Ryzen 7 3700X
+[NAME CZ]AMD Ryzen 7 3700X
+[NAME TH]AMD Ryzen 7 3700X
+[NAME RU]AMD Ryzen 7 3700X
+[DATE]JUL 2019
+[RES POINTS]2940
+[PRICE]329000
+[DEV COSTS]2400000
+[TECHLEVEL]8
+
+[ID]11
+[TYP]0
+[NAME EN]Apple M1
+[NAME GE]Apple M1
+[NAME TU]Apple M1
+[NAME ES]Apple M1
+[NAME PB]Apple M1
+[NAME JA]Apple M1
+[NAME CH]苹果 M1
+[NAME CT]蘋果 M1
+[NAME IT]Apple M1
+[NAME FR]Apple M1
+[NAME PL]Apple M1
+[NAME UA]Apple M1
+[NAME CZ]Apple M1
+[NAME TH]Apple M1
+[NAME RU]Apple M1
+[DATE]NOV 2020
+[RES POINTS]3234
+[PRICE]399000
+[DEV COSTS]2600000
+[TECHLEVEL]8
+
+[ID]12
+[TYP]0
+[NAME EN]Intel Core i9-12900K
+[NAME GE]Intel Core i9-12900K
+[NAME TU]Intel Core i9-12900K
+[NAME ES]Intel Core i9-12900K
+[NAME PB]Intel Core i9-12900K
+[NAME JA]Intel Core i9-12900K
+[NAME CH]Intel 酷睿 i9-12900K
+[NAME CT]Intel 酷睿 i9-12900K
+[NAME IT]Intel Core i9-12900K
+[NAME FR]Intel Core i9-12900K
+[NAME PL]Intel Core i9-12900K
+[NAME UA]Intel Core i9-12900K
+[NAME CZ]Intel Core i9-12900K
+[NAME TH]Intel Core i9-12900K
+[NAME RU]Intel Core i9-12900K
+[DATE]NOV 2021
+[RES POINTS]3528
+[PRICE]589000
+[DEV COSTS]2800000
+[TECHLEVEL]8
+
+[ID]13
+[TYP]0
+[NAME EN]AMD Ryzen 9 7950X
+[NAME GE]AMD Ryzen 9 7950X
+[NAME TU]AMD Ryzen 9 7950X
+[NAME ES]AMD Ryzen 9 7950X
+[NAME PB]AMD Ryzen 9 7950X
+[NAME JA]AMD Ryzen 9 7950X
+[NAME CH]AMD Ryzen 9 7950X
+[NAME CT]AMD Ryzen 9 7950X
+[NAME IT]AMD Ryzen 9 7950X
+[NAME FR]AMD Ryzen 9 7950X
+[NAME PL]AMD Ryzen 9 7950X
+[NAME UA]AMD Ryzen 9 7950X
+[NAME CZ]AMD Ryzen 9 7950X
+[NAME TH]AMD Ryzen 9 7950X
+[NAME RU]AMD Ryzen 9 7950X
+[DATE]SEP 2022
+[RES POINTS]3822
+[PRICE]699000
+[DEV COSTS]3000000
+[TECHLEVEL]8
+
+[ID]14
+[TYP]0
+[NAME EN]Apple M2 Pro
+[NAME GE]Apple M2 Pro
+[NAME TU]Apple M2 Pro
+[NAME ES]Apple M2 Pro
+[NAME PB]Apple M2 Pro
+[NAME JA]Apple M2 Pro
+[NAME CH]苹果 M2 Pro
+[NAME CT]蘋果 M2 Pro
+[NAME IT]Apple M2 Pro
+[NAME FR]Apple M2 Pro
+[NAME PL]Apple M2 Pro
+[NAME UA]Apple M2 Pro
+[NAME CZ]Apple M2 Pro
+[NAME TH]Apple M2 Pro
+[NAME RU]Apple M2 Pro
+[DATE]JAN 2023
+[RES POINTS]4116
+[PRICE]599000
+[DEV COSTS]3200000
+[TECHLEVEL]8
+
+[ID]15
+[TYP]0
+[NAME EN]Intel Core Ultra 7 265K
+[NAME GE]Intel Core Ultra 7 265K
+[NAME TU]Intel Core Ultra 7 265K
+[NAME ES]Intel Core Ultra 7 265K
+[NAME PB]Intel Core Ultra 7 265K
+[NAME JA]Intel Core Ultra 7 265K
+[NAME CH]Intel 酷睿 Ultra 7 265K
+[NAME CT]Intel 酷睿 Ultra 7 265K
+[NAME IT]Intel Core Ultra 7 265K
+[NAME FR]Intel Core Ultra 7 265K
+[NAME PL]Intel Core Ultra 7 265K
+[NAME UA]Intel Core Ultra 7 265K
+[NAME CZ]Intel Core Ultra 7 265K
+[NAME TH]Intel Core Ultra 7 265K
+[NAME RU]Intel Core Ultra 7 265K
+[DATE]OCT 2024
+[RES POINTS]4410
+[PRICE]649000
+[DEV COSTS]3400000
+[TECHLEVEL]8
+
+[ID]16
+[TYP]0
+[NAME EN]AMD Ryzen 9 9950X3D
+[NAME GE]AMD Ryzen 9 9950X3D
+[NAME TU]AMD Ryzen 9 9950X3D
+[NAME ES]AMD Ryzen 9 9950X3D
+[NAME PB]AMD Ryzen 9 9950X3D
+[NAME JA]AMD Ryzen 9 9950X3D
+[NAME CH]AMD Ryzen 9 9950X3D
+[NAME CT]AMD Ryzen 9 9950X3D
+[NAME IT]AMD Ryzen 9 9950X3D
+[NAME FR]AMD Ryzen 9 9950X3D
+[NAME PL]AMD Ryzen 9 9950X3D
+[NAME UA]AMD Ryzen 9 9950X3D
+[NAME CZ]AMD Ryzen 9 9950X3D
+[NAME TH]AMD Ryzen 9 9950X3D
+[NAME RU]AMD Ryzen 9 9950X3D
+[DATE]MAR 2025
+[RES POINTS]4704
+[PRICE]749000
+[DEV COSTS]3600000
+[TECHLEVEL]8
+
+[ID]17
+[TYP]0
+[NAME EN]Apple M5
+[NAME GE]Apple M5
+[NAME TU]Apple M5
+[NAME ES]Apple M5
+[NAME PB]Apple M5
+[NAME JA]Apple M5
+[NAME CH]苹果 M5
+[NAME CT]蘋果 M5
+[NAME IT]Apple M5
+[NAME FR]Apple M5
+[NAME PL]Apple M5
+[NAME UA]Apple M5
+[NAME CZ]Apple M5
+[NAME TH]Apple M5
+[NAME RU]Apple M5
+[DATE]OCT 2025
+[RES POINTS]5000
+[PRICE]799000
+[DEV COSTS]3800000
+[TECHLEVEL]9
+
+////////////////////////////////////////////////////////////////////
+
+[ID]18
+[TYP]1
+[NAME EN]RCA Pixie Video Chip
+[NAME GE]RCA Pixie Video Chip
+[NAME TU]RCA Pixie Video Yongası
+[NAME ES]Chip de Video RCA Pixie
+[NAME PB]Chip de Vídeo RCA Pixie
+[NAME JA]RCA Pixie ビデオチップ
+[NAME CH]RCA Pixie 视频芯片
+[NAME CT]RCA Pixie 視頻晶片
+[NAME IT]Chip Video RCA Pixie
+[NAME FR]Puce Vidéo RCA Pixie
+[NAME PL]Układ Graficzny RCA Pixie
+[NAME UA]Відеочіп RCA Pixie
+[NAME CZ]Grafický Čip RCA Pixie
+[NAME TH]ชิปวิดีโอ RCA Pixie
+[NAME RU]Видеочип RCA Pixie
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+
+[ID]19
+[TYP]1
+[NAME EN]Texas Instruments TMS9918
+[NAME GE]Texas Instruments TMS9918
+[NAME TU]Texas Instruments TMS9918
+[NAME ES]Texas Instruments TMS9918
+[NAME PB]Texas Instruments TMS9918
+[NAME JA]Texas Instruments TMS9918
+[NAME CH]Texas Instruments TMS9918
+[NAME CT]Texas Instruments TMS9918
+[NAME IT]Texas Instruments TMS9918
+[NAME FR]Texas Instruments TMS9918
+[NAME PL]Texas Instruments TMS9918
+[NAME UA]Texas Instruments TMS9918
+[NAME CZ]Texas Instruments TMS9918
+[NAME TH]Texas Instruments TMS9918
+[NAME RU]Texas Instruments TMS9918
+[DATE]JUN 1979
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+
+[ID]20
+[TYP]1
+[NAME EN]IBM Color Graphics Adapter
+[NAME GE]IBM Color Graphics Adapter
+[NAME TU]IBM Renkli Görüntü Bağdaştırıcısı
+[NAME ES]Adaptador Gráfico en Color IBM
+[NAME PB]Adaptador Gráfico Colorido IBM
+[NAME JA]IBM カラーグラフィックスアダプター
+[NAME CH]IBM 彩色图形适配器
+[NAME CT]IBM 彩色圖形介面卡
+[NAME IT]Adattatore Grafico a Colori IBM
+[NAME FR]Adaptateur Graphique Couleur IBM
+[NAME PL]IBM Kolorowy Adapter Graficzny
+[NAME UA]Кольоровий Графічний Адаптер IBM
+[NAME CZ]IBM Barevný Grafický Adaptér
+[NAME TH]อะแดปเตอร์กราฟิกสี IBM
+[NAME RU]Цветной Графический Адаптер IBM
+[DATE]AUG 1981
+[RES POINTS]278
+[PRICE]150000
+[DEV COSTS]500000
+[TECHLEVEL]2
+
+[ID]21
+[TYP]1
+[NAME EN]IBM Enhanced Graphics Adapter
+[NAME GE]IBM Enhanced Graphics Adapter
+[NAME TU]IBM Geliştirilmiş Grafik Bağdaştırıcısı
+[NAME ES]Adaptador Gráfico Mejorado IBM
+[NAME PB]Adaptador Gráfico Aprimorado IBM
+[NAME JA]IBM 拡張グラフィックスアダプター
+[NAME CH]IBM 增强图形适配器
+[NAME CT]IBM 增強圖形介面卡
+[NAME IT]Adattatore Grafico Avanzato IBM
+[NAME FR]Adaptateur Graphique Amélioré IBM
+[NAME PL]IBM Ulepszony Adapter Graficzny
+[NAME UA]Покращений Графічний Адаптер IBM
+[NAME CZ]IBM Vylepšený Grafický Adaptér
+[NAME TH]อะแดปเตอร์กราฟิกแบบปรับปรุง IBM
+[NAME RU]Улучшенный Графический Адаптер IBM
+[DATE]OCT 1984
+[RES POINTS]556
+[PRICE]200000
+[DEV COSTS]600000
+[TECHLEVEL]3
+
+[ID]22
+[TYP]1
+[NAME EN]IBM Video Graphics Array
+[NAME GE]IBM Video Graphics Array
+[NAME TU]IBM Video Grafik Dizisi
+[NAME ES]Conjunto de Gráficos de Video IBM
+[NAME PB]Conjunto de Gráficos de Vídeo IBM
+[NAME JA]IBM ビデオグラフィックスアレイ
+[NAME CH]IBM 视频图形阵列
+[NAME CT]IBM 視頻圖形陣列
+[NAME IT]Array Grafico Video IBM
+[NAME FR]Ensemble Graphique Vidéo IBM
+[NAME PL]IBM Układ Grafiki Wideo
+[NAME UA]Відео Графічний Масив IBM
+[NAME CZ]IBM Video Grafické Pole
+[NAME TH]ชุดกราฟิกวิดีโอ IBM
+[NAME RU]Видео Графический Массив IBM
+[DATE]APR 1987
+[RES POINTS]834
+[PRICE]250000
+[DEV COSTS]800000
+[TECHLEVEL]4
+
+[ID]23
+[TYP]1
+[NAME EN]S3 ViRGE
+[NAME GE]S3 ViRGE
+[NAME TU]S3 ViRGE Grafik Kartı
+[NAME ES]S3 ViRGE Gráficos
+[NAME PB]S3 ViRGE Gráficos
+[NAME JA]S3 ViRGE グラフィックス
+[NAME CH]S3 ViRGE 图形卡
+[NAME CT]S3 ViRGE 圖形卡
+[NAME IT]S3 ViRGE Grafica
+[NAME FR]S3 ViRGE Graphiques
+[NAME PL]S3 ViRGE Grafika
+[NAME UA]S3 ViRGE Графіка
+[NAME CZ]S3 ViRGE Grafika
+[NAME TH]S3 ViRGE กราฟิก
+[NAME RU]S3 ViRGE Графика
+[DATE]JAN 1996
+[RES POINTS]1112
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]5
+
+[ID]24
+[TYP]1
+[NAME EN]NVIDIA GeForce 256
+[NAME GE]NVIDIA GeForce 256
+[NAME TU]NVIDIA GeForce 256
+[NAME ES]NVIDIA GeForce 256
+[NAME PB]NVIDIA GeForce 256
+[NAME JA]NVIDIA GeForce 256
+[NAME CH]NVIDIA GeForce 256
+[NAME CT]NVIDIA GeForce 256
+[NAME IT]NVIDIA GeForce 256
+[NAME FR]NVIDIA GeForce 256
+[NAME PL]NVIDIA GeForce 256
+[NAME UA]NVIDIA GeForce 256
+[NAME CZ]NVIDIA GeForce 256
+[NAME TH]NVIDIA GeForce 256
+[NAME RU]NVIDIA GeForce 256
+[DATE]OCT 1999
+[RES POINTS]1390
+[PRICE]350000
+[DEV COSTS]1200000
+[TECHLEVEL]5
+
+[ID]25
+[TYP]1
+[NAME EN]ATI Radeon 9700 Pro
+[NAME GE]ATI Radeon 9700 Pro
+[NAME TU]ATI Radeon 9700 Pro
+[NAME ES]ATI Radeon 9700 Pro
+[NAME PB]ATI Radeon 9700 Pro
+[NAME JA]ATI Radeon 9700 Pro
+[NAME CH]ATI Radeon 9700 Pro
+[NAME CT]ATI Radeon 9700 Pro
+[NAME IT]ATI Radeon 9700 Pro
+[NAME FR]ATI Radeon 9700 Pro
+[NAME PL]ATI Radeon 9700 Pro
+[NAME UA]ATI Radeon 9700 Pro
+[NAME CZ]ATI Radeon 9700 Pro
+[NAME TH]ATI Radeon 9700 Pro
+[NAME RU]ATI Radeon 9700 Pro
+[DATE]AUG 2002
+[RES POINTS]1668
+[PRICE]400000
+[DEV COSTS]1400000
+[TECHLEVEL]6
+
+[ID]26
+[TYP]1
+[NAME EN]NVIDIA GeForce 8800 GTX
+[NAME GE]NVIDIA GeForce 8800 GTX
+[NAME TU]NVIDIA GeForce 8800 GTX
+[NAME ES]NVIDIA GeForce 8800 GTX
+[NAME PB]NVIDIA GeForce 8800 GTX
+[NAME JA]NVIDIA GeForce 8800 GTX
+[NAME CH]NVIDIA GeForce 8800 GTX
+[NAME CT]NVIDIA GeForce 8800 GTX
+[NAME IT]NVIDIA GeForce 8800 GTX
+[NAME FR]NVIDIA GeForce 8800 GTX
+[NAME PL]NVIDIA GeForce 8800 GTX
+[NAME UA]NVIDIA GeForce 8800 GTX
+[NAME CZ]NVIDIA GeForce 8800 GTX
+[NAME TH]NVIDIA GeForce 8800 GTX
+[NAME RU]NVIDIA GeForce 8800 GTX
+[DATE]NOV 2006
+[RES POINTS]1946
+[PRICE]450000
+[DEV COSTS]1600000
+[TECHLEVEL]7
+
+[ID]27
+[TYP]1
+[NAME EN]NVIDIA GeForce GTX 1080
+[NAME GE]NVIDIA GeForce GTX 1080
+[NAME TU]NVIDIA GeForce GTX 1080
+[NAME ES]NVIDIA GeForce GTX 1080
+[NAME PB]NVIDIA GeForce GTX 1080
+[NAME JA]NVIDIA GeForce GTX 1080
+[NAME CH]NVIDIA GeForce GTX 1080
+[NAME CT]NVIDIA GeForce GTX 1080
+[NAME IT]NVIDIA GeForce GTX 1080
+[NAME FR]NVIDIA GeForce GTX 1080
+[NAME PL]NVIDIA GeForce GTX 1080
+[NAME UA]NVIDIA GeForce GTX 1080
+[NAME CZ]NVIDIA GeForce GTX 1080
+[NAME TH]NVIDIA GeForce GTX 1080
+[NAME RU]NVIDIA GeForce GTX 1080
+[DATE]MAY 2016
+[RES POINTS]2224
+[PRICE]599000
+[DEV COSTS]1800000
+[TECHLEVEL]7
+
+[ID]28
+[TYP]1
+[NAME EN]NVIDIA GeForce RTX 2080 Ti
+[NAME GE]NVIDIA GeForce RTX 2080 Ti
+[NAME TU]NVIDIA GeForce RTX 2080 Ti
+[NAME ES]NVIDIA GeForce RTX 2080 Ti
+[NAME PB]NVIDIA GeForce RTX 2080 Ti
+[NAME JA]NVIDIA GeForce RTX 2080 Ti
+[NAME CH]NVIDIA GeForce RTX 2080 Ti
+[NAME CT]NVIDIA GeForce RTX 2080 Ti
+[NAME IT]NVIDIA GeForce RTX 2080 Ti
+[NAME FR]NVIDIA GeForce RTX 2080 Ti
+[NAME PL]NVIDIA GeForce RTX 2080 Ti
+[NAME UA]NVIDIA GeForce RTX 2080 Ti
+[NAME CZ]NVIDIA GeForce RTX 2080 Ti
+[NAME TH]NVIDIA GeForce RTX 2080 Ti
+[NAME RU]NVIDIA GeForce RTX 2080 Ti
+[DATE]SEP 2018
+[RES POINTS]2502
+[PRICE]999000
+[DEV COSTS]2000000
+[TECHLEVEL]8
+
+[ID]29
+[TYP]1
+[NAME EN]NVIDIA GeForce RTX 3080
+[NAME GE]NVIDIA GeForce RTX 3080
+[NAME TU]NVIDIA GeForce RTX 3080
+[NAME ES]NVIDIA GeForce RTX 3080
+[NAME PB]NVIDIA GeForce RTX 3080
+[NAME JA]NVIDIA GeForce RTX 3080
+[NAME CH]NVIDIA GeForce RTX 3080
+[NAME CT]NVIDIA GeForce RTX 3080
+[NAME IT]NVIDIA GeForce RTX 3080
+[NAME FR]NVIDIA GeForce RTX 3080
+[NAME PL]NVIDIA GeForce RTX 3080
+[NAME UA]NVIDIA GeForce RTX 3080
+[NAME CZ]NVIDIA GeForce RTX 3080
+[NAME TH]NVIDIA GeForce RTX 3080
+[NAME RU]NVIDIA GeForce RTX 3080
+[DATE]SEP 2020
+[RES POINTS]2780
+[PRICE]699000
+[DEV COSTS]2200000
+[TECHLEVEL]8
+
+[ID]30
+[TYP]1
+[NAME EN]AMD Radeon RX 7900 XTX
+[NAME GE]AMD Radeon RX 7900 XTX
+[NAME TU]AMD Radeon RX 7900 XTX
+[NAME ES]AMD Radeon RX 7900 XTX
+[NAME PB]AMD Radeon RX 7900 XTX
+[NAME JA]AMD Radeon RX 7900 XTX
+[NAME CH]AMD Radeon RX 7900 XTX
+[NAME CT]AMD Radeon RX 7900 XTX
+[NAME IT]AMD Radeon RX 7900 XTX
+[NAME FR]AMD Radeon RX 7900 XTX
+[NAME PL]AMD Radeon RX 7900 XTX
+[NAME UA]AMD Radeon RX 7900 XTX
+[NAME CZ]AMD Radeon RX 7900 XTX
+[NAME TH]AMD Radeon RX 7900 XTX
+[NAME RU]AMD Radeon RX 7900 XTX
+[DATE]DEC 2022
+[RES POINTS]3058
+[PRICE]999000
+[DEV COSTS]2400000
+[TECHLEVEL]8
+
+[ID]31
+[TYP]1
+[NAME EN]NVIDIA GeForce RTX 4090
+[NAME GE]NVIDIA GeForce RTX 4090
+[NAME TU]NVIDIA GeForce RTX 4090
+[NAME ES]NVIDIA GeForce RTX 4090
+[NAME PB]NVIDIA GeForce RTX 4090
+[NAME JA]NVIDIA GeForce RTX 4090
+[NAME CH]NVIDIA GeForce RTX 4090
+[NAME CT]NVIDIA GeForce RTX 4090
+[NAME IT]NVIDIA GeForce RTX 4090
+[NAME FR]NVIDIA GeForce RTX 4090
+[NAME PL]NVIDIA GeForce RTX 4090
+[NAME UA]NVIDIA GeForce RTX 4090
+[NAME CZ]NVIDIA GeForce RTX 4090
+[NAME TH]NVIDIA GeForce RTX 4090
+[NAME RU]NVIDIA GeForce RTX 4090
+[DATE]OCT 2022
+[RES POINTS]3336
+[PRICE]1599000
+[DEV COSTS]2600000
+[TECHLEVEL]8
+
+[ID]32
+[TYP]1
+[NAME EN]AMD Radeon RX 7900 GRE
+[NAME GE]AMD Radeon RX 7900 GRE
+[NAME TU]AMD Radeon RX 7900 GRE
+[NAME ES]AMD Radeon RX 7900 GRE
+[NAME PB]AMD Radeon RX 7900 GRE
+[NAME JA]AMD Radeon RX 7900 GRE
+[NAME CH]AMD Radeon RX 7900 GRE
+[NAME CT]AMD Radeon RX 7900 GRE
+[NAME IT]AMD Radeon RX 7900 GRE
+[NAME FR]AMD Radeon RX 7900 GRE
+[NAME PL]AMD Radeon RX 7900 GRE
+[NAME UA]AMD Radeon RX 7900 GRE
+[NAME CZ]AMD Radeon RX 7900 GRE
+[NAME TH]AMD Radeon RX 7900 GRE
+[NAME RU]AMD Radeon RX 7900 GRE
+[DATE]JUL 2023
+[RES POINTS]3614
+[PRICE]649000
+[DEV COSTS]2800000
+[TECHLEVEL]8
+
+[ID]33
+[TYP]1
+[NAME EN]NVIDIA GeForce RTX 4070 SUPER
+[NAME GE]NVIDIA GeForce RTX 4070 SUPER
+[NAME TU]NVIDIA GeForce RTX 4070 SUPER
+[NAME ES]NVIDIA GeForce RTX 4070 SUPER
+[NAME PB]NVIDIA GeForce RTX 4070 SUPER
+[NAME JA]NVIDIA GeForce RTX 4070 SUPER
+[NAME CH]NVIDIA GeForce RTX 4070 SUPER
+[NAME CT]NVIDIA GeForce RTX 4070 SUPER
+[NAME IT]NVIDIA GeForce RTX 4070 SUPER
+[NAME FR]NVIDIA GeForce RTX 4070 SUPER
+[NAME PL]NVIDIA GeForce RTX 4070 SUPER
+[NAME UA]NVIDIA GeForce RTX 4070 SUPER
+[NAME CZ]NVIDIA GeForce RTX 4070 SUPER
+[NAME TH]NVIDIA GeForce RTX 4070 SUPER
+[NAME RU]NVIDIA GeForce RTX 4070 SUPER
+[DATE]JAN 2024
+[RES POINTS]3892
+[PRICE]599000
+[DEV COSTS]3000000
+[TECHLEVEL]8
+
+[ID]34
+[TYP]1
+[NAME EN]AMD Radeon RX 9070 XT
+[NAME GE]AMD Radeon RX 9070 XT
+[NAME TU]AMD Radeon RX 9070 XT
+[NAME ES]AMD Radeon RX 9070 XT
+[NAME PB]AMD Radeon RX 9070 XT
+[NAME JA]AMD Radeon RX 9070 XT
+[NAME CH]AMD Radeon RX 9070 XT
+[NAME CT]AMD Radeon RX 9070 XT
+[NAME IT]AMD Radeon RX 9070 XT
+[NAME FR]AMD Radeon RX 9070 XT
+[NAME PL]AMD Radeon RX 9070 XT
+[NAME UA]AMD Radeon RX 9070 XT
+[NAME CZ]AMD Radeon RX 9070 XT
+[NAME TH]AMD Radeon RX 9070 XT
+[NAME RU]AMD Radeon RX 9070 XT
+[DATE]MAR 2025
+[RES POINTS]4170
+[PRICE]799000
+[DEV COSTS]3200000
+[TECHLEVEL]8
+
+[ID]35
+[TYP]1
+[NAME EN]NVIDIA GeForce RTX 5080
+[NAME GE]NVIDIA GeForce RTX 5080
+[NAME TU]NVIDIA GeForce RTX 5080
+[NAME ES]NVIDIA GeForce RTX 5080
+[NAME PB]NVIDIA GeForce RTX 5080
+[NAME JA]NVIDIA GeForce RTX 5080
+[NAME CH]NVIDIA GeForce RTX 5080
+[NAME CT]NVIDIA GeForce RTX 5080
+[NAME IT]NVIDIA GeForce RTX 5080
+[NAME FR]NVIDIA GeForce RTX 5080
+[NAME PL]NVIDIA GeForce RTX 5080
+[NAME UA]NVIDIA GeForce RTX 5080
+[NAME CZ]NVIDIA GeForce RTX 5080
+[NAME TH]NVIDIA GeForce RTX 5080
+[NAME RU]NVIDIA GeForce RTX 5080
+[DATE]JAN 2025
+[RES POINTS]4448
+[PRICE]999000
+[DEV COSTS]3400000
+[TECHLEVEL]8
+
+[ID]36
+[TYP]1
+[NAME EN]AMD Radeon RX 9060 XT
+[NAME GE]AMD Radeon RX 9060 XT
+[NAME TU]AMD Radeon RX 9060 XT
+[NAME ES]AMD Radeon RX 9060 XT
+[NAME PB]AMD Radeon RX 9060 XT
+[NAME JA]AMD Radeon RX 9060 XT
+[NAME CH]AMD Radeon RX 9060 XT
+[NAME CT]AMD Radeon RX 9060 XT
+[NAME IT]AMD Radeon RX 9060 XT
+[NAME FR]AMD Radeon RX 9060 XT
+[NAME PL]AMD Radeon RX 9060 XT
+[NAME UA]AMD Radeon RX 9060 XT
+[NAME CZ]AMD Radeon RX 9060 XT
+[NAME TH]AMD Radeon RX 9060 XT
+[NAME RU]AMD Radeon RX 9060 XT
+[DATE]JUN 2025
+[RES POINTS]4726
+[PRICE]799000
+[DEV COSTS]3600000
+[TECHLEVEL]9
+
+////////////////////////////////////////////////////////////////////
+
+[ID]37
+[TYP]2
+[NAME EN]Intel 1103 DRAM
+[NAME GE]Intel 1103 DRAM
+[NAME TU]Intel 1103 DRAM
+[NAME ES]Intel 1103 DRAM
+[NAME PB]Intel 1103 DRAM
+[NAME JA]Intel 1103 DRAM
+[NAME CH]Intel 1103 DRAM
+[NAME CT]Intel 1103 DRAM
+[NAME IT]Intel 1103 DRAM
+[NAME FR]Intel 1103 DRAM
+[NAME PL]Intel 1103 DRAM
+[NAME UA]Intel 1103 DRAM
+[NAME CZ]Intel 1103 DRAM
+[NAME TH]Intel 1103 DRAM
+[NAME RU]Intel 1103 DRAM
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+
+[ID]38
+[TYP]2
+[NAME EN]Starpath Supercharger
+[NAME GE]Starpath Supercharger
+[NAME TU]Starpath Supercharger
+[NAME ES]Starpath Supercharger
+[NAME PB]Starpath Supercharger
+[NAME JA]Starpath Supercharger
+[NAME CH]Starpath Supercharger
+[NAME CT]Starpath Supercharger
+[NAME IT]Starpath Supercharger
+[NAME FR]Starpath Supercharger
+[NAME PL]Starpath Supercharger
+[NAME UA]Starpath Supercharger
+[NAME CZ]Starpath Supercharger
+[NAME TH]Starpath Supercharger
+[NAME RU]Starpath Supercharger
+[DATE]AUG 1982
+[RES POINTS]278
+[PRICE]120000
+[DEV COSTS]400000
+[TECHLEVEL]2
+
+[ID]39
+[TYP]2
+[NAME EN]Famicom Disk System RAM Adapter
+[NAME GE]Famicom Disk System RAM Adapter
+[NAME TU]Famicom Disk System RAM Adapter
+[NAME ES]Famicom Disk System RAM Adapter
+[NAME PB]Famicom Disk System RAM Adapter
+[NAME JA]Famicom Disk System RAM Adapter
+[NAME CH]Famicom Disk System RAM Adapter
+[NAME CT]Famicom Disk System RAM Adapter
+[NAME IT]Famicom Disk System RAM Adapter
+[NAME FR]Famicom Disk System RAM Adapter
+[NAME PL]Famicom Disk System RAM Adapter
+[NAME UA]Famicom Disk System RAM Adapter
+[NAME CZ]Famicom Disk System RAM Adapter
+[NAME TH]Famicom Disk System RAM Adapter
+[NAME RU]Famicom Disk System RAM Adapter
+[DATE]FEB 1986
+[RES POINTS]556
+[PRICE]150000
+[DEV COSTS]500000
+[TECHLEVEL]3
+
+[ID]40
+[TYP]2
+[NAME EN]NEC Super System Card
+[NAME GE]NEC Super System Card
+[NAME TU]NEC Super System Card
+[NAME ES]NEC Super System Card
+[NAME PB]NEC Super System Card
+[NAME JA]NEC Super System Card
+[NAME CH]NEC Super System Card
+[NAME CT]NEC Super System Card
+[NAME IT]NEC Super System Card
+[NAME FR]NEC Super System Card
+[NAME PL]NEC Super System Card
+[NAME UA]NEC Super System Card
+[NAME CZ]NEC Super System Card
+[NAME TH]NEC Super System Card
+[NAME RU]NEC Super System Card
+[DATE]OCT 1991
+[RES POINTS]834
+[PRICE]180000
+[DEV COSTS]600000
+[TECHLEVEL]4
+
+[ID]41
+[TYP]2
+[NAME EN]EDO DRAM Module
+[NAME GE]EDO DRAM Modul
+[NAME TU]EDO DRAM Modülü
+[NAME ES]Módulo EDO DRAM
+[NAME PB]Módulo EDO DRAM
+[NAME JA]EDO DRAM モジュール
+[NAME CH]EDO DRAM 模块
+[NAME CT]EDO DRAM 模組
+[NAME IT]Modulo EDO DRAM
+[NAME FR]Module EDO DRAM
+[NAME PL]Moduł EDO DRAM
+[NAME UA]Модуль EDO DRAM
+[NAME CZ]Modul EDO DRAM
+[NAME TH]โมดูล EDO DRAM
+[NAME RU]Модуль EDO DRAM
+[DATE]DEC 1994
+[RES POINTS]1112
+[PRICE]200000
+[DEV COSTS]700000
+[TECHLEVEL]4
+
+[ID]42
+[TYP]2
+[NAME EN]SDRAM PC100
+[NAME GE]SDRAM PC100
+[NAME TU]SDRAM PC100
+[NAME ES]SDRAM PC100
+[NAME PB]SDRAM PC100
+[NAME JA]SDRAM PC100
+[NAME CH]SDRAM PC100
+[NAME CT]SDRAM PC100
+[NAME IT]SDRAM PC100
+[NAME FR]SDRAM PC100
+[NAME PL]SDRAM PC100
+[NAME UA]SDRAM PC100
+[NAME CZ]SDRAM PC100
+[NAME TH]SDRAM PC100
+[NAME RU]SDRAM PC100
+[DATE]APR 1998
+[RES POINTS]1390
+[PRICE]250000
+[DEV COSTS]800000
+[TECHLEVEL]5
+
+[ID]43
+[TYP]2
+[NAME EN]DDR SDRAM
+[NAME GE]DDR SDRAM
+[NAME TU]DDR SDRAM
+[NAME ES]DDR SDRAM
+[NAME PB]DDR SDRAM
+[NAME JA]DDR SDRAM
+[NAME CH]DDR SDRAM
+[NAME CT]DDR SDRAM
+[NAME IT]DDR SDRAM
+[NAME FR]DDR SDRAM
+[NAME PL]DDR SDRAM
+[NAME UA]DDR SDRAM
+[NAME CZ]DDR SDRAM
+[NAME TH]DDR SDRAM
+[NAME RU]DDR SDRAM
+[DATE]JUN 1998
+[RES POINTS]1668
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]5
+
+[ID]44
+[TYP]2
+[NAME EN]DDR2 SDRAM
+[NAME GE]DDR2 SDRAM
+[NAME TU]DDR2 SDRAM
+[NAME ES]DDR2 SDRAM
+[NAME PB]DDR2 SDRAM
+[NAME JA]DDR2 SDRAM
+[NAME CH]DDR2 SDRAM
+[NAME CT]DDR2 SDRAM
+[NAME IT]DDR2 SDRAM
+[NAME FR]DDR2 SDRAM
+[NAME PL]DDR2 SDRAM
+[NAME UA]DDR2 SDRAM
+[NAME CZ]DDR2 SDRAM
+[NAME TH]DDR2 SDRAM
+[NAME RU]DDR2 SDRAM
+[DATE]JUN 2004
+[RES POINTS]1946
+[PRICE]350000
+[DEV COSTS]1200000
+[TECHLEVEL]6
+
+[ID]45
+[TYP]2
+[NAME EN]DDR3 SDRAM
+[NAME GE]DDR3 SDRAM
+[NAME TU]DDR3 SDRAM
+[NAME ES]DDR3 SDRAM
+[NAME PB]DDR3 SDRAM
+[NAME JA]DDR3 SDRAM
+[NAME CH]DDR3 SDRAM
+[NAME CT]DDR3 SDRAM
+[NAME IT]DDR3 SDRAM
+[NAME FR]DDR3 SDRAM
+[NAME PL]DDR3 SDRAM
+[NAME UA]DDR3 SDRAM
+[NAME CZ]DDR3 SDRAM
+[NAME TH]DDR3 SDRAM
+[NAME RU]DDR3 SDRAM
+[DATE]JUN 2007
+[RES POINTS]2224
+[PRICE]400000
+[DEV COSTS]1400000
+[TECHLEVEL]7
+
+[ID]46
+[TYP]2
+[NAME EN]DDR4 SDRAM
+[NAME GE]DDR4 SDRAM
+[NAME TU]DDR4 SDRAM
+[NAME ES]DDR4 SDRAM
+[NAME PB]DDR4 SDRAM
+[NAME JA]DDR4 SDRAM
+[NAME CH]DDR4 SDRAM
+[NAME CT]DDR4 SDRAM
+[NAME IT]DDR4 SDRAM
+[NAME FR]DDR4 SDRAM
+[NAME PL]DDR4 SDRAM
+[NAME UA]DDR4 SDRAM
+[NAME CZ]DDR4 SDRAM
+[NAME TH]DDR4 SDRAM
+[NAME RU]DDR4 SDRAM
+[DATE]JUN 2014
+[RES POINTS]2502
+[PRICE]450000
+[DEV COSTS]1600000
+[TECHLEVEL]7
+
+[ID]47
+[TYP]2
+[NAME EN]GDDR5X SDRAM
+[NAME GE]GDDR5X SDRAM
+[NAME TU]GDDR5X SDRAM
+[NAME ES]GDDR5X SDRAM
+[NAME PB]GDDR5X SDRAM
+[NAME JA]GDDR5X SDRAM
+[NAME CH]GDDR5X SDRAM
+[NAME CT]GDDR5X SDRAM
+[NAME IT]GDDR5X SDRAM
+[NAME FR]GDDR5X SDRAM
+[NAME PL]GDDR5X SDRAM
+[NAME UA]GDDR5X SDRAM
+[NAME CZ]GDDR5X SDRAM
+[NAME TH]GDDR5X SDRAM
+[NAME RU]GDDR5X SDRAM
+[DATE]MAY 2016
+[RES POINTS]2780
+[PRICE]500000
+[DEV COSTS]1800000
+[TECHLEVEL]8
+
+[ID]48
+[TYP]2
+[NAME EN]DDR5 SDRAM
+[NAME GE]DDR5 SDRAM
+[NAME TU]DDR5 SDRAM
+[NAME ES]DDR5 SDRAM
+[NAME PB]DDR5 SDRAM
+[NAME JA]DDR5 SDRAM
+[NAME CH]DDR5 SDRAM
+[NAME CT]DDR5 SDRAM
+[NAME IT]DDR5 SDRAM
+[NAME FR]DDR5 SDRAM
+[NAME PL]DDR5 SDRAM
+[NAME UA]DDR5 SDRAM
+[NAME CZ]DDR5 SDRAM
+[NAME TH]DDR5 SDRAM
+[NAME RU]DDR5 SDRAM
+[DATE]NOV 2021
+[RES POINTS]3058
+[PRICE]600000
+[DEV COSTS]2000000
+[TECHLEVEL]8
+
+[ID]49
+[TYP]2
+[NAME EN]DDR5 ECC Registered DIMM
+[NAME GE]DDR5 ECC Registered DIMM
+[NAME TU]DDR5 ECC Kayıtlı DIMM
+[NAME ES]DDR5 ECC DIMM Registrado
+[NAME PB]DDR5 ECC DIMM Registrado
+[NAME JA]DDR5 ECC 登録済みDIMM
+[NAME CH]DDR5 ECC 注册DIMM
+[NAME CT]DDR5 ECC 註冊DIMM
+[NAME IT]DDR5 ECC DIMM Registrato
+[NAME FR]DDR5 ECC DIMM Enregistré
+[NAME PL]DDR5 ECC Zarejestrowany DIMM
+[NAME UA]DDR5 ECC Зареєстрований DIMM
+[NAME CZ]DDR5 ECC Registrovaný DIMM
+[NAME TH]DDR5 ECC DIMM แบบลงทะเบียน
+[NAME RU]DDR5 ECC Зарегистрированный DIMM
+[DATE]NOV 2022
+[RES POINTS]3336
+[PRICE]650000
+[DEV COSTS]2200000
+[TECHLEVEL]8
+
+[ID]50
+[TYP]2
+[NAME EN]GDDR6 SDRAM
+[NAME GE]GDDR6 SDRAM
+[NAME TU]GDDR6 SDRAM
+[NAME ES]GDDR6 SDRAM
+[NAME PB]GDDR6 SDRAM
+[NAME JA]GDDR6 SDRAM
+[NAME CH]GDDR6 SDRAM
+[NAME CT]GDDR6 SDRAM
+[NAME IT]GDDR6 SDRAM
+[NAME FR]GDDR6 SDRAM
+[NAME PL]GDDR6 SDRAM
+[NAME UA]GDDR6 SDRAM
+[NAME CZ]GDDR6 SDRAM
+[NAME TH]GDDR6 SDRAM
+[NAME RU]GDDR6 SDRAM
+[DATE]SEP 2018
+[RES POINTS]3614
+[PRICE]700000
+[DEV COSTS]2400000
+[TECHLEVEL]8
+
+[ID]51
+[TYP]2
+[NAME EN]LPCAMM2 Module
+[NAME GE]LPCAMM2 Modul
+[NAME TU]LPCAMM2 Modülü
+[NAME ES]Módulo LPCAMM2
+[NAME PB]Módulo LPCAMM2
+[NAME JA]LPCAMM2 モジュール
+[NAME CH]LPCAMM2 模块
+[NAME CT]LPCAMM2 模組
+[NAME IT]Modulo LPCAMM2
+[NAME FR]Module LPCAMM2
+[NAME PL]Moduł LPCAMM2
+[NAME UA]Модуль LPCAMM2
+[NAME CZ]Modul LPCAMM2
+[NAME TH]โมดูล LPCAMM2
+[NAME RU]Модуль LPCAMM2
+[DATE]APR 2024
+[RES POINTS]3892
+[PRICE]750000
+[DEV COSTS]2600000
+[TECHLEVEL]8
+
+[ID]52
+[TYP]2
+[NAME EN]GDDR7 SDRAM
+[NAME GE]GDDR7 SDRAM
+[NAME TU]GDDR7 SDRAM
+[NAME ES]GDDR7 SDRAM
+[NAME PB]GDDR7 SDRAM
+[NAME JA]GDDR7 SDRAM
+[NAME CH]GDDR7 SDRAM
+[NAME CT]GDDR7 SDRAM
+[NAME IT]GDDR7 SDRAM
+[NAME FR]GDDR7 SDRAM
+[NAME PL]GDDR7 SDRAM
+[NAME UA]GDDR7 SDRAM
+[NAME CZ]GDDR7 SDRAM
+[NAME TH]GDDR7 SDRAM
+[NAME RU]GDDR7 SDRAM
+[DATE]JAN 2025
+[RES POINTS]4170
+[PRICE]999000
+[DEV COSTS]2800000
+[TECHLEVEL]8
+
+[ID]53
+[TYP]2
+[NAME EN]DDR6 CAMM2 Module
+[NAME GE]DDR6 CAMM2 Modul
+[NAME TU]DDR6 CAMM2 Modülü
+[NAME ES]Módulo DDR6 CAMM2
+[NAME PB]Módulo DDR6 CAMM2
+[NAME JA]DDR6 CAMM2 モジュール
+[NAME CH]DDR6 CAMM2 模块
+[NAME CT]DDR6 CAMM2 模組
+[NAME IT]Modulo DDR6 CAMM2
+[NAME FR]Module DDR6 CAMM2
+[NAME PL]Moduł DDR6 CAMM2
+[NAME UA]Модуль DDR6 CAMM2
+[NAME CZ]Modul DDR6 CAMM2
+[NAME TH]โมดูล DDR6 CAMM2
+[NAME RU]Модуль DDR6 CAMM2
+[DATE]JAN 2027
+[RES POINTS]4448
+[PRICE]999000
+[DEV COSTS]3000000
+[TECHLEVEL]9
+
+[ID]54
+[TYP]2
+[NAME EN]DDR6 LP Enterprise Module
+[NAME GE]DDR6 LP Enterprise Modul
+[NAME TU]DDR6 LP Kurumsal Modül
+[NAME ES]Módulo DDR6 LP Empresarial
+[NAME PB]Módulo DDR6 LP Empresarial
+[NAME JA]DDR6 LP エンタープライズモジュール
+[NAME CH]DDR6 LP 企业模块
+[NAME CT]DDR6 LP 企業模組
+[NAME IT]Modulo DDR6 LP Enterprise
+[NAME FR]Module DDR6 LP Entreprise
+[NAME PL]Moduł DDR6 LP Enterprise
+[NAME UA]Модуль DDR6 LP Enterprise
+[NAME CZ]Modul DDR6 LP Enterprise
+[NAME TH]โมดูล DDR6 LP สำหรับองค์กร
+[NAME RU]Модуль DDR6 LP Enterprise
+[DATE]JAN 2030
+[RES POINTS]5000
+[PRICE]1099000
+[DEV COSTS]3200000
+[TECHLEVEL]9
+
+////////////////////////////////////////////////////////////////////
+
+[ID]55
+[TYP]3
+[NAME EN]No Storage Option
+[NAME GE]Keine Speicheroption
+[NAME TU]Depolama Seçeneği Yok
+[NAME ES]Sin Opción de Almacenamiento
+[NAME PB]Sem Opção de Armazenamento
+[NAME JA]ストレージなし
+[NAME CH]无存储选项
+[NAME CT]無儲存選項
+[NAME IT]Nessuna Opzione di Memoria
+[NAME FR]Aucune Option de Stockage
+[NAME PL]Brak Opcji Pamięci
+[NAME UA]Без Варіанту Зберігання
+[NAME CZ]Žádná Možnost Ukládání
+[NAME TH]ไม่มีตัวเลือกพื้นที่เก็บข้อมูล
+[NAME RU]Без Хранения
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]0
+[DEV COSTS]0
+[TECHLEVEL]1
+
+[ID]56
+[TYP]3
+[NAME EN]Cassette Tape Drive
+[NAME GE]Kassettenlaufwerk
+[NAME TU]Kaset Sürücü
+[NAME ES]Unidad de Cinta de Casete
+[NAME PB]Unidade de Fita Cassete
+[NAME JA]カセットテープドライブ
+[NAME CH]磁带驱动器
+[NAME CT]錄音帶磁碟機
+[NAME IT]Unità a Nastro Cassette
+[NAME FR]Lecteur de Cassette
+[NAME PL]Napęd Kasetowy
+[NAME UA]Касетний Привід
+[NAME CZ]Kazetový Mechanismus
+[NAME TH]ไดรฟ์เทปคาสเซ็ต
+[NAME RU]Кассетный Привод
+[DATE]JAN 1976
+[RES POINTS]238
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+[ONLY_HANDHELD]
+
+[ID]57
+[TYP]3
+[NAME EN]Epson HX-20 Microcassette Drive
+[NAME GE]Epson HX-20 Microcassette Drive
+[NAME TU]Epson HX-20 Microcassette Drive
+[NAME ES]Epson HX-20 Microcassette Drive
+[NAME PB]Epson HX-20 Microcassette Drive
+[NAME JA]Epson HX-20 Microcassette Drive
+[NAME CH]Epson HX-20 Microcassette Drive
+[NAME CT]Epson HX-20 Microcassette Drive
+[NAME IT]Epson HX-20 Microcassette Drive
+[NAME FR]Epson HX-20 Microcassette Drive
+[NAME PL]Epson HX-20 Microcassette Drive
+[NAME UA]Epson HX-20 Microcassette Drive
+[NAME CZ]Epson HX-20 Microcassette Drive
+[NAME TH]Epson HX-20 Microcassette Drive
+[NAME RU]Epson HX-20 Microcassette Drive
+[DATE]JUL 1982
+[RES POINTS]238
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]2
+[ONLY_HANDHELD]
+
+[ID]58
+[TYP]3
+[NAME EN]Apple Disk II
+[NAME GE]Apple Disk II
+[NAME TU]Apple Disk II
+[NAME ES]Apple Disk II
+[NAME PB]Apple Disk II
+[NAME JA]Apple Disk II
+[NAME CH]苹果 Disk II
+[NAME CT]蘋果 Disk II
+[NAME IT]Apple Disk II
+[NAME FR]Apple Disk II
+[NAME PL]Apple Disk II
+[NAME UA]Apple Disk II
+[NAME CZ]Apple Disk II
+[NAME TH]Apple Disk II
+[NAME RU]Apple Disk II
+[DATE]JUN 1978
+[RES POINTS]476
+[PRICE]150000
+[DEV COSTS]400000
+[TECHLEVEL]2
+[ONLY_STATIONARY]
+
+[ID]59
+[TYP]3
+[NAME EN]Atari Portfolio RAM Drive
+[NAME GE]Atari Portfolio RAM Drive
+[NAME TU]Atari Portfolio RAM Drive
+[NAME ES]Atari Portfolio RAM Drive
+[NAME PB]Atari Portfolio RAM Drive
+[NAME JA]Atari Portfolio RAM Drive
+[NAME CH]Atari Portfolio RAM Drive
+[NAME CT]Atari Portfolio RAM Drive
+[NAME IT]Atari Portfolio RAM Drive
+[NAME FR]Atari Portfolio RAM Drive
+[NAME PL]Atari Portfolio RAM Drive
+[NAME UA]Atari Portfolio RAM Drive
+[NAME CZ]Atari Portfolio RAM Drive
+[NAME TH]Atari Portfolio RAM Drive
+[NAME RU]Atari Portfolio RAM Drive
+[DATE]JUN 1989
+[RES POINTS]714
+[PRICE]120000
+[DEV COSTS]500000
+[TECHLEVEL]3
+[ONLY_HANDHELD]
+
+[ID]60
+[TYP]3
+[NAME EN]Famicom Disk System
+[NAME GE]Famicom Disk System
+[NAME TU]Famicom Disk System
+[NAME ES]Famicom Disk System
+[NAME PB]Famicom Disk System
+[NAME JA]Famicom Disk System
+[NAME CH]Famicom Disk System
+[NAME CT]Famicom Disk System
+[NAME IT]Famicom Disk System
+[NAME FR]Famicom Disk System
+[NAME PL]Famicom Disk System
+[NAME UA]Famicom Disk System
+[NAME CZ]Famicom Disk System
+[NAME TH]Famicom Disk System
+[NAME RU]Famicom Disk System
+[DATE]FEB 1986
+[RES POINTS]952
+[PRICE]250000
+[DEV COSTS]600000
+[TECHLEVEL]3
+[ONLY_STATIONARY]
+
+[ID]179
+[TYP]3
+[NAME EN]HP 95LX SRAM Card
+[NAME GE]HP 95LX SRAM Card
+[NAME TU]HP 95LX SRAM Card
+[NAME ES]HP 95LX SRAM Card
+[NAME PB]HP 95LX SRAM Card
+[NAME JA]HP 95LX SRAM Card
+[NAME CH]HP 95LX SRAM Card
+[NAME CT]HP 95LX SRAM Card
+[NAME IT]HP 95LX SRAM Card
+[NAME FR]HP 95LX SRAM Card
+[NAME PL]HP 95LX SRAM Card
+[NAME UA]HP 95LX SRAM Card
+[NAME CZ]HP 95LX SRAM Card
+[NAME TH]HP 95LX SRAM Card
+[NAME RU]HP 95LX SRAM Card
+[DATE]APR 1991
+[RES POINTS]1190
+[PRICE]150000
+[DEV COSTS]600000
+[TECHLEVEL]4
+[ONLY_HANDHELD]
+
+[ID]61
+[TYP]3
+[NAME EN]SNK Neo Geo Memory Card
+[NAME GE]SNK Neo Geo Memory Card
+[NAME TU]SNK Neo Geo Memory Card
+[NAME ES]SNK Neo Geo Memory Card
+[NAME PB]SNK Neo Geo Memory Card
+[NAME JA]SNK Neo Geo Memory Card
+[NAME CH]SNK Neo Geo Memory Card
+[NAME CT]SNK Neo Geo Memory Card
+[NAME IT]SNK Neo Geo Memory Card
+[NAME FR]SNK Neo Geo Memory Card
+[NAME PL]SNK Neo Geo Memory Card
+[NAME UA]SNK Neo Geo Memory Card
+[NAME CZ]SNK Neo Geo Memory Card
+[NAME TH]SNK Neo Geo Memory Card
+[NAME RU]SNK Neo Geo Memory Card
+[DATE]APR 1990
+[RES POINTS]1428
+[PRICE]200000
+[DEV COSTS]700000
+[TECHLEVEL]4
+[ONLY_STATIONARY]
+
+[ID]62
+[TYP]3
+[NAME EN]MiniDisc Cartridge
+[NAME GE]MiniDisc-Kassette
+[NAME TU]MiniDisc Kartuşu
+[NAME ES]Cartucho MiniDisc
+[NAME PB]Cartucho MiniDisc
+[NAME JA]ミニディスクカートリッジ
+[NAME CH]MiniDisc 卡带
+[NAME CT]MiniDisc 卡匣
+[NAME IT]Cartuccia MiniDisc
+[NAME FR]Cartouche MiniDisc
+[NAME PL]Kaseta MiniDisc
+[NAME UA]Картридж MiniDisc
+[NAME CZ]Kazeta MiniDisc
+[NAME TH]ตลับ MiniDisc
+[NAME RU]Картридж MiniDisc
+[DATE]NOV 1992
+[RES POINTS]1666
+[PRICE]180000
+[DEV COSTS]600000
+[TECHLEVEL]5
+[ONLY_HANDHELD]
+
+[ID]63
+[TYP]3
+[NAME EN]Sega Visual Memory Unit
+[NAME GE]Sega Visual Memory Unit
+[NAME TU]Sega Visual Memory Unit
+[NAME ES]Sega Visual Memory Unit
+[NAME PB]Sega Visual Memory Unit
+[NAME JA]Sega Visual Memory Unit
+[NAME CH]Sega Visual Memory Unit
+[NAME CT]Sega Visual Memory Unit
+[NAME IT]Sega Visual Memory Unit
+[NAME FR]Sega Visual Memory Unit
+[NAME PL]Sega Visual Memory Unit
+[NAME UA]Sega Visual Memory Unit
+[NAME CZ]Sega Visual Memory Unit
+[NAME TH]Sega Visual Memory Unit
+[NAME RU]Sega Visual Memory Unit
+[DATE]JUL 1998
+[RES POINTS]1904
+[PRICE]250000
+[DEV COSTS]800000
+[TECHLEVEL]5
+[ONLY_STATIONARY]
+
+[ID]64
+[TYP]3
+[NAME EN]Sony PocketStation
+[NAME GE]Sony PocketStation
+[NAME TU]Sony PocketStation
+[NAME ES]Sony PocketStation
+[NAME PB]Sony PocketStation
+[NAME JA]Sony PocketStation
+[NAME CH]Sony PocketStation
+[NAME CT]Sony PocketStation
+[NAME IT]Sony PocketStation
+[NAME FR]Sony PocketStation
+[NAME PL]Sony PocketStation
+[NAME UA]Sony PocketStation
+[NAME CZ]Sony PocketStation
+[NAME TH]Sony PocketStation
+[NAME RU]Sony PocketStation
+[DATE]JAN 1999
+[RES POINTS]2142
+[PRICE]200000
+[DEV COSTS]700000
+[TECHLEVEL]5
+[ONLY_HANDHELD]
+
+[ID]65
+[TYP]3
+[NAME EN]Sony Memory Stick Duo
+[NAME GE]Sony Memory Stick Duo
+[NAME TU]Sony Memory Stick Duo
+[NAME ES]Sony Memory Stick Duo
+[NAME PB]Sony Memory Stick Duo
+[NAME JA]Sony Memory Stick Duo
+[NAME CH]Sony Memory Stick Duo
+[NAME CT]Sony Memory Stick Duo
+[NAME IT]Sony Memory Stick Duo
+[NAME FR]Sony Memory Stick Duo
+[NAME PL]Sony Memory Stick Duo
+[NAME UA]Sony Memory Stick Duo
+[NAME CZ]Sony Memory Stick Duo
+[NAME TH]Sony Memory Stick Duo
+[NAME RU]Sony Memory Stick Duo
+[DATE]JUL 2002
+[RES POINTS]2380
+[PRICE]150000
+[DEV COSTS]600000
+[TECHLEVEL]5
+
+[ID]66
+[TYP]3
+[NAME EN]Sony Memory Stick PRO
+[NAME GE]Sony Memory Stick PRO
+[NAME TU]Sony Memory Stick PRO
+[NAME ES]Sony Memory Stick PRO
+[NAME PB]Sony Memory Stick PRO
+[NAME JA]Sony Memory Stick PRO
+[NAME CH]Sony Memory Stick PRO
+[NAME CT]Sony Memory Stick PRO
+[NAME IT]Sony Memory Stick PRO
+[NAME FR]Sony Memory Stick PRO
+[NAME PL]Sony Memory Stick PRO
+[NAME UA]Sony Memory Stick PRO
+[NAME CZ]Sony Memory Stick PRO
+[NAME TH]Sony Memory Stick PRO
+[NAME RU]Sony Memory Stick PRO
+[DATE]JAN 2003
+[RES POINTS]2618
+[PRICE]150000
+[DEV COSTS]600000
+[TECHLEVEL]6
+
+[ID]67
+[TYP]3
+[NAME EN]Blu-ray Disc Drive
+[NAME GE]Blu-ray-Laufwerk
+[NAME TU]Blu-ray Disk Sürücü
+[NAME ES]Unidad de Disco Blu-ray
+[NAME PB]Unidade de Disco Blu-ray
+[NAME JA]Blu-rayディスクドライブ
+[NAME CH]蓝光光驱
+[NAME CT]藍光光碟機
+[NAME IT]Unità Disco Blu-ray
+[NAME FR]Lecteur de Disque Blu-ray
+[NAME PL]Napęd Blu-ray
+[NAME UA]Привід Blu-ray
+[NAME CZ]Mechanika Blu-ray
+[NAME TH]ไดรฟ์ดิสก์ Blu-ray
+[NAME RU]Привод Blu-ray
+[DATE]APR 2003
+[RES POINTS]2856
+[PRICE]300000
+[DEV COSTS]800000
+[TECHLEVEL]6
+[ONLY_STATIONARY]
+
+[ID]68
+[TYP]3
+[NAME EN]Sony Memory Stick Micro (M2)
+[NAME GE]Sony Memory Stick Micro (M2)
+[NAME TU]Sony Memory Stick Micro (M2)
+[NAME ES]Sony Memory Stick Micro (M2)
+[NAME PB]Sony Memory Stick Micro (M2)
+[NAME JA]Sony Memory Stick Micro (M2)
+[NAME CH]Sony Memory Stick Micro (M2)
+[NAME CT]Sony Memory Stick Micro (M2)
+[NAME IT]Sony Memory Stick Micro (M2)
+[NAME FR]Sony Memory Stick Micro (M2)
+[NAME PL]Sony Memory Stick Micro (M2)
+[NAME UA]Sony Memory Stick Micro (M2)
+[NAME CZ]Sony Memory Stick Micro (M2)
+[NAME TH]Sony Memory Stick Micro (M2)
+[NAME RU]Sony Memory Stick Micro (M2)
+[DATE]FEB 2006
+[RES POINTS]3094
+[PRICE]180000
+[DEV COSTS]700000
+[TECHLEVEL]6
+[ONLY_HANDHELD]
+
+[ID]69
+[TYP]3
+[NAME EN]Intel X25-M
+[NAME GE]Intel X25-M
+[NAME TU]Intel X25-M
+[NAME ES]Intel X25-M
+[NAME PB]Intel X25-M
+[NAME JA]Intel X25-M
+[NAME CH]Intel X25-M
+[NAME CT]Intel X25-M
+[NAME IT]Intel X25-M
+[NAME FR]Intel X25-M
+[NAME PL]Intel X25-M
+[NAME UA]Intel X25-M
+[NAME CZ]Intel X25-M
+[NAME TH]Intel X25-M
+[NAME RU]Intel X25-M
+[DATE]SEP 2008
+[RES POINTS]3332
+[PRICE]400000
+[DEV COSTS]1000000
+[TECHLEVEL]7
+[ONLY_STATIONARY]
+
+[ID]70
+[TYP]3
+[NAME EN]Proprietary Flash Card (PS Vita)
+[NAME GE]Proprietäre Flash-Karte (PS Vita)
+[NAME TU]Özel Flash Kartı (PS Vita)
+[NAME ES]Tarjeta Flash Propietaria (PS Vita)
+[NAME PB]Cartão Flash Proprietário (PS Vita)
+[NAME JA]専用フラッシュカード（PS Vita）
+[NAME CH]专用闪存卡（PS Vita）
+[NAME CT]專用快閃卡（PS Vita）
+[NAME IT]Scheda Flash Proprietaria (PS Vita)
+[NAME FR]Carte Flash Propriétaire (PS Vita)
+[NAME PL]Własnościowa Karta Flash (PS Vita)
+[NAME UA]Пропрієтарна Flash-Карта (PS Vita)
+[NAME CZ]Proprietární Flash Karta (PS Vita)
+[NAME TH]การ์ดแฟลชแบบเฉพาะ (PS Vita)
+[NAME RU]Флеш-Карта Собственной Разработки (PS Vita)
+[DATE]DEC 2011
+[RES POINTS]3570
+[PRICE]200000
+[DEV COSTS]700000
+[TECHLEVEL]7
+[ONLY_HANDHELD]
+
+[ID]71
+[TYP]3
+[NAME EN]Intel SSD DC P3700
+[NAME GE]Intel SSD DC P3700
+[NAME TU]Intel SSD DC P3700
+[NAME ES]Intel SSD DC P3700
+[NAME PB]Intel SSD DC P3700
+[NAME JA]Intel SSD DC P3700
+[NAME CH]Intel SSD DC P3700
+[NAME CT]Intel SSD DC P3700
+[NAME IT]Intel SSD DC P3700
+[NAME FR]Intel SSD DC P3700
+[NAME PL]Intel SSD DC P3700
+[NAME UA]Intel SSD DC P3700
+[NAME CZ]Intel SSD DC P3700
+[NAME TH]Intel SSD DC P3700
+[NAME RU]Intel SSD DC P3700
+[DATE]JUN 2014
+[RES POINTS]3808
+[PRICE]500000
+[DEV COSTS]1200000
+[TECHLEVEL]7
+[ONLY_STATIONARY]
+
+[ID]72
+[TYP]3
+[NAME EN]Apple iCloud
+[NAME GE]Apple iCloud
+[NAME TU]Apple iCloud
+[NAME ES]Apple iCloud
+[NAME PB]Apple iCloud
+[NAME JA]Apple iCloud
+[NAME CH]苹果 iCloud
+[NAME CT]蘋果 iCloud
+[NAME IT]Apple iCloud
+[NAME FR]Apple iCloud
+[NAME PL]Apple iCloud
+[NAME UA]Apple iCloud
+[NAME CZ]Apple iCloud
+[NAME TH]Apple iCloud
+[NAME RU]Apple iCloud
+[DATE]OCT 2011
+[RES POINTS]4046
+[PRICE]300000
+[DEV COSTS]900000
+[TECHLEVEL]7
+[ONLY_HANDHELD]
+
+[ID]73
+[TYP]3
+[NAME EN]Nintendo Switch Online Cloud Saves
+[NAME GE]Nintendo Switch Online Cloud Saves
+[NAME TU]Nintendo Switch Online Cloud Saves
+[NAME ES]Nintendo Switch Online Cloud Saves
+[NAME PB]Nintendo Switch Online Cloud Saves
+[NAME JA]Nintendo Switch Online Cloud Saves
+[NAME CH]Nintendo Switch Online Cloud Saves
+[NAME CT]Nintendo Switch Online Cloud Saves
+[NAME IT]Nintendo Switch Online Cloud Saves
+[NAME FR]Nintendo Switch Online Cloud Saves
+[NAME PL]Nintendo Switch Online Cloud Saves
+[NAME UA]Nintendo Switch Online Cloud Saves
+[NAME CZ]Nintendo Switch Online Cloud Saves
+[NAME TH]Nintendo Switch Online Cloud Saves
+[NAME RU]Nintendo Switch Online Cloud Saves
+[DATE]SEP 2018
+[RES POINTS]4284
+[PRICE]0
+[DEV COSTS]1000000
+[TECHLEVEL]8
+
+[ID]74
+[TYP]3
+[NAME EN]Seagate Storage Expansion Card
+[NAME GE]Seagate Storage Expansion Card
+[NAME TU]Seagate Storage Expansion Card
+[NAME ES]Seagate Storage Expansion Card
+[NAME PB]Seagate Storage Expansion Card
+[NAME JA]Seagate Storage Expansion Card
+[NAME CH]Seagate Storage Expansion Card
+[NAME CT]Seagate Storage Expansion Card
+[NAME IT]Seagate Storage Expansion Card
+[NAME FR]Seagate Storage Expansion Card
+[NAME PL]Seagate Storage Expansion Card
+[NAME UA]Seagate Storage Expansion Card
+[NAME CZ]Seagate Storage Expansion Card
+[NAME TH]Seagate Storage Expansion Card
+[NAME RU]Seagate Storage Expansion Card
+[DATE]NOV 2020
+[RES POINTS]4522
+[PRICE]600000
+[DEV COSTS]1400000
+[TECHLEVEL]8
+[ONLY_STATIONARY]
+
+[ID]75
+[TYP]3
+[NAME EN]Valve Steam Deck NVMe SSD
+[NAME GE]Valve Steam Deck NVMe SSD
+[NAME TU]Valve Steam Deck NVMe SSD
+[NAME ES]Valve Steam Deck NVMe SSD
+[NAME PB]Valve Steam Deck NVMe SSD
+[NAME JA]Valve Steam Deck NVMe SSD
+[NAME CH]Valve Steam Deck NVMe SSD
+[NAME CT]Valve Steam Deck NVMe SSD
+[NAME IT]Valve Steam Deck NVMe SSD
+[NAME FR]Valve Steam Deck NVMe SSD
+[NAME PL]Valve Steam Deck NVMe SSD
+[NAME UA]Valve Steam Deck NVMe SSD
+[NAME CZ]Valve Steam Deck NVMe SSD
+[NAME TH]Valve Steam Deck NVMe SSD
+[NAME RU]Valve Steam Deck NVMe SSD
+[DATE]FEB 2022
+[RES POINTS]5000
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]8
+[ONLY_HANDHELD]
+
+[ID]76
+[TYP]3
+[NAME EN]Western Digital Storage Expansion Card
+[NAME GE]Western Digital Storage Expansion Card
+[NAME TU]Western Digital Storage Expansion Card
+[NAME ES]Western Digital Storage Expansion Card
+[NAME PB]Western Digital Storage Expansion Card
+[NAME JA]Western Digital Storage Expansion Card
+[NAME CH]Western Digital Storage Expansion Card
+[NAME CT]Western Digital Storage Expansion Card
+[NAME IT]Western Digital Storage Expansion Card
+[NAME FR]Western Digital Storage Expansion Card
+[NAME PL]Western Digital Storage Expansion Card
+[NAME UA]Western Digital Storage Expansion Card
+[NAME CZ]Western Digital Storage Expansion Card
+[NAME TH]Western Digital Storage Expansion Card
+[NAME RU]Western Digital Storage Expansion Card
+[DATE]JUN 2023
+[RES POINTS]5000
+[PRICE]999000
+[DEV COSTS]2000000
+[TECHLEVEL]8
+[ONLY_STATIONARY]
+
+[ID]77
+[TYP]3
+[NAME EN]LTO-9 Tape Cartridge
+[NAME GE]LTO-9-Bandkassette
+[NAME TU]LTO-9 Bant Kartuşu
+[NAME ES]Cartucho de Cinta LTO-9
+[NAME PB]Cartucho de Fita LTO-9
+[NAME JA]LTO-9テープカートリッジ
+[NAME CH]LTO-9磁带盒
+[NAME CT]LTO-9磁帶匣
+[NAME IT]Cartuccia Nastro LTO-9
+[NAME FR]Cartouche de Bande LTO-9
+[NAME PL]Kaseta Taśmy LTO-9
+[NAME UA]Картридж Стрічки LTO-9
+[NAME CZ]Kazeta Pásky LTO-9
+[NAME TH]ตลับเทป LTO-9
+[NAME RU]Картридж Ленты LTO-9
+[DATE]SEP 2021
+[RES POINTS]5000
+[PRICE]899000
+[DEV COSTS]1800000
+[TECHLEVEL]8
+
+[ID]78
+[TYP]3
+[NAME EN]Quantum Tape Cartridge
+[NAME GE]Quantum-Bandkassette
+[NAME TU]Kuantum Bant Kartuşu
+[NAME ES]Cartucho de Cinta Cuántica
+[NAME PB]Cartucho de Fita Quântica
+[NAME JA]量子テープカートリッジ
+[NAME CH]量子磁带卡带
+[NAME CT]量子磁帶卡匣
+[NAME IT]Cartuccia Nastro Quantico
+[NAME FR]Cartouche de Bande Quantique
+[NAME PL]Kaseta Taśmy Kwantowej
+[NAME UA]Картридж Квантової Стрічки
+[NAME CZ]Kazeta Kvantové Pásky
+[NAME TH]ตลับเทปควอนตัม
+[NAME RU]Квантовый Картридж Ленты
+[DATE]JAN 2027
+[RES POINTS]5000
+[PRICE]799000
+[DEV COSTS]1600000
+[TECHLEVEL]9
+[ONLY_HANDHELD]
+
+[ID]79
+[TYP]3
+[NAME EN]Universal Storage Fabric (USF)
+[NAME GE]Universelles Speichergewebe (USF)
+[NAME TU]Evrensel Depolama Yapısı (USF)
+[NAME ES]Tejido de Almacenamiento Universal (USF)
+[NAME PB]Tecido de Armazenamento Universal (USF)
+[NAME JA]ユニバーサルストレージファブリック（USF）
+[NAME CH]通用存储结构（USF）
+[NAME CT]通用儲存結構（USF）
+[NAME IT]Tessuto di Archiviazione Universale (USF)
+[NAME FR]Tissu de Stockage Universel (USF)
+[NAME PL]Uniwersalna Struktura Pamięci (USF)
+[NAME UA]Універсальна Структура Зберігання (USF)
+[NAME CZ]Univerzální Úložná Struktura (USF)
+[NAME TH]โครงสร้างการจัดเก็บแบบสากล (USF)
+[NAME RU]Универсальная Хранилищная Сеть (USF)
+[DATE]JAN 2030
+[RES POINTS]5000
+[PRICE]1099000
+[DEV COSTS]2200000
+[TECHLEVEL]9
+
+////////////////////////////////////////////////////////////////////
+
+[ID]80
+[TYP]7
+[NAME EN]Controller [TYPE 1]
+[NAME GE]Controller I
+[NAME TU]Kontrolcü I
+[NAME ES]Controlador I
+[NAME PB]Controle I
+[NAME JA]コントローラー 第1世代
+[NAME CH]第一代手柄
+[NAME CT]第一代控制器
+[NAME IT]Controller I
+[NAME FR]Manette I
+[NAME PL]Kontroler I
+[NAME UA]Контролер I
+[NAME CZ]Ovladač I
+[NAME TH]คอนโทรลเลอร์ I
+[NAME RU]Контроллер I
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]0
+[DEV COSTS]180000
+[TECHLEVEL]1
+[NEED-1]45
+[ONLY_STATIONARY]
+
+[ID]81
+[TYP]7
+[NAME EN]Controller [TYPE 2]
+[NAME GE]Controller II
+[NAME TU]Kontrolcü II
+[NAME ES]Controlador II
+[NAME PB]Controle II
+[NAME JA]コントローラー 第2世代
+[NAME CH]第二代手柄
+[NAME CT]第二代控制器
+[NAME IT]Controller II
+[NAME FR]Manette II
+[NAME PL]Kontroler II
+[NAME UA]Контролер II
+[NAME CZ]Ovladač II
+[NAME TH]คอนโทรลเลอร์ II
+[NAME RU]Контроллер II
+[DATE]FEB 1982
+[RES POINTS]1000
+[PRICE]250000
+[DEV COSTS]500000
+[TECHLEVEL]2
+[NEED-1]45
+[ONLY_STATIONARY]
+
+[ID]82
+[TYP]7
+[NAME EN]Controller [TYPE 3]
+[NAME GE]Controller III
+[NAME TU]Kontrolcü III
+[NAME ES]Controlador III
+[NAME PB]Controle III
+[NAME JA]コントローラー 第3世代
+[NAME CH]第三代手柄
+[NAME CT]第三代控制器
+[NAME IT]Controller III
+[NAME FR]Manette III
+[NAME PL]Kontroler III
+[NAME UA]Контролер III
+[NAME CZ]Ovladač III
+[NAME TH]คอนโทรลเลอร์ III
+[NAME RU]Контроллер III
+[DATE]JUN 1986
+[RES POINTS]1500
+[PRICE]500000
+[DEV COSTS]1200000
+[TECHLEVEL]3
+[NEED-1]45
+[ONLY_STATIONARY]
+
+[ID]83
+[TYP]7
+[NAME EN]Modern controller [TYPE 1]
+[NAME GE]Moderner Controller I
+[NAME TU]Modern Kontrolcü I
+[NAME ES]Controlador moderno I
+[NAME PB]Controle moderno I
+[NAME JA]新型コントローラー 第1世代
+[NAME CH]现代手柄1型
+[NAME CT]第一期近代控制器
+[NAME IT]Controller moderno I
+[NAME FR]Manette moderne I
+[NAME PL]Nowoczesny Kontroler I
+[NAME UA]Сучасний контролер I
+[NAME CZ]Moderní ovladač I
+[NAME TH]คอนโทรลเลอร์สมัยใหม่ I
+[NAME RU]Совр. Контроллер I
+[DATE]AUG 1992
+[RES POINTS]2000
+[PRICE]1000000
+[DEV COSTS]2000000
+[TECHLEVEL]4
+[NEED-1]51
+[ONLY_STATIONARY]
+
+[ID]84
+[TYP]7
+[NAME EN]Modern controller [TYPE 2]
+[NAME GE]Moderner Controller II
+[NAME TU]Modern Kontrolcü II
+[NAME ES]Controlador moderno II
+[NAME PB]Controle moderno II
+[NAME JA]新型コントローラー 第2世代
+[NAME CH]现代手柄2型
+[NAME CT]第二期近代控制器
+[NAME IT]Controller moderno II
+[NAME FR]Manette moderne II
+[NAME PL]Nowoczesny Kontroler II
+[NAME UA]Сучасний контролер II
+[NAME CZ]Moderní ovladač II
+[NAME TH]คอนโทรลเลอร์สมัยใหม่ II
+[NAME RU]Совр. Контроллер II
+[DATE]DEC 1997
+[RES POINTS]2500
+[PRICE]2500000
+[DEV COSTS]5000000
+[TECHLEVEL]5
+[NEED-1]51
+[ONLY_STATIONARY]
+
+[ID]85
+[TYP]7
+[NAME EN]Modern controller [TYPE 3]
+[NAME GE]Moderner Controller III
+[NAME TU]Modern Kontrolcü III
+[NAME ES]Controlador moderno III
+[NAME PB]Controle moderno III
+[NAME JA]新型コントローラー 第3世代
+[NAME CH]现代手柄3型
+[NAME CT]第三期近代控制器
+[NAME IT]Controller moderno III
+[NAME FR]Manette moderne III
+[NAME PL]Nowoczesny Kontroler III
+[NAME UA]Сучасний контролер III
+[NAME CZ]Moderní ovladač III
+[NAME TH]คอนโทรลเลอร์สมัยใหม่ III
+[NAME RU]Совр. Контроллер III
+[DATE]MAY 2004
+[RES POINTS]3000
+[PRICE]5000000
+[DEV COSTS]10000000
+[TECHLEVEL]6
+[NEED-1]51
+[ONLY_STATIONARY]
+
+[ID]86
+[TYP]7
+[NAME EN]Modern controller [TYPE 4]
+[NAME GE]Moderner Controller IV
+[NAME TU]Modern Kontrolcü IV
+[NAME ES]Controlador moderno IV
+[NAME PB]Controle moderno IV
+[NAME JA]新型コントローラー 第4世代
+[NAME CH]现代手柄4型
+[NAME CT]第四期近代控制器
+[NAME IT]Controller moderno IV
+[NAME FR]Manette moderne IV
+[NAME PL]Nowoczesny Kontroler IV
+[NAME UA]Сучасний контролер IV
+[NAME CZ]Moderní ovladač IV
+[NAME TH]คอนโทรลเลอร์สมัยใหม่ IV
+[NAME RU]Совр. Контроллер IV
+[DATE]APR 2012
+[RES POINTS]3500
+[PRICE]7500000
+[DEV COSTS]15000000
+[TECHLEVEL]7
+[NEED-1]51
+[ONLY_STATIONARY]
+
+[ID]87
+[TYP]7
+[NAME EN]Modern controller [TYPE 5]
+[NAME GE]Moderner Controller V
+[NAME TU]Modern Kontrolcü V
+[NAME ES]Controlador moderno V
+[NAME PB]Controle moderno V
+[NAME JA]新型コントローラー 第5世代
+[NAME CH]现代手柄5型
+[NAME CT]第五期近代控制器
+[NAME IT]Controller moderno V
+[NAME FR]Manette moderne V
+[NAME PL]Nowoczesny Kontroler V
+[NAME UA]Сучасний контролер V
+[NAME CZ]Moderní ovladač V
+[NAME TH]คอนโทรลเลอร์สมัยใหม่ V
+[NAME RU]Совр. Контроллер V
+[DATE]AUG 2019
+[RES POINTS]4000
+[PRICE]10000000
+[DEV COSTS]20000000
+[TECHLEVEL]8
+[NEED-1]51
+[ONLY_STATIONARY]
+
+[ID]88
+[TYP]7
+[NAME EN]Modern controller [TYPE 6]
+[NAME GE]Moderner Controller VI
+[NAME TU]Modern Kontrolcü VI
+[NAME ES]Controlador moderno VI
+[NAME PB]Controle moderno VI
+[NAME JA]新型コントローラー 第6世代
+[NAME CH]Modern controller VI
+[NAME CT]第六期近代控制器
+[NAME IT]Controller moderno VI
+[NAME FR]Manette moderne VI
+[NAME PL]Nowoczesny Kontroler VI
+[NAME UA]Сучасний контролер VI
+[NAME CZ]Moderní ovladač VI
+[NAME TH]คอนโทรลเลอร์สมัยใหม่ VI
+[NAME RU]Совр. Контроллер VI
+[DATE]AUG 2026
+[RES POINTS]5000
+[PRICE]13000000
+[DEV COSTS]25000000
+[TECHLEVEL]9
+[NEED-1]51
+[ONLY_STATIONARY]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]89
+[TYP]9
+[NAME EN]1.2-Inch LED Segment Display
+[NAME GE]1,2-Zoll LED-Segmentanzeige
+[NAME TU]1.2 İnç LED Segment Ekran
+[NAME ES]Pantalla de Segmentos LED de 1.2 Pulgadas
+[NAME PB]Tela de Segmentos LED de 1,2 Polegadas
+[NAME JA]1.2インチLEDセグメントディスプレイ
+[NAME CH]1.2英寸LED段式显示屏
+[NAME CT]1.2英寸LED段式顯示器
+[NAME IT]Display a Segmenti LED da 1,2 Pollici
+[NAME FR]Affichage à Segments LED 1,2 Pouces
+[NAME PL]1,2-Calowy Wyświetlacz Segmentowy LED
+[NAME UA]1,2-Дюймовий Сегментний LED-Дисплей
+[NAME CZ]1,2palcový Segmentový LED Displej
+[NAME TH]จอแสดงผลแบบเซกเมนต์ LED ขนาด 1.2 นิ้ว
+[NAME RU]1,2-Дюймовый Сегментный LED-Дисплей
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+[ONLY_HANDHELD]
+
+[ID]90
+[TYP]9
+[NAME EN]Nintendo Game & Watch LCD
+[NAME GE]Nintendo Game & Watch LCD
+[NAME TU]Nintendo Game & Watch LCD
+[NAME ES]Nintendo Game & Watch LCD
+[NAME PB]Nintendo Game & Watch LCD
+[NAME JA]Nintendo Game & Watch LCD
+[NAME CH]Nintendo Game & Watch LCD
+[NAME CT]Nintendo Game & Watch LCD
+[NAME IT]Nintendo Game & Watch LCD
+[NAME FR]Nintendo Game & Watch LCD
+[NAME PL]Nintendo Game & Watch LCD
+[NAME UA]Nintendo Game & Watch LCD
+[NAME CZ]Nintendo Game & Watch LCD
+[NAME TH]Nintendo Game & Watch LCD
+[NAME RU]Nintendo Game & Watch LCD
+[DATE]APR 1980
+[RES POINTS]625
+[PRICE]150000
+[DEV COSTS]400000
+[TECHLEVEL]2
+[ONLY_HANDHELD]
+
+[ID]91
+[TYP]9
+[NAME EN]3.2-Inch Color LCD
+[NAME GE]3,2-Zoll Farb-LCD
+[NAME TU]3.2 İnç Renkli LCD
+[NAME ES]LCD a Color de 3.2 Pulgadas
+[NAME PB]LCD Colorido de 3,2 Polegadas
+[NAME JA]3.2インチカラーLCD
+[NAME CH]3.2英寸彩色LCD
+[NAME CT]3.2英寸彩色LCD
+[NAME IT]LCD a Colori da 3,2 Pollici
+[NAME FR]LCD Couleur 3,2 Pouces
+[NAME PL]3,2-Calowy Kolorowy LCD
+[NAME UA]3,2-Дюймовий Кольоровий LCD
+[NAME CZ]3,2palcový Barevný LCD
+[NAME TH]LCD สีขนาด 3.2 นิ้ว
+[NAME RU]3,2-Дюймовый Цветной LCD
+[DATE]OCT 1990
+[RES POINTS]1250
+[PRICE]200000
+[DEV COSTS]600000
+[TECHLEVEL]3
+[ONLY_HANDHELD]
+
+[ID]92
+[TYP]9
+[NAME EN]Game Boy Advance SP Front-Lit LCD
+[NAME GE]Game Boy Advance SP Front-Lit LCD
+[NAME TU]Game Boy Advance SP Front-Lit LCD
+[NAME ES]Game Boy Advance SP Front-Lit LCD
+[NAME PB]Game Boy Advance SP Front-Lit LCD
+[NAME JA]Game Boy Advance SP Front-Lit LCD
+[NAME CH]Game Boy Advance SP Front-Lit LCD
+[NAME CT]Game Boy Advance SP Front-Lit LCD
+[NAME IT]Game Boy Advance SP Front-Lit LCD
+[NAME FR]Game Boy Advance SP Front-Lit LCD
+[NAME PL]Game Boy Advance SP Front-Lit LCD
+[NAME UA]Game Boy Advance SP Front-Lit LCD
+[NAME CZ]Game Boy Advance SP Front-Lit LCD
+[NAME TH]Game Boy Advance SP Front-Lit LCD
+[NAME RU]Game Boy Advance SP Front-Lit LCD
+[DATE]FEB 2003
+[RES POINTS]1875
+[PRICE]250000
+[DEV COSTS]800000
+[TECHLEVEL]4
+[ONLY_HANDHELD]
+
+[ID]93
+[TYP]9
+[NAME EN]4.3-Inch Wide Color LCD
+[NAME GE]4,3-Zoll Breites Farb-LCD
+[NAME TU]4.3 İnç Geniş Renkli LCD
+[NAME ES]LCD de Color Ancho de 4.3 Pulgadas
+[NAME PB]LCD Colorido Amplo de 4,3 Polegadas
+[NAME JA]4.3インチワイドカラーLCD
+[NAME CH]4.3英寸宽色域LCD
+[NAME CT]4.3英寸寬色域LCD
+[NAME IT]LCD a Colori Ampio da 4,3 Pollici
+[NAME FR]LCD Couleur Large 4,3 Pouces
+[NAME PL]4,3-Calowy Szeroki Kolorowy LCD
+[NAME UA]4,3-Дюймовий Широкий Кольоровий LCD
+[NAME CZ]4,3palcový Široký Barevný LCD
+[NAME TH]LCD สีแบบกว้างขนาด 4.3 นิ้ว
+[NAME RU]4,3-Дюймовый Широкоформатный Цветной LCD
+[DATE]DEC 2004
+[RES POINTS]2500
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]5
+[ONLY_HANDHELD]
+
+[ID]94
+[TYP]9
+[NAME EN]5.0-Inch OLED Touchscreen
+[NAME GE]5,0-Zoll OLED-Touchscreen
+[NAME TU]5.0 İnç OLED Dokunmatik Ekran
+[NAME ES]Pantalla Táctil OLED de 5.0 Pulgadas
+[NAME PB]Tela Touch OLED de 5,0 Polegadas
+[NAME JA]5.0インチOLEDタッチスクリーン
+[NAME CH]5.0英寸OLED触控屏
+[NAME CT]5.0英寸OLED觸控螢幕
+[NAME IT]Touchscreen OLED da 5,0 Pollici
+[NAME FR]Écran Tactile OLED 5,0 Pouces
+[NAME PL]5,0-Calowy Ekran Dotykowy OLED
+[NAME UA]5,0-Дюймовий Сенсорний OLED-Екран
+[NAME CZ]5,0palcová OLED Dotyková Obrazovka
+[NAME TH]หน้าจอสัมผัส OLED ขนาด 5.0 นิ้ว
+[NAME RU]5,0-Дюймовый Сенсорный OLED-Экран
+[DATE]DEC 2011
+[RES POINTS]3125
+[PRICE]400000
+[DEV COSTS]1200000
+[TECHLEVEL]6
+[ONLY_HANDHELD]
+
+[ID]95
+[TYP]9
+[NAME EN]6.2-Inch IPS LCD Touchscreen
+[NAME GE]6,2-Zoll IPS-LCD-Touchscreen
+[NAME TU]6.2 İnç IPS LCD Dokunmatik Ekran
+[NAME ES]Pantalla Táctil IPS LCD de 6.2 Pulgadas
+[NAME PB]Tela Touch IPS LCD de 6,2 Polegadas
+[NAME JA]6.2インチIPS LCDタッチスクリーン
+[NAME CH]6.2英寸IPS LCD触控屏
+[NAME CT]6.2英寸IPS LCD觸控螢幕
+[NAME IT]Touchscreen IPS LCD da 6,2 Pollici
+[NAME FR]Écran Tactile IPS LCD 6,2 Pouces
+[NAME PL]6,2-Calowy Ekran Dotykowy IPS LCD
+[NAME UA]6,2-Дюймовий Сенсорний IPS LCD-Екран
+[NAME CZ]6,2palcová IPS LCD Dotyková Obrazovka
+[NAME TH]หน้าจอสัมผัส IPS LCD ขนาด 6.2 นิ้ว
+[NAME RU]6,2-Дюймовый Сенсорный IPS LCD-Экран
+[DATE]MAR 2017
+[RES POINTS]3750
+[PRICE]450000
+[DEV COSTS]1400000
+[TECHLEVEL]7
+[ONLY_HANDHELD]
+
+[ID]96
+[TYP]9
+[NAME EN]7.0-Inch OLED Touchscreen
+[NAME GE]7,0-Zoll OLED-Touchscreen
+[NAME TU]7.0 İnç OLED Dokunmatik Ekran
+[NAME ES]Pantalla Táctil OLED de 7.0 Pulgadas
+[NAME PB]Tela Touch OLED de 7,0 Polegadas
+[NAME JA]7.0インチOLEDタッチスクリーン
+[NAME CH]7.0英寸OLED触控屏
+[NAME CT]7.0英寸OLED觸控螢幕
+[NAME IT]Touchscreen OLED da 7,0 Pollici
+[NAME FR]Écran Tactile OLED 7,0 Pouces
+[NAME PL]7,0-Calowy Ekran Dotykowy OLED
+[NAME UA]7,0-Дюймовий Сенсорний OLED-Екран
+[NAME CZ]7,0palcová OLED Dotyková Obrazovka
+[NAME TH]หน้าจอสัมผัส OLED ขนาด 7.0 นิ้ว
+[NAME RU]7,0-Дюймовый Сенсорный OLED-Экран
+[DATE]OCT 2021
+[RES POINTS]4375
+[PRICE]500000
+[DEV COSTS]1600000
+[TECHLEVEL]8
+[ONLY_HANDHELD]
+
+[ID]97
+[TYP]9
+[NAME EN]8.0-Inch MicroLED HDR Touchscreen
+[NAME GE]8,0-Zoll MicroLED-HDR-Touchscreen
+[NAME TU]8.0 İnç MicroLED HDR Dokunmatik Ekran
+[NAME ES]Pantalla Táctil MicroLED HDR de 8.0 Pulgadas
+[NAME PB]Tela Touch MicroLED HDR de 8,0 Polegadas
+[NAME JA]8.0インチMicroLED HDRタッチスクリーン
+[NAME CH]8.0英寸MicroLED HDR触控屏
+[NAME CT]8.0英寸MicroLED HDR觸控螢幕
+[NAME IT]Touchscreen MicroLED HDR da 8,0 Pollici
+[NAME FR]Écran Tactile MicroLED HDR 8,0 Pouces
+[NAME PL]8,0-Calowy Ekran Dotykowy MicroLED HDR
+[NAME UA]8,0-Дюймовий Сенсорний MicroLED HDR-Екран
+[NAME CZ]8,0palcová MicroLED HDR Dotyková Obrazovka
+[NAME TH]หน้าจอสัมผัส MicroLED HDR ขนาด 8.0 นิ้ว
+[NAME RU]8,0-Дюймовый Сенсорный MicroLED HDR-Экран
+[DATE]JAN 2030
+[RES POINTS]5000
+[PRICE]600000
+[DEV COSTS]2000000
+[TECHLEVEL]9
+[ONLY_HANDHELD]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]98
+[TYP]4
+[NAME EN]Signetics NE555
+[NAME GE]Signetics NE555
+[NAME TU]Signetics NE555
+[NAME ES]Signetics NE555
+[NAME PB]Signetics NE555
+[NAME JA]Signetics NE555
+[NAME CH]Signetics NE555
+[NAME CT]Signetics NE555
+[NAME IT]Signetics NE555
+[NAME FR]Signetics NE555
+[NAME PL]Signetics NE555
+[NAME UA]Signetics NE555
+[NAME CZ]Signetics NE555
+[NAME TH]Signetics NE555
+[NAME RU]Signetics NE555
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+
+[ID]99
+[TYP]4
+[NAME EN]Atari TIA
+[NAME GE]Atari TIA
+[NAME TU]Atari TIA
+[NAME ES]Atari TIA
+[NAME PB]Atari TIA
+[NAME JA]Atari TIA
+[NAME CH]Atari TIA
+[NAME CT]Atari TIA
+[NAME IT]Atari TIA
+[NAME FR]Atari TIA
+[NAME PL]Atari TIA
+[NAME UA]Atari TIA
+[NAME CZ]Atari TIA
+[NAME TH]Atari TIA
+[NAME RU]Atari TIA
+[DATE]SEP 1977
+[RES POINTS]294
+[PRICE]150000
+[DEV COSTS]400000
+[TECHLEVEL]1
+
+[ID]100
+[TYP]4
+[NAME EN]SN76489 Digital Sound Generator
+[NAME GE]SN76489 Digitaler Tongenerator
+[NAME TU]SN76489 Dijital Ses Üreteci
+[NAME ES]Generador de Sonido Digital SN76489
+[NAME PB]Gerador de Som Digital SN76489
+[NAME JA]SN76489デジタルサウンドジェネレーター
+[NAME CH]SN76489数字声音发生器
+[NAME CT]SN76489數位聲音產生器
+[NAME IT]Generatore Sonoro Digitale SN76489
+[NAME FR]Générateur de Son Numérique SN76489
+[NAME PL]Cyfrowy Generator Dźwięku SN76489
+[NAME UA]Цифровий Звуковий Генератор SN76489
+[NAME CZ]Digitální Zvukový Generátor SN76489
+[NAME TH]เครื่องสร้างเสียงดิจิทัล SN76489
+[NAME RU]Цифровой Звуковой Генератор SN76489
+[DATE]OCT 1979
+[RES POINTS]588
+[PRICE]180000
+[DEV COSTS]500000
+[TECHLEVEL]1
+
+[ID]101
+[TYP]4
+[NAME EN]SID 6581 Analog Synth Chip
+[NAME GE]SID 6581 Analoger Synthesizer-Chip
+[NAME TU]SID 6581 Analog Sentezleyici Yongası
+[NAME ES]Chip de Síntesis Analógica SID 6581
+[NAME PB]Chip de Sintetizador Analógico SID 6581
+[NAME JA]SID 6581アナログシンセチップ
+[NAME CH]SID 6581模拟合成芯片
+[NAME CT]SID 6581類比合成晶片
+[NAME IT]Chip Sintetizzatore Analogico SID 6581
+[NAME FR]Puce de Synthèse Analogique SID 6581
+[NAME PL]Analogowy Chip Syntezatora SID 6581
+[NAME UA]Аналоговий Синтезаторний Чип SID 6581
+[NAME CZ]Analogový Synth Čip SID 6581
+[NAME TH]ชิปซินธิไซเซอร์แบบแอนะล็อก SID 6581
+[NAME RU]Аналоговый Синтезаторный Чип SID 6581
+[DATE]AUG 1982
+[RES POINTS]882
+[PRICE]250000
+[DEV COSTS]700000
+[TECHLEVEL]2
+
+[ID]102
+[TYP]4
+[NAME EN]Commodore Amiga Paula
+[NAME GE]Commodore Amiga Paula
+[NAME TU]Commodore Amiga Paula
+[NAME ES]Commodore Amiga Paula
+[NAME PB]Commodore Amiga Paula
+[NAME JA]Commodore Amiga Paula
+[NAME CH]Commodore Amiga Paula
+[NAME CT]Commodore Amiga Paula
+[NAME IT]Commodore Amiga Paula
+[NAME FR]Commodore Amiga Paula
+[NAME PL]Commodore Amiga Paula
+[NAME UA]Commodore Amiga Paula
+[NAME CZ]Commodore Amiga Paula
+[NAME TH]Commodore Amiga Paula
+[NAME RU]Commodore Amiga Paula
+[DATE]OCT 1985
+[RES POINTS]1176
+[PRICE]280000
+[DEV COSTS]800000
+[TECHLEVEL]3
+
+[ID]103
+[TYP]4
+[NAME EN]YM2612 FM Synth with PCM Support
+[NAME GE]YM2612 FM-Synthesizer mit PCM-Unterstützung
+[NAME TU]YM2612 FM Sentezleyici ve PCM Desteği
+[NAME ES]Sintetizador FM YM2612 con Soporte PCM
+[NAME PB]Sintetizador FM YM2612 com Suporte PCM
+[NAME JA]YM2612 FMシンセ（PCM対応）
+[NAME CH]YM2612 FM合成芯片（支持PCM）
+[NAME CT]YM2612 FM合成晶片（支援PCM）
+[NAME IT]Sintetizzatore FM YM2612 con Supporto PCM
+[NAME FR]Synthétiseur FM YM2612 avec Support PCM
+[NAME PL]YM2612 FM Syntezator z Obsługą PCM
+[NAME UA]FM-Синтезатор YM2612 з Підтримкою PCM
+[NAME CZ]FM Synth YM2612 s PCM Podporou
+[NAME TH]FM Synth YM2612 พร้อมรองรับ PCM
+[NAME RU]FM-Синтезатор YM2612 с Поддержкой PCM
+[DATE]OCT 1988
+[RES POINTS]1470
+[PRICE]320000
+[DEV COSTS]1000000
+[TECHLEVEL]3
+
+[ID]104
+[TYP]4
+[NAME EN]SPC700 Sample Playback Processor
+[NAME GE]SPC700 Sample-Wiedergabeprozessor
+[NAME TU]SPC700 Örnekleme İşlemcisi
+[NAME ES]Procesador de Reproducción de Muestras SPC700
+[NAME PB]Processador de Reprodução de Amostras SPC700
+[NAME JA]SPC700サンプル再生プロセッサ
+[NAME CH]SPC700样本播放处理器
+[NAME CT]SPC700樣本播放處理器
+[NAME IT]Processore di Riproduzione Campioni SPC700
+[NAME FR]Processeur de Lecture d'Échantillons SPC700
+[NAME PL]Procesor Odtwarzania Próbek SPC700
+[NAME UA]Процесор Відтворення Зразків SPC700
+[NAME CZ]Procesor Přehrávání Vzorků SPC700
+[NAME TH]โปรเซสเซอร์เล่นเสียงตัวอย่าง SPC700
+[NAME RU]Процессор Воспроизведения Сэмплов SPC700
+[DATE]NOV 1990
+[RES POINTS]1764
+[PRICE]360000
+[DEV COSTS]1200000
+[TECHLEVEL]3
+
+[ID]105
+[TYP]4
+[NAME EN]Ricoh RF5C164
+[NAME GE]Ricoh RF5C164
+[NAME TU]Ricoh RF5C164
+[NAME ES]Ricoh RF5C164
+[NAME PB]Ricoh RF5C164
+[NAME JA]Ricoh RF5C164
+[NAME CH]Ricoh RF5C164
+[NAME CT]Ricoh RF5C164
+[NAME IT]Ricoh RF5C164
+[NAME FR]Ricoh RF5C164
+[NAME PL]Ricoh RF5C164
+[NAME UA]Ricoh RF5C164
+[NAME CZ]Ricoh RF5C164
+[NAME TH]Ricoh RF5C164
+[NAME RU]Ricoh RF5C164
+[DATE]DEC 1991
+[RES POINTS]2058
+[PRICE]400000
+[DEV COSTS]1400000
+[TECHLEVEL]4
+
+[ID]106
+[TYP]4
+[NAME EN]Sony SPU
+[NAME GE]Sony SPU
+[NAME TU]Sony SPU
+[NAME ES]Sony SPU
+[NAME PB]Sony SPU
+[NAME JA]Sony SPU
+[NAME CH]Sony SPU
+[NAME CT]Sony SPU
+[NAME IT]Sony SPU
+[NAME FR]Sony SPU
+[NAME PL]Sony SPU
+[NAME UA]Sony SPU
+[NAME CZ]Sony SPU
+[NAME TH]Sony SPU
+[NAME RU]Sony SPU
+[DATE]DEC 1994
+[RES POINTS]2352
+[PRICE]450000
+[DEV COSTS]1600000
+[TECHLEVEL]4
+
+[ID]107
+[TYP]4
+[NAME EN]Creative Sound Blaster AWE64
+[NAME GE]Creative Sound Blaster AWE64
+[NAME TU]Creative Sound Blaster AWE64
+[NAME ES]Creative Sound Blaster AWE64
+[NAME PB]Creative Sound Blaster AWE64
+[NAME JA]Creative Sound Blaster AWE64
+[NAME CH]Creative Sound Blaster AWE64
+[NAME CT]Creative Sound Blaster AWE64
+[NAME IT]Creative Sound Blaster AWE64
+[NAME FR]Creative Sound Blaster AWE64
+[NAME PL]Creative Sound Blaster AWE64
+[NAME UA]Creative Sound Blaster AWE64
+[NAME CZ]Creative Sound Blaster AWE64
+[NAME TH]Creative Sound Blaster AWE64
+[NAME RU]Creative Sound Blaster AWE64
+[DATE]NOV 1996
+[RES POINTS]2646
+[PRICE]500000
+[DEV COSTS]1800000
+[TECHLEVEL]5
+
+[ID]108
+[TYP]4
+[NAME EN]Yamaha AICA
+[NAME GE]Yamaha AICA
+[NAME TU]Yamaha AICA
+[NAME ES]Yamaha AICA
+[NAME PB]Yamaha AICA
+[NAME JA]Yamaha AICA
+[NAME CH]Yamaha AICA
+[NAME CT]Yamaha AICA
+[NAME IT]Yamaha AICA
+[NAME FR]Yamaha AICA
+[NAME PL]Yamaha AICA
+[NAME UA]Yamaha AICA
+[NAME CZ]Yamaha AICA
+[NAME TH]Yamaha AICA
+[NAME RU]Yamaha AICA
+[DATE]NOV 1998
+[RES POINTS]2940
+[PRICE]550000
+[DEV COSTS]2000000
+[TECHLEVEL]5
+
+[ID]109
+[TYP]4
+[NAME EN]Sony SPU2
+[NAME GE]Sony SPU2
+[NAME TU]Sony SPU2
+[NAME ES]Sony SPU2
+[NAME PB]Sony SPU2
+[NAME JA]Sony SPU2
+[NAME CH]Sony SPU2
+[NAME CT]Sony SPU2
+[NAME IT]Sony SPU2
+[NAME FR]Sony SPU2
+[NAME PL]Sony SPU2
+[NAME UA]Sony SPU2
+[NAME CZ]Sony SPU2
+[NAME TH]Sony SPU2
+[NAME RU]Sony SPU2
+[DATE]MAR 2000
+[RES POINTS]3234
+[PRICE]600000
+[DEV COSTS]2200000
+[TECHLEVEL]5
+
+[ID]110
+[TYP]4
+[NAME EN]Creative Sound Blaster Audigy 2
+[NAME GE]Creative Sound Blaster Audigy 2
+[NAME TU]Creative Sound Blaster Audigy 2
+[NAME ES]Creative Sound Blaster Audigy 2
+[NAME PB]Creative Sound Blaster Audigy 2
+[NAME JA]Creative Sound Blaster Audigy 2
+[NAME CH]Creative Sound Blaster Audigy 2
+[NAME CT]Creative Sound Blaster Audigy 2
+[NAME IT]Creative Sound Blaster Audigy 2
+[NAME FR]Creative Sound Blaster Audigy 2
+[NAME PL]Creative Sound Blaster Audigy 2
+[NAME UA]Creative Sound Blaster Audigy 2
+[NAME CZ]Creative Sound Blaster Audigy 2
+[NAME TH]Creative Sound Blaster Audigy 2
+[NAME RU]Creative Sound Blaster Audigy 2
+[DATE]SEP 2002
+[RES POINTS]3528
+[PRICE]650000
+[DEV COSTS]2400000
+[TECHLEVEL]6
+
+[ID]111
+[TYP]4
+[NAME EN]Creative Sound Blaster X-Fi
+[NAME GE]Creative Sound Blaster X-Fi
+[NAME TU]Creative Sound Blaster X-Fi
+[NAME ES]Creative Sound Blaster X-Fi
+[NAME PB]Creative Sound Blaster X-Fi
+[NAME JA]Creative Sound Blaster X-Fi
+[NAME CH]Creative Sound Blaster X-Fi
+[NAME CT]Creative Sound Blaster X-Fi
+[NAME IT]Creative Sound Blaster X-Fi
+[NAME FR]Creative Sound Blaster X-Fi
+[NAME PL]Creative Sound Blaster X-Fi
+[NAME UA]Creative Sound Blaster X-Fi
+[NAME CZ]Creative Sound Blaster X-Fi
+[NAME TH]Creative Sound Blaster X-Fi
+[NAME RU]Creative Sound Blaster X-Fi
+[DATE]AUG 2005
+[RES POINTS]3822
+[PRICE]700000
+[DEV COSTS]2600000
+[TECHLEVEL]6
+
+[ID]112
+[TYP]4
+[NAME EN]ASUS Xonar Essence STX
+[NAME GE]ASUS Xonar Essence STX
+[NAME TU]ASUS Xonar Essence STX
+[NAME ES]ASUS Xonar Essence STX
+[NAME PB]ASUS Xonar Essence STX
+[NAME JA]ASUS Xonar Essence STX
+[NAME CH]ASUS Xonar Essence STX
+[NAME CT]ASUS Xonar Essence STX
+[NAME IT]ASUS Xonar Essence STX
+[NAME FR]ASUS Xonar Essence STX
+[NAME PL]ASUS Xonar Essence STX
+[NAME UA]ASUS Xonar Essence STX
+[NAME CZ]ASUS Xonar Essence STX
+[NAME TH]ASUS Xonar Essence STX
+[NAME RU]ASUS Xonar Essence STX
+[DATE]NOV 2008
+[RES POINTS]4116
+[PRICE]750000
+[DEV COSTS]2800000
+[TECHLEVEL]7
+
+[ID]113
+[TYP]4
+[NAME EN]AMD TrueAudio
+[NAME GE]AMD TrueAudio
+[NAME TU]AMD TrueAudio
+[NAME ES]AMD TrueAudio
+[NAME PB]AMD TrueAudio
+[NAME JA]AMD TrueAudio
+[NAME CH]AMD TrueAudio
+[NAME CT]AMD TrueAudio
+[NAME IT]AMD TrueAudio
+[NAME FR]AMD TrueAudio
+[NAME PL]AMD TrueAudio
+[NAME UA]AMD TrueAudio
+[NAME CZ]AMD TrueAudio
+[NAME TH]AMD TrueAudio
+[NAME RU]AMD TrueAudio
+[DATE]OCT 2013
+[RES POINTS]4410
+[PRICE]800000
+[DEV COSTS]3000000
+[TECHLEVEL]7
+
+[ID]114
+[TYP]4
+[NAME EN]Sony Tempest Engine
+[NAME GE]Sony Tempest Engine
+[NAME TU]Sony Tempest Engine
+[NAME ES]Sony Tempest Engine
+[NAME PB]Sony Tempest Engine
+[NAME JA]Sony Tempest Engine
+[NAME CH]Sony Tempest Engine
+[NAME CT]Sony Tempest Engine
+[NAME IT]Sony Tempest Engine
+[NAME FR]Sony Tempest Engine
+[NAME PL]Sony Tempest Engine
+[NAME UA]Sony Tempest Engine
+[NAME CZ]Sony Tempest Engine
+[NAME TH]Sony Tempest Engine
+[NAME RU]Sony Tempest Engine
+[DATE]NOV 2020
+[RES POINTS]4704
+[PRICE]850000
+[DEV COSTS]3200000
+[TECHLEVEL]8
+
+[ID]115
+[TYP]4
+[NAME EN]Neural Audio Co-Processor
+[NAME GE]Neuraler Audio-Co-Prozessor
+[NAME TU]Sinirsel Ses Yardımcı İşlemcisi
+[NAME ES]Coprocesador de Audio Neuronal
+[NAME PB]Coprocessador de Áudio Neural
+[NAME JA]ニューラルオーディオコプロセッサ
+[NAME CH]神经音频协处理器
+[NAME CT]神經音效協同處理器
+[NAME IT]Coprocessore Audio Neurale
+[NAME FR]Coprocesseur Audio Neuronal
+[NAME PL]Neuronalny Koprocesor Audio
+[NAME UA]Нейронний Аудіо Копроцесор
+[NAME CZ]Neurální Audio Koprocesor
+[NAME TH]โคโปรเซสเซอร์เสียงแบบ Neural
+[NAME RU]Нейронный Аудио Копроцессор
+[DATE]JAN 2030
+[RES POINTS]5000
+[PRICE]900000
+[DEV COSTS]3500000
+[TECHLEVEL]9
+
+////////////////////////////////////////////////////////////////////
+
+[ID]116
+[TYP]5
+[NAME EN]Rear Passive Ventilation Grille
+[NAME GE]Rückseitiges Passives Belüftungsgitter
+[NAME TU]Arka Pasif Havalandırma Izgarası
+[NAME ES]Rejilla de Ventilación Pasiva Trasera
+[NAME PB]Grade de Ventilação Passiva Traseira
+[NAME JA]背面パッシブ通気グリル
+[NAME CH]后部被动通风格栅
+[NAME CT]後方被動通風柵
+[NAME IT]Griglia di Ventilazione Passiva Posteriore
+[NAME FR]Grille de Ventilation Passive Arrière
+[NAME PL]Tylny Pasywny Kratka Wentylacyjna
+[NAME UA]Задня Пасивна Вентиляційна Решітка
+[NAME CZ]Zadní Pasivní Ventilační Mřížka
+[NAME TH]ตะแกรงระบายอากาศแบบพาสซีฟด้านหลัง
+[NAME RU]Задняя Пассивная Вентиляционная Решётка
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+[ONLY_STATIONARY]
+
+[ID]117
+[TYP]5
+[NAME EN]Apple III Heat Sink Chassis
+[NAME GE]Apple III Heat Sink Chassis
+[NAME TU]Apple III Heat Sink Chassis
+[NAME ES]Apple III Heat Sink Chassis
+[NAME PB]Apple III Heat Sink Chassis
+[NAME JA]Apple III Heat Sink Chassis
+[NAME CH]苹果 III Heat Sink Chassis
+[NAME CT]蘋果 III Heat Sink Chassis
+[NAME IT]Apple III Heat Sink Chassis
+[NAME FR]Apple III Heat Sink Chassis
+[NAME PL]Apple III Heat Sink Chassis
+[NAME UA]Apple III Heat Sink Chassis
+[NAME CZ]Apple III Heat Sink Chassis
+[NAME TH]Apple III Heat Sink Chassis
+[NAME RU]Apple III Heat Sink Chassis
+[DATE]NOV 1980
+[RES POINTS]714
+[PRICE]150000
+[DEV COSTS]500000
+[TECHLEVEL]2
+[ONLY_STATIONARY]
+
+
+[ID]118
+[TYP]5
+[NAME EN]Macintosh SE Cooling Fan
+[NAME GE]Macintosh SE Cooling Fan
+[NAME TU]Macintosh SE Cooling Fan
+[NAME ES]Macintosh SE Cooling Fan
+[NAME PB]Macintosh SE Cooling Fan
+[NAME JA]Macintosh SE Cooling Fan
+[NAME CH]Macintosh SE Cooling Fan
+[NAME CT]Macintosh SE Cooling Fan
+[NAME IT]Macintosh SE Cooling Fan
+[NAME FR]Macintosh SE Cooling Fan
+[NAME PL]Macintosh SE Cooling Fan
+[NAME UA]Macintosh SE Cooling Fan
+[NAME CZ]Macintosh SE Cooling Fan
+[NAME TH]Macintosh SE Cooling Fan
+[NAME RU]Macintosh SE Cooling Fan
+[DATE]MAR 1987
+[RES POINTS]1428
+[PRICE]250000
+[DEV COSTS]750000
+[TECHLEVEL]3
+[ONLY_STATIONARY]
+
+[ID]119
+[TYP]5
+[NAME EN]486 CPU Cooling Fan
+[NAME GE]486 CPU Cooling Fan
+[NAME TU]486 CPU Cooling Fan
+[NAME ES]486 CPU Cooling Fan
+[NAME PB]486 CPU Cooling Fan
+[NAME JA]486 CPU Cooling Fan
+[NAME CH]486 CPU Cooling Fan
+[NAME CT]486 CPU Cooling Fan
+[NAME IT]486 CPU Cooling Fan
+[NAME FR]486 CPU Cooling Fan
+[NAME PL]486 CPU Cooling Fan
+[NAME UA]486 CPU Cooling Fan
+[NAME CZ]486 CPU Cooling Fan
+[NAME TH]486 CPU Cooling Fan
+[NAME RU]486 CPU Cooling Fan
+[DATE]APR 1989
+[RES POINTS]2142
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]4
+[ONLY_STATIONARY]
+
+
+[ID]120
+[TYP]5
+[NAME EN]Sega Dreamcast Cooling Fan
+[NAME GE]Sega Dreamcast Cooling Fan
+[NAME TU]Sega Dreamcast Cooling Fan
+[NAME ES]Sega Dreamcast Cooling Fan
+[NAME PB]Sega Dreamcast Cooling Fan
+[NAME JA]Sega Dreamcast Cooling Fan
+[NAME CH]Sega Dreamcast Cooling Fan
+[NAME CT]Sega Dreamcast Cooling Fan
+[NAME IT]Sega Dreamcast Cooling Fan
+[NAME FR]Sega Dreamcast Cooling Fan
+[NAME PL]Sega Dreamcast Cooling Fan
+[NAME UA]Sega Dreamcast Cooling Fan
+[NAME CZ]Sega Dreamcast Cooling Fan
+[NAME TH]Sega Dreamcast Cooling Fan
+[NAME RU]Sega Dreamcast Cooling Fan
+[DATE]NOV 1998
+[RES POINTS]2856
+[PRICE]350000
+[DEV COSTS]1200000
+[TECHLEVEL]5
+[ONLY_STATIONARY]
+
+[ID]121
+[TYP]5
+[NAME EN]Power Mac G5 Liquid Cooling
+[NAME GE]Power Mac G5 Liquid Cooling
+[NAME TU]Power Mac G5 Liquid Cooling
+[NAME ES]Power Mac G5 Liquid Cooling
+[NAME PB]Power Mac G5 Liquid Cooling
+[NAME JA]Power Mac G5 Liquid Cooling
+[NAME CH]Power Mac G5 Liquid Cooling
+[NAME CT]Power Mac G5 Liquid Cooling
+[NAME IT]Power Mac G5 Liquid Cooling
+[NAME FR]Power Mac G5 Liquid Cooling
+[NAME PL]Power Mac G5 Liquid Cooling
+[NAME UA]Power Mac G5 Liquid Cooling
+[NAME CZ]Power Mac G5 Liquid Cooling
+[NAME TH]Power Mac G5 Liquid Cooling
+[NAME RU]Power Mac G5 Liquid Cooling
+[DATE]JUN 2004
+[RES POINTS]3570
+[PRICE]400000
+[DEV COSTS]1400000
+[TECHLEVEL]6
+[ONLY_STATIONARY]
+
+[ID]122
+[TYP]5
+[NAME EN]Xbox 360 Heat Pipe Cooler
+[NAME GE]Xbox 360 Heat Pipe Cooler
+[NAME TU]Xbox 360 Heat Pipe Cooler
+[NAME ES]Xbox 360 Heat Pipe Cooler
+[NAME PB]Xbox 360 Heat Pipe Cooler
+[NAME JA]Xbox 360 Heat Pipe Cooler
+[NAME CH]Xbox 360 Heat Pipe Cooler
+[NAME CT]Xbox 360 Heat Pipe Cooler
+[NAME IT]Xbox 360 Heat Pipe Cooler
+[NAME FR]Xbox 360 Heat Pipe Cooler
+[NAME PL]Xbox 360 Heat Pipe Cooler
+[NAME UA]Xbox 360 Heat Pipe Cooler
+[NAME CZ]Xbox 360 Heat Pipe Cooler
+[NAME TH]Xbox 360 Heat Pipe Cooler
+[NAME RU]Xbox 360 Heat Pipe Cooler
+[DATE]NOV 2005
+[RES POINTS]4284
+[PRICE]500000
+[DEV COSTS]1600000
+[TECHLEVEL]6
+[ONLY_STATIONARY]
+
+[ID]123
+[TYP]5
+[NAME EN]Xbox One Temperature-Controlled Fan
+[NAME GE]Xbox One Temperature-Controlled Fan
+[NAME TU]Xbox One Temperature-Controlled Fan
+[NAME ES]Xbox One Temperature-Controlled Fan
+[NAME PB]Xbox One Temperature-Controlled Fan
+[NAME JA]Xbox One Temperature-Controlled Fan
+[NAME CH]Xbox One Temperature-Controlled Fan
+[NAME CT]Xbox One Temperature-Controlled Fan
+[NAME IT]Xbox One Temperature-Controlled Fan
+[NAME FR]Xbox One Temperature-Controlled Fan
+[NAME PL]Xbox One Temperature-Controlled Fan
+[NAME UA]Xbox One Temperature-Controlled Fan
+[NAME CZ]Xbox One Temperature-Controlled Fan
+[NAME TH]Xbox One Temperature-Controlled Fan
+[NAME RU]Xbox One Temperature-Controlled Fan
+[DATE]NOV 2013
+[RES POINTS]4998
+[PRICE]600000
+[DEV COSTS]1800000
+[TECHLEVEL]7
+[ONLY_STATIONARY]
+
+[ID]124
+[TYP]5
+[NAME EN]Xbox One X Vapor Chamber
+[NAME GE]Xbox One X Vapor Chamber
+[NAME TU]Xbox One X Vapor Chamber
+[NAME ES]Xbox One X Vapor Chamber
+[NAME PB]Xbox One X Vapor Chamber
+[NAME JA]Xbox One X Vapor Chamber
+[NAME CH]Xbox One X Vapor Chamber
+[NAME CT]Xbox One X Vapor Chamber
+[NAME IT]Xbox One X Vapor Chamber
+[NAME FR]Xbox One X Vapor Chamber
+[NAME PL]Xbox One X Vapor Chamber
+[NAME UA]Xbox One X Vapor Chamber
+[NAME CZ]Xbox One X Vapor Chamber
+[NAME TH]Xbox One X Vapor Chamber
+[NAME RU]Xbox One X Vapor Chamber
+[DATE]NOV 2017
+[RES POINTS]4700
+[PRICE]600000
+[DEV COSTS]1800000
+[TECHLEVEL]8
+[ONLY_STATIONARY]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]125
+[TYP]6
+[NAME EN]Magnavox Odyssey Game Card
+[NAME GE]Magnavox Odyssey Game Card
+[NAME TU]Magnavox Odyssey Game Card
+[NAME ES]Magnavox Odyssey Game Card
+[NAME PB]Magnavox Odyssey Game Card
+[NAME JA]Magnavox Odyssey Game Card
+[NAME CH]Magnavox Odyssey Game Card
+[NAME CT]Magnavox Odyssey Game Card
+[NAME IT]Magnavox Odyssey Game Card
+[NAME FR]Magnavox Odyssey Game Card
+[NAME PL]Magnavox Odyssey Game Card
+[NAME UA]Magnavox Odyssey Game Card
+[NAME CZ]Magnavox Odyssey Game Card
+[NAME TH]Magnavox Odyssey Game Card
+[NAME RU]Magnavox Odyssey Game Card
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+
+[ID]126
+[TYP]6
+[NAME EN]Cassette Tape Data Storage (~100 KB)
+[NAME GE]Datenkassette (~100 KB)
+[NAME TU]Kaset Veri Depolama (~100 KB)
+[NAME ES]Almacenamiento de Datos en Cinta de Casete (~100 KB)
+[NAME PB]Armazenamento de Dados em Fita Cassete (~100 KB)
+[NAME JA]カセットテープデータストレージ（約100KB）
+[NAME CH]磁带数据存储（约100 KB）
+[NAME CT]磁帶資料儲存（約100 KB）
+[NAME IT]Memorizzazione Dati su Cassetta (~100 KB)
+[NAME FR]Stockage de Données sur Cassette (~100 Ko)
+[NAME PL]Magnetofonowa Taśma Danych (~100 KB)
+[NAME UA]Зберігання Даних на Касетній Стрічці (~100 КБ)
+[NAME CZ]Datové Úložiště na Kazetě (~100 KB)
+[NAME TH]การจัดเก็บข้อมูลด้วยเทปคาสเซ็ต (~100 KB)
+[NAME RU]Хранение Данных на Кассетной Ленте (~100 КБ)
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]100000
+[DEV COSTS]300000
+[TECHLEVEL]1
+[ONLY_STATIONARY]
+
+[ID]127
+[TYP]6
+[NAME EN]Milton Bradley Microvision Cartridge
+[NAME GE]Milton Bradley Microvision Cartridge
+[NAME TU]Milton Bradley Microvision Cartridge
+[NAME ES]Milton Bradley Microvision Cartridge
+[NAME PB]Milton Bradley Microvision Cartridge
+[NAME JA]Milton Bradley Microvision Cartridge
+[NAME CH]Milton Bradley Microvision Cartridge
+[NAME CT]Milton Bradley Microvision Cartridge
+[NAME IT]Milton Bradley Microvision Cartridge
+[NAME FR]Milton Bradley Microvision Cartridge
+[NAME PL]Milton Bradley Microvision Cartridge
+[NAME UA]Milton Bradley Microvision Cartridge
+[NAME CZ]Milton Bradley Microvision Cartridge
+[NAME TH]Milton Bradley Microvision Cartridge
+[NAME RU]Milton Bradley Microvision Cartridge
+[DATE]NOV 1979
+[RES POINTS]714
+[PRICE]150000
+[DEV COSTS]500000
+[TECHLEVEL]2
+[ONLY_HANDHELD]
+
+[ID]128
+[TYP]6
+[NAME EN]5.25-Inch Floppy Disk (160 KB)
+[NAME GE]5,25-Zoll-Diskette (160 KB)
+[NAME TU]5.25 İnç Disket (160 KB)
+[NAME ES]Disquete de 5.25 Pulgadas (160 KB)
+[NAME PB]Disquete de 5,25 Polegadas (160 KB)
+[NAME JA]5.25インチフロッピーディスク（160KB）
+[NAME CH]5.25英寸软盘（160 KB）
+[NAME CT]5.25英寸軟碟（160 KB）
+[NAME IT]Dischetto da 5,25 Pollici (160 KB)
+[NAME FR]Disquette 5,25 Pouces (160 Ko)
+[NAME PL]Dyskietka 5,25 Cala (160 KB)
+[NAME UA]Дискета 5,25 Дюйма (160 КБ)
+[NAME CZ]Disketa 5,25 Palce (160 KB)
+[NAME TH]ฟล็อปปี้ดิสก์ขนาด 5.25 นิ้ว (160 KB)
+[NAME RU]Дискета 5,25 Дюйма (160 КБ)
+[DATE]AUG 1981
+[RES POINTS]714
+[PRICE]150000
+[DEV COSTS]500000
+[TECHLEVEL]2
+[ONLY_STATIONARY]
+
+[ID]129
+[TYP]6
+[NAME EN]Game Boy Game Pak
+[NAME GE]Game Boy Game Pak
+[NAME TU]Game Boy Game Pak
+[NAME ES]Game Boy Game Pak
+[NAME PB]Game Boy Game Pak
+[NAME JA]Game Boy Game Pak
+[NAME CH]Game Boy Game Pak
+[NAME CT]Game Boy Game Pak
+[NAME IT]Game Boy Game Pak
+[NAME FR]Game Boy Game Pak
+[NAME PL]Game Boy Game Pak
+[NAME UA]Game Boy Game Pak
+[NAME CZ]Game Boy Game Pak
+[NAME TH]Game Boy Game Pak
+[NAME RU]Game Boy Game Pak
+[DATE]APR 1989
+[RES POINTS]1428
+[PRICE]250000
+[DEV COSTS]750000
+[TECHLEVEL]3
+[ONLY_HANDHELD]
+
+[ID]130
+[TYP]6
+[NAME EN]3.5-Inch Floppy Disk (1.44 MB)
+[NAME GE]3,5-Zoll-Diskette (1,44 MB)
+[NAME TU]3.5 İnç Disket (1.44 MB)
+[NAME ES]Disquete de 3.5 Pulgadas (1.44 MB)
+[NAME PB]Disquete de 3,5 Polegadas (1,44 MB)
+[NAME JA]3.5インチフロッピーディスク（1.44MB）
+[NAME CH]3.5英寸软盘（1.44 MB）
+[NAME CT]3.5英寸軟碟（1.44 MB）
+[NAME IT]Dischetto da 3,5 Pollici (1,44 MB)
+[NAME FR]Disquette 3,5 Pouces (1,44 Mo)
+[NAME PL]Dyskietka 3,5 Cala (1,44 MB)
+[NAME UA]Дискета 3,5 Дюйма (1,44 МБ)
+[NAME CZ]Disketa 3,5 Palce (1,44 MB)
+[NAME TH]ฟล็อปปี้ดิสก์ขนาด 3.5 นิ้ว (1.44 MB)
+[NAME RU]Дискета 3,5 Дюйма (1,44 МБ)
+[DATE]APR 1987
+[RES POINTS]1428
+[PRICE]250000
+[DEV COSTS]750000
+[TECHLEVEL]3
+[ONLY_STATIONARY]
+
+[ID]131
+[TYP]6
+[NAME EN]Sega Game Gear Cartridge
+[NAME GE]Sega Game Gear Cartridge
+[NAME TU]Sega Game Gear Cartridge
+[NAME ES]Sega Game Gear Cartridge
+[NAME PB]Sega Game Gear Cartridge
+[NAME JA]Sega Game Gear Cartridge
+[NAME CH]Sega Game Gear Cartridge
+[NAME CT]Sega Game Gear Cartridge
+[NAME IT]Sega Game Gear Cartridge
+[NAME FR]Sega Game Gear Cartridge
+[NAME PL]Sega Game Gear Cartridge
+[NAME UA]Sega Game Gear Cartridge
+[NAME CZ]Sega Game Gear Cartridge
+[NAME TH]Sega Game Gear Cartridge
+[NAME RU]Sega Game Gear Cartridge
+[DATE]OCT 1990
+[RES POINTS]2142
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]4
+[ONLY_HANDHELD]
+
+[ID]132
+[TYP]6
+[NAME EN]Sega Mega-CD Disc
+[NAME GE]Sega Mega-CD Disc
+[NAME TU]Sega Mega-CD Disc
+[NAME ES]Sega Mega-CD Disc
+[NAME PB]Sega Mega-CD Disc
+[NAME JA]Sega Mega-CD Disc
+[NAME CH]Sega Mega-CD Disc
+[NAME CT]Sega Mega-CD Disc
+[NAME IT]Sega Mega-CD Disc
+[NAME FR]Sega Mega-CD Disc
+[NAME PL]Sega Mega-CD Disc
+[NAME UA]Sega Mega-CD Disc
+[NAME CZ]Sega Mega-CD Disc
+[NAME TH]Sega Mega-CD Disc
+[NAME RU]Sega Mega-CD Disc
+[DATE]DEC 1991
+[RES POINTS]2142
+[PRICE]300000
+[DEV COSTS]1000000
+[TECHLEVEL]4
+[ONLY_STATIONARY]
+
+[ID]133
+[TYP]6
+[NAME EN]Game Boy Color Game Pak
+[NAME GE]Game Boy Color Game Pak
+[NAME TU]Game Boy Color Game Pak
+[NAME ES]Game Boy Color Game Pak
+[NAME PB]Game Boy Color Game Pak
+[NAME JA]Game Boy Color Game Pak
+[NAME CH]Game Boy Color Game Pak
+[NAME CT]Game Boy Color Game Pak
+[NAME IT]Game Boy Color Game Pak
+[NAME FR]Game Boy Color Game Pak
+[NAME PL]Game Boy Color Game Pak
+[NAME UA]Game Boy Color Game Pak
+[NAME CZ]Game Boy Color Game Pak
+[NAME TH]Game Boy Color Game Pak
+[NAME RU]Game Boy Color Game Pak
+[DATE]OCT 1998
+[RES POINTS]2856
+[PRICE]350000
+[DEV COSTS]1200000
+[TECHLEVEL]5
+[ONLY_HANDHELD]
+
+[ID]134
+[TYP]6
+[NAME EN]PlayStation CD-ROM
+[NAME GE]PlayStation CD-ROM
+[NAME TU]PlayStation CD-ROM
+[NAME ES]PlayStation CD-ROM
+[NAME PB]PlayStation CD-ROM
+[NAME JA]PlayStation CD-ROM
+[NAME CH]PlayStation CD-ROM
+[NAME CT]PlayStation CD-ROM
+[NAME IT]PlayStation CD-ROM
+[NAME FR]PlayStation CD-ROM
+[NAME PL]PlayStation CD-ROM
+[NAME UA]PlayStation CD-ROM
+[NAME CZ]PlayStation CD-ROM
+[NAME TH]PlayStation CD-ROM
+[NAME RU]PlayStation CD-ROM
+[DATE]DEC 1994
+[RES POINTS]2856
+[PRICE]350000
+[DEV COSTS]1200000
+[TECHLEVEL]5
+[ONLY_STATIONARY]
+
+[ID]135
+[TYP]6
+[NAME EN]Game Boy Advance Game Pak
+[NAME GE]Game Boy Advance Game Pak
+[NAME TU]Game Boy Advance Game Pak
+[NAME ES]Game Boy Advance Game Pak
+[NAME PB]Game Boy Advance Game Pak
+[NAME JA]Game Boy Advance Game Pak
+[NAME CH]Game Boy Advance Game Pak
+[NAME CT]Game Boy Advance Game Pak
+[NAME IT]Game Boy Advance Game Pak
+[NAME FR]Game Boy Advance Game Pak
+[NAME PL]Game Boy Advance Game Pak
+[NAME UA]Game Boy Advance Game Pak
+[NAME CZ]Game Boy Advance Game Pak
+[NAME TH]Game Boy Advance Game Pak
+[NAME RU]Game Boy Advance Game Pak
+[DATE]MAR 2001
+[RES POINTS]3570
+[PRICE]400000
+[DEV COSTS]1400000
+[TECHLEVEL]6
+[ONLY_HANDHELD]
+
+[ID]136
+[TYP]6
+[NAME EN]DVD-ROM Disc (4.7 GB)
+[NAME GE]DVD-ROM-Datenträger (4,7 GB)
+[NAME TU]DVD-ROM Disk (4.7 GB)
+[NAME ES]Disco DVD-ROM (4.7 GB)
+[NAME PB]Disco DVD-ROM (4,7 GB)
+[NAME JA]DVD-ROMディスク（4.7GB）
+[NAME CH]DVD-ROM光盘（4.7 GB）
+[NAME CT]DVD-ROM光碟（4.7 GB）
+[NAME IT]Disco DVD-ROM (4,7 GB)
+[NAME FR]Disque DVD-ROM (4,7 Go)
+[NAME PL]Dysk DVD-ROM (4,7 GB)
+[NAME UA]DVD-ROM Диск (4,7 ГБ)
+[NAME CZ]DVD-ROM Disk (4,7 GB)
+[NAME TH]แผ่น DVD-ROM (4.7 GB)
+[NAME RU]DVD-ROM Диск (4,7 ГБ)
+[DATE]NOV 1996
+[RES POINTS]3570
+[PRICE]400000
+[DEV COSTS]1400000
+[TECHLEVEL]6
+[ONLY_STATIONARY]
+
+[ID]137
+[TYP]6
+[NAME EN]Sony UMD
+[NAME GE]Sony UMD
+[NAME TU]Sony UMD
+[NAME ES]Sony UMD
+[NAME PB]Sony UMD
+[NAME JA]Sony UMD
+[NAME CH]Sony UMD
+[NAME CT]Sony UMD
+[NAME IT]Sony UMD
+[NAME FR]Sony UMD
+[NAME PL]Sony UMD
+[NAME UA]Sony UMD
+[NAME CZ]Sony UMD
+[NAME TH]Sony UMD
+[NAME RU]Sony UMD
+[DATE]DEC 2004
+[RES POINTS]4284
+[PRICE]500000
+[DEV COSTS]1600000
+[TECHLEVEL]6
+[ONLY_HANDHELD]
+
+[ID]138
+[TYP]6
+[NAME EN]Nintendo GameCube Game Disc
+[NAME GE]Nintendo GameCube Game Disc
+[NAME TU]Nintendo GameCube Game Disc
+[NAME ES]Nintendo GameCube Game Disc
+[NAME PB]Nintendo GameCube Game Disc
+[NAME JA]Nintendo GameCube Game Disc
+[NAME CH]Nintendo GameCube Game Disc
+[NAME CT]Nintendo GameCube Game Disc
+[NAME IT]Nintendo GameCube Game Disc
+[NAME FR]Nintendo GameCube Game Disc
+[NAME PL]Nintendo GameCube Game Disc
+[NAME UA]Nintendo GameCube Game Disc
+[NAME CZ]Nintendo GameCube Game Disc
+[NAME TH]Nintendo GameCube Game Disc
+[NAME RU]Nintendo GameCube Game Disc
+[DATE]SEP 2001
+[RES POINTS]4284
+[PRICE]500000
+[DEV COSTS]1600000
+[TECHLEVEL]6
+[ONLY_STATIONARY]
+
+[ID]139
+[TYP]6
+[NAME EN]HD-DVD Disc (15 GB)
+[NAME GE]HD-DVD-Datenträger (15 GB)
+[NAME TU]HD-DVD Disk (15 GB)
+[NAME ES]Disco HD-DVD (15 GB)
+[NAME PB]Disco HD-DVD (15 GB)
+[NAME JA]HD-DVDディスク（15GB）
+[NAME CH]HD-DVD光盘（15 GB）
+[NAME CT]HD-DVD光碟（15 GB）
+[NAME IT]Disco HD-DVD (15 GB)
+[NAME FR]Disque HD-DVD (15 Go)
+[NAME PL]Dysk HD-DVD (15 GB)
+[NAME UA]HD-DVD Диск (15 ГБ)
+[NAME CZ]HD-DVD Disk (15 GB)
+[NAME TH]แผ่น HD-DVD (15 GB)
+[NAME RU]HD-DVD Диск (15 ГБ)
+[DATE]MAR 2006
+[RES POINTS]4998
+[PRICE]600000
+[DEV COSTS]1800000
+[TECHLEVEL]7
+[ONLY_STATIONARY]
+
+[ID]140
+[TYP]6
+[NAME EN]Nintendo 3DS Game Card
+[NAME GE]Nintendo 3DS Game Card
+[NAME TU]Nintendo 3DS Game Card
+[NAME ES]Nintendo 3DS Game Card
+[NAME PB]Nintendo 3DS Game Card
+[NAME JA]Nintendo 3DS Game Card
+[NAME CH]Nintendo 3DS Game Card
+[NAME CT]Nintendo 3DS Game Card
+[NAME IT]Nintendo 3DS Game Card
+[NAME FR]Nintendo 3DS Game Card
+[NAME PL]Nintendo 3DS Game Card
+[NAME UA]Nintendo 3DS Game Card
+[NAME CZ]Nintendo 3DS Game Card
+[NAME TH]Nintendo 3DS Game Card
+[NAME RU]Nintendo 3DS Game Card
+[DATE]FEB 2011
+[RES POINTS]4998
+[PRICE]600000
+[DEV COSTS]1800000
+[TECHLEVEL]7
+[ONLY_HANDHELD]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]141
+[TYP]8
+[NAME EN]Case for Console [TYPE 1]
+[NAME GE]Gehäuse für stationäre Konsole [1]
+[NAME TU]Sabit Konsol Çantası [1]
+[NAME ES]Carcasa para consola estacionaria [1]
+[NAME PB]Carcaça para console fixo [1]
+[NAME JA]据え置き機筐体 [1]
+[NAME CH]Case for stationary console [1]
+[NAME CT]家用機機箱 [1]
+[NAME IT]Case per console fissa [1]
+[NAME FR]Boitier pour console fixe [1]
+[NAME PL]Obudowa do konsoli [1]
+[NAME UA]Корпус для стаціонарної консолі [1]
+[NAME CZ]Skříň pro stacionární konzoli [1]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [1]
+[NAME RU]Корпус стацион. консоли [1]
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]0
+[DEV COSTS]180000
+[TECHLEVEL]1
+[PIC]pCon0.png
+[ONLY_STATIONARY]
+
+[ID]142
+[TYP]8
+[NAME EN]Case for Console [TYPE 3]
+[NAME GE]Gehäuse für stationäre Konsole [3]
+[NAME TU]Sabit Konsol Çantası [3]
+[NAME ES]Carcasa para consola estacionaria [3]
+[NAME PB]Carcaça para console fixo [3]
+[NAME JA]据え置き機筐体 [3]
+[NAME CH]Case for stationary console [3]
+[NAME CT]家用機機箱 [3]
+[NAME IT]Case per console fissa [3]
+[NAME FR]Boitier pour console fixe [3]
+[NAME PL]Obudowa do konsoli [3]
+[NAME UA]Корпус для стаціонарної консолі [3]
+[NAME CZ]Skříň pro stacionární konzoli [3]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [3]
+[NAME RU]Корпус стацион. консоли [3]
+[DATE]FEB 1982
+[RES POINTS]1000
+[PRICE]250000
+[DEV COSTS]500000
+[TECHLEVEL]2
+[PIC]pCon1.png
+[ONLY_STATIONARY]
+
+[ID]143
+[TYP]8
+[NAME EN]Case for Console [TYPE 5]
+[NAME GE]Gehäuse für stationäre Konsole [5]
+[NAME TU]Sabit Konsol Çantası [5]
+[NAME ES]Carcasa para consola estacionaria [5]
+[NAME PB]Carcaça para console fixo [5]
+[NAME JA]据え置き機筐体 [5]
+[NAME CH]Case for stationary console [5]
+[NAME CT]家用機機箱 [5]
+[NAME IT]Case per console fissa [5]
+[NAME FR]Boitier pour console fixe [5]
+[NAME PL]Obudowa do konsoli [5]
+[NAME UA]Корпус для стаціонарної консолі [5]
+[NAME CZ]Skříň pro stacionární konzoli [5]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [5]
+[NAME RU]Корпус стацион. консоли [5]
+[DATE]JUN 1986
+[RES POINTS]1500
+[PRICE]500000
+[DEV COSTS]1200000
+[TECHLEVEL]3
+[PIC]pCon2.png
+[ONLY_STATIONARY]
+
+[ID]144
+[TYP]8
+[NAME EN]Case for Console [TYPE 7]
+[NAME GE]Gehäuse für stationäre Konsole [7]
+[NAME TU]Sabit Konsol Çantası [7]
+[NAME ES]Carcasa para consola estacionaria [7]
+[NAME PB]Carcaça para console fixo [7]
+[NAME JA]据え置き機筐体 [7]
+[NAME CH]Case for stationary console [7]
+[NAME CT]家用機機箱 [7]
+[NAME IT]Case per console fissa [7]
+[NAME FR]Boitier pour console fixe [7]
+[NAME PL]Obudowa do konsoli [7]
+[NAME UA]Корпус для стаціонарної консолі [7]
+[NAME CZ]Skříň pro stacionární konzoli [7]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [7]
+[NAME RU]Корпус стацион. консоли [7]
+[DATE]AUG 1992
+[RES POINTS]2000
+[PRICE]1000000
+[DEV COSTS]2000000
+[TECHLEVEL]4
+[PIC]pCon3.png
+[ONLY_STATIONARY]
+
+[ID]145
+[TYP]8
+[NAME EN]Case for Console [TYPE 9]
+[NAME GE]Gehäuse für stationäre Konsole [9]
+[NAME TU]Sabit Konsol Çantası [9]
+[NAME ES]Carcasa para consola estacionaria [9]
+[NAME PB]Carcaça para console fixo [9]
+[NAME JA]据え置き機筐体 [9]
+[NAME CH]Case for stationary console [9]
+[NAME CT]家用機機箱 [9]
+[NAME IT]Case per console fissa [9]
+[NAME FR]Boitier pour console fixe [9]
+[NAME PL]Obudowa do konsoli [9]
+[NAME UA]Корпус для стаціонарної консолі [9]
+[NAME CZ]Skříň pro stacionární konzoli [9]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [9]
+[NAME RU]Корпус стацион. консоли [9]
+[DATE]DEC 1997
+[RES POINTS]2500
+[PRICE]2500000
+[DEV COSTS]5000000
+[TECHLEVEL]5
+[PIC]pCon4.png
+[ONLY_STATIONARY]
+
+[ID]146
+[TYP]8
+[NAME EN]Case for Console [TYPE 11]
+[NAME GE]Gehäuse für stationäre Konsole [11]
+[NAME TU]Sabit Konsol Çantası [11]
+[NAME ES]Carcasa para consola estacionaria [11]
+[NAME PB]Carcaça para console fixo [11]
+[NAME JA]据え置き機筐体 [11]
+[NAME CH]Case for stationary console [11]
+[NAME CT]家用機機箱 [11]
+[NAME IT]Case per console fissa [11]
+[NAME FR]Boitier pour console fixe [11]
+[NAME PL]Obudowa do konsoli [11]
+[NAME UA]Корпус для стаціонарної консолі [11]
+[NAME CZ]Skříň pro stacionární konzoli [11]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [11]
+[NAME RU]Корпус стацион. консоли [11]
+[DATE]MAY 2004
+[RES POINTS]3000
+[PRICE]5000000
+[DEV COSTS]10000000
+[TECHLEVEL]6
+[PIC]pCon5.png
+[ONLY_STATIONARY]
+
+[ID]147
+[TYP]8
+[NAME EN]Case for Console [TYPE 13]
+[NAME GE]Gehäuse für stationäre Konsole [13]
+[NAME TU]Sabit Konsol Çantası [13]
+[NAME ES]Carcasa para consola estacionaria [13]
+[NAME PB]Carcaça para console fixo [13]
+[NAME JA]据え置き機筐体 [13]
+[NAME CH]Case for stationary console [13]
+[NAME CT]家用機機箱 [13]
+[NAME IT]Case per console fissa [13]
+[NAME FR]Boitier pour console fixe [13]
+[NAME PL]Obudowa do konsoli [13]
+[NAME UA]Корпус для стаціонарної консолі [13]
+[NAME CZ]Skříň pro stacionární konzoli [13]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [13]
+[NAME RU]Корпус стацион. консоли [13]
+[DATE]APR 2012
+[RES POINTS]3500
+[PRICE]7500000
+[DEV COSTS]15000000
+[TECHLEVEL]7
+[PIC]pCon6.png
+[ONLY_STATIONARY]
+
+[ID]148
+[TYP]8
+[NAME EN]Case for Console [TYPE 15]
+[NAME GE]Gehäuse für stationäre Konsole [15]
+[NAME TU]Sabit Konsol Çantası [15]
+[NAME ES]Carcasa para consola estacionaria [15]
+[NAME PB]Carcaça para console fixo [15]
+[NAME JA]据え置き機筐体 [15]
+[NAME CH]Case for stationary console [15]
+[NAME CT]家用機機箱 [15]
+[NAME IT]Case per console fissa [15]
+[NAME FR]Boitier pour console fixe [15]
+[NAME PL]Obudowa do konsoli [15]
+[NAME UA]Корпус для стаціонарної консолі [15]
+[NAME CZ]Skříň pro stacionární konzoli [15]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [15]
+[NAME RU]Корпус стацион. консоли [15]
+[DATE]AUG 2017
+[RES POINTS]4000
+[PRICE]10000000
+[DEV COSTS]20000000
+[TECHLEVEL]8
+[PIC]pCon7.png
+[ONLY_STATIONARY]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]149
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 1]
+[NAME GE]Gehäuse für Handheld [1]
+[NAME TU]El Çantası [1]
+[NAME ES]Carcasa para consola portatil [1]
+[NAME PB]Carcaça para console portatil [1]
+[NAME JA]携帯機筐体 [1]
+[NAME CH]Case for handheld [1]
+[NAME CT]手提機機箱 [1]
+[NAME IT]Case per console portatile [1]
+[NAME FR]Boitier pour console portable [1]
+[NAME PL]Obudowa do konsoli przenośnej [1]
+[NAME UA]Корпус для портативної консолі [1]
+[NAME CZ]Skříň pro mobilní konzoli [1]
+[NAME TH]เคสสำหรับคอนโซลพกพา [1]
+[NAME RU]Корпус порт. консоли [1]
+[DATE]JAN 1976
+[RES POINTS]0
+[PRICE]0
+[DEV COSTS]180000
+[TECHLEVEL]1
+[PIC]pHand0.png
+[ONLY_HANDHELD]
+
+[ID]150
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 3]
+[NAME GE]Gehäuse für Handheld [3]
+[NAME TU]El Çantası [3]
+[NAME ES]Carcasa para consola portatil [3]
+[NAME PB]Carcaça para console portatil [3]
+[NAME JA]携帯機筐体 [3]
+[NAME CH]Case for handheld [3]
+[NAME CT]手提機機箱 [3]
+[NAME IT]Case per console portatile [3]
+[NAME FR]Boitier pour console portable [3]
+[NAME PL]Obudowa do konsoli przenośnej [3]
+[NAME UA]Корпус для портативної консолі [3]
+[NAME CZ]Skříň pro mobilní konzoli [3]
+[NAME TH]เคสสำหรับคอนโซลพกพา [3]
+[NAME RU]Корпус порт. консоли [3]
+[DATE]FEB 1982
+[RES POINTS]1000
+[PRICE]250000
+[DEV COSTS]500000
+[TECHLEVEL]2
+[PIC]pHand1.png
+[ONLY_HANDHELD]
+
+[ID]151
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 5]
+[NAME GE]Gehäuse für Handheld [5]
+[NAME TU]El Çantası [5]
+[NAME ES]Carcasa para consola portatil [5]
+[NAME PB]Carcaça para console portatil [5]
+[NAME JA]携帯機筐体 [5]
+[NAME CH]Case for handheld [5]
+[NAME CT]手提機機箱 [5]
+[NAME IT]Case per console portatile [5]
+[NAME FR]Boitier pour console portable [5]
+[NAME PL]Obudowa do konsoli przenośnej [5]
+[NAME UA]Корпус для портативної консолі [5]
+[NAME CZ]Skříň pro mobilní konzoli [5]
+[NAME TH]เคสสำหรับคอนโซลพกพา [5]
+[NAME RU]Корпус порт. консоли [5]
+[DATE]JUN 1986
+[RES POINTS]1500
+[PRICE]500000
+[DEV COSTS]1200000
+[TECHLEVEL]3
+[PIC]pHand2.png
+[ONLY_HANDHELD]
+
+[ID]152
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 7]
+[NAME GE]Gehäuse für Handheld [7]
+[NAME TU]El Çantası [7]
+[NAME ES]Carcasa para consola portatil [7]
+[NAME PB]Carcaça para console portatil [7]
+[NAME JA]携帯機筐体 [7]
+[NAME CH]Case for handheld [7]
+[NAME CT]手提機機箱 [7]
+[NAME IT]Case per console portatile [7]
+[NAME FR]Boitier pour console portable [7]
+[NAME PL]Obudowa do konsoli przenośnej [7]
+[NAME UA]Корпус для портативної консолі [7]
+[NAME CZ]Skříň pro mobilní konzoli [7]
+[NAME TH]เคสสำหรับคอนโซลพกพา [7]
+[NAME RU]Корпус порт. консоли [7]
+[DATE]AUG 1992
+[RES POINTS]2000
+[PRICE]1000000
+[DEV COSTS]2000000
+[TECHLEVEL]4
+[PIC]pHand3.png
+[ONLY_HANDHELD]
+
+[ID]153
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 9]
+[NAME GE]Gehäuse für Handheld [9]
+[NAME TU]El Çantası [9]
+[NAME ES]Carcasa para consola portatil [9]
+[NAME PB]Carcaça para console portatil [9]
+[NAME JA]携帯機筐体 [9]
+[NAME CH]Case for handheld [9]
+[NAME CT]手提機機箱 [9]
+[NAME IT]Case per console portatile [9]
+[NAME FR]Boitier pour console portable [9]
+[NAME PL]Obudowa do konsoli przenośnej [9]
+[NAME UA]Корпус для портативної консолі [9]
+[NAME CZ]Skříň pro mobilní konzoli [9]
+[NAME TH]เคสสำหรับคอนโซลพกพา [9]
+[NAME RU]Корпус порт. консоли [9]
+[DATE]DEC 1997
+[RES POINTS]2500
+[PRICE]2500000
+[DEV COSTS]5000000
+[TECHLEVEL]5
+[PIC]pHand4.png
+[ONLY_HANDHELD]
+
+[ID]154
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 11]
+[NAME GE]Gehäuse für Handheld [11]
+[NAME TU]El Çantası [11]
+[NAME ES]Carcasa para consola portatil [11]
+[NAME PB]Carcaça para console portatil [11]
+[NAME JA]携帯機筐体 [11]
+[NAME CH]Case for handheld [11]
+[NAME CT]手提機機箱 [11]
+[NAME IT]Case per console portatile [11]
+[NAME FR]Boitier pour console portable [11]
+[NAME PL]Obudowa do konsoli przenośnej [11]
+[NAME UA]Корпус для портативної консолі [11]
+[NAME CZ]Skříň pro mobilní konzoli [11]
+[NAME TH]เคสสำหรับคอนโซลพกพา [11]
+[NAME RU]Корпус порт. консоли [11]
+[DATE]MAY 2004
+[RES POINTS]3000
+[PRICE]5000000
+[DEV COSTS]10000000
+[TECHLEVEL]6
+[PIC]pHand5.png
+[ONLY_HANDHELD]
+
+[ID]155
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 13]
+[NAME GE]Gehäuse für Handheld [13]
+[NAME TU]El Çantası [13]
+[NAME ES]Carcasa para consola portatil [13]
+[NAME PB]Carcaça para console portatil [13]
+[NAME JA]携帯機筐体 [13]
+[NAME CH]Case for handheld [13]
+[NAME CT]手提機機箱 [13]
+[NAME IT]Case per console portatile [13]
+[NAME FR]Boitier pour console portable [13]
+[NAME PL]Obudowa do konsoli przenośnej [13]
+[NAME UA]Корпус для портативної консолі [13]
+[NAME CZ]Skříň pro mobilní konzoli [13]
+[NAME TH]เคสสำหรับคอนโซลพกพา [13]
+[NAME RU]Корпус порт. консоли [13]
+[DATE]APR 2012
+[RES POINTS]3500
+[PRICE]7500000
+[DEV COSTS]15000000
+[TECHLEVEL]7
+[PIC]pHand6.png
+[ONLY_HANDHELD]
+
+[ID]156
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 15]
+[NAME GE]Gehäuse für Handheld [15]
+[NAME TU]El Çantası [15]
+[NAME ES]Carcasa para consola portatil [15]
+[NAME PB]Carcaça para console portatil [15]
+[NAME JA]携帯機筐体 [15]
+[NAME CH]Case for handheld [15]
+[NAME CT]手提機機箱 [15]
+[NAME IT]Case per console portatile [15]
+[NAME FR]Boitier pour console portable [15]
+[NAME PL]Obudowa do konsoli przenośnej [15]
+[NAME UA]Корпус для портативної консолі [15]
+[NAME CZ]Skříň pro mobilní konzoli [15]
+[NAME TH]เคสสำหรับคอนโซลพกพา [15]
+[NAME RU]Корпус порт. консоли [15]
+[DATE]AUG 2019
+[RES POINTS]4000
+[PRICE]10000000
+[DEV COSTS]20000000
+[TECHLEVEL]8
+[PIC]pHand7.png
+[ONLY_HANDHELD]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]157
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 2]
+[NAME GE]Gehäuse für Handheld [2]
+[NAME TU]El Çantası [2]
+[NAME ES]Carcasa para consola portatil [2]
+[NAME PB]Carcaça para console portatil [2]
+[NAME JA]携帯機筐体 [2]
+[NAME CH]Case for handheld [2]
+[NAME CT]手提機機箱 [2]
+[NAME IT]Case per console portatile [2]
+[NAME FR]Boitier pour console portable [2]
+[NAME PL]Obudowa do konsoli przenośnej [2]
+[NAME UA]Корпус для портативної консолі [2]
+[NAME CZ]Skříň pro mobilní konzoli [2]
+[NAME TH]เคสสำหรับคอนโซลพกพา [2]
+[NAME RU]Корпус порт. консоли [2]
+[DATE]FEB 1978
+[RES POINTS]500
+[PRICE]200000
+[DEV COSTS]300000
+[TECHLEVEL]1
+[PIC]pHand0B.png
+[ONLY_HANDHELD]
+
+[ID]158
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 4]
+[NAME GE]Gehäuse für Handheld [4]
+[NAME TU]El Çantası [4]
+[NAME ES]Carcasa para consola portatil [4]
+[NAME PB]Carcaça para console portatil [4]
+[NAME JA]携帯機筐体 [4]
+[NAME CH]Case for handheld [4]
+[NAME CT]手提機機箱 [4]
+[NAME IT]Case per console portatile [4]
+[NAME FR]Boitier pour console portable [4]
+[NAME PL]Obudowa do konsoli przenośnej [4]
+[NAME UA]Корпус для портативної консолі [4]
+[NAME CZ]Skříň pro mobilní konzoli [4]
+[NAME TH]เคสสำหรับคอนโซลพกพา [4]
+[NAME RU]Корпус порт. консоли [4]
+[DATE]FEB 1984
+[RES POINTS]1200
+[PRICE]350000
+[DEV COSTS]700000
+[TECHLEVEL]2
+[PIC]pHand1B.png
+[ONLY_HANDHELD]
+
+[ID]159
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 6]
+[NAME GE]Gehäuse für Handheld [6]
+[NAME TU]El Çantası [6]
+[NAME ES]Carcasa para consola portatil [6]
+[NAME PB]Carcaça para console portatil [6]
+[NAME JA]携帯機筐体 [6]
+[NAME CH]Case for handheld [6]
+[NAME CT]手提機機箱 [6]
+[NAME IT]Case per console portatile [6]
+[NAME FR]Boitier pour console portable [6]
+[NAME PL]Obudowa do konsoli przenośnej [6]
+[NAME UA]Корпус для портативної консолі [6]
+[NAME CZ]Skříň pro mobilní konzoli [6]
+[NAME TH]เคสสำหรับคอนโซลพกพา [6]
+[NAME RU]Корпус порт. консоли [6]
+[DATE]JUN 1988
+[RES POINTS]1700
+[PRICE]700000
+[DEV COSTS]1500000
+[TECHLEVEL]3
+[PIC]pHand2B.png
+[ONLY_HANDHELD]
+
+[ID]160
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 8]
+[NAME GE]Gehäuse für Handheld [8]
+[NAME TU]El Çantası [8]
+[NAME ES]Carcasa para consola portatil [8]
+[NAME PB]Carcaça para console portatil [8]
+[NAME JA]携帯機筐体 [8]
+[NAME CH]Case for handheld [8]
+[NAME CT]手提機機箱 [8]
+[NAME IT]Case per console portatile [8]
+[NAME FR]Boitier pour console portable [8]
+[NAME PL]Obudowa do konsoli przenośnej [8]
+[NAME UA]Корпус для портативної консолі [8]
+[NAME CZ]Skříň pro mobilní konzoli [8]
+[NAME TH]เคสสำหรับคอนโซลพกพา [8]
+[NAME RU]Корпус порт. консоли [8]
+[DATE]AUG 1994
+[RES POINTS]2200
+[PRICE]1500000
+[DEV COSTS]2500000
+[TECHLEVEL]4
+[PIC]pHand3B.png
+[ONLY_HANDHELD]
+
+[ID]161
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 10]
+[NAME GE]Gehäuse für Handheld [10]
+[NAME TU]El Çantası [10]
+[NAME ES]Carcasa para consola portatil [10]
+[NAME PB]Carcaça para console portatil [10]
+[NAME JA]携帯機筐体 [10]
+[NAME CH]Case for handheld [10]
+[NAME CT]手提機機箱 [10]
+[NAME IT]Case per console portatile [10]
+[NAME FR]Boitier pour console portable [10]
+[NAME PL]Obudowa do konsoli przenośnej [10]
+[NAME UA]Корпус для портативної консолі [10]
+[NAME CZ]Skříň pro mobilní konzoli [10]
+[NAME TH]เคสสำหรับคอนโซลพกพา [10]
+[NAME RU]Корпус порт. консоли [10]
+[DATE]DEC 1999
+[RES POINTS]2700
+[PRICE]3000000
+[DEV COSTS]7000000
+[TECHLEVEL]5
+[PIC]pHand4B.png
+[ONLY_HANDHELD]
+
+[ID]162
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 12]
+[NAME GE]Gehäuse für Handheld [12]
+[NAME TU]El Çantası [12]
+[NAME ES]Carcasa para consola portatil [12]
+[NAME PB]Carcaça para console portatil [12]
+[NAME JA]携帯機筐体 [12]
+[NAME CH]Case for handheld [12]
+[NAME CT]手提機機箱 [12]
+[NAME IT]Case per console portatile [12]
+[NAME FR]Boitier pour console portable [12]
+[NAME PL]Obudowa do konsoli przenośnej [12]
+[NAME UA]Корпус для портативної консолі [12]
+[NAME CZ]Skříň pro mobilní konzoli [12]
+[NAME TH]เคสสำหรับคอนโซลพกพา [12]
+[NAME RU]Корпус порт. консоли [12]
+[DATE]MAY 2006
+[RES POINTS]3200
+[PRICE]6000000
+[DEV COSTS]12000000
+[TECHLEVEL]6
+[PIC]pHand5B.png
+[ONLY_HANDHELD]
+
+[ID]163
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 14]
+[NAME GE]Gehäuse für Handheld VII [14]
+[NAME TU]El Çantası [14]
+[NAME ES]Carcasa para consola portatil [14]
+[NAME PB]Carcaça para console portatil [14]
+[NAME JA]携帯機筐体 [14]
+[NAME CH]Case for handheld [14]
+[NAME CT]手提機機箱 [14]
+[NAME IT]Case per console portatile [14]
+[NAME FR]Boitier pour console portable [14]
+[NAME PL]Obudowa do konsoli przenośnej [14]
+[NAME UA]Корпус для портативної консолі [14]
+[NAME CZ]Skříň pro mobilní konzoli [14]
+[NAME TH]เคสสำหรับคอนโซลพกพา [14]
+[NAME RU]Корпус порт. консоли [14]
+[DATE]APR 2014
+[RES POINTS]3700
+[PRICE]8500000
+[DEV COSTS]17000000
+[TECHLEVEL]7
+[PIC]pHand6B.png
+[ONLY_HANDHELD]
+
+[ID]164
+[TYP]8
+[NAME EN]Case for Handheld [TYPE 16]
+[NAME GE]Gehäuse für Handheld [16]
+[NAME TU]El Çantası [16]
+[NAME ES]Carcasa para consola portatil [16]
+[NAME PB]Carcaça para console portatil [16]
+[NAME JA]携帯機筐体 [16]
+[NAME CH]Case for handheld [16]
+[NAME CT]手提機機箱 [16]
+[NAME IT]Case per console portatile [16]
+[NAME FR]Boitier pour console portable [16]
+[NAME PL]Obudowa do konsoli przenośnej [16]
+[NAME UA]Корпус для портативної консолі [16]
+[NAME CZ]Skříň pro mobilní konzoli [16]
+[NAME TH]เคสสำหรับคอนโซลพกพา [16]
+[NAME RU]Корпус порт. консоли [16]
+[DATE]AUG 2022
+[RES POINTS]5000
+[PRICE]13000000
+[DEV COSTS]23000000
+[TECHLEVEL]9
+[PIC]pHand7B.png
+[ONLY_HANDHELD]
+
+////////////////////////////////////////////////////////////////////
+
+[ID]165
+[TYP]8
+[NAME EN]Case for Console [TYPE 2]
+[NAME GE]Gehäuse für stationäre Konsole [2]
+[NAME TU]Sabit Konsol Çantası [2]
+[NAME ES]Carcasa para consola estacionaria [2]
+[NAME PB]Carcaça para console fixo [2]
+[NAME JA]据え置き機筐体 [2]
+[NAME CH]Case for stationary console [2]
+[NAME CT]家用機機箱 [2]
+[NAME IT]Case per console fissa [2]
+[NAME FR]Boitier pour console fixe [2]
+[NAME PL]Obudowa do konsoli [2]
+[NAME UA]Корпус для стаціонарної консолі [2]
+[NAME CZ]Skříň pro stacionární konzoli [2]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [2]
+[NAME RU]Корпус стацион. консоли [2]
+[DATE]JAN 1978
+[RES POINTS]500
+[PRICE]200000
+[DEV COSTS]300000
+[TECHLEVEL]1
+[PIC]pCon0B.png
+[ONLY_STATIONARY]
+
+[ID]166
+[TYP]8
+[NAME EN]Case for Console [TYPE 4]
+[NAME GE]Gehäuse für stationäre Konsole [4]
+[NAME TU]Sabit Konsol Çantası [4]
+[NAME ES]Carcasa para consola estacionaria [4]
+[NAME PB]Carcaça para console fixo [4]
+[NAME JA]据え置き機筐体 [4]
+[NAME CH]Case for stationary console [4]
+[NAME CT]家用機機箱 [4]
+[NAME IT]Case per console fissa [4]
+[NAME FR]Boitier pour console fixe [4]
+[NAME PL]Obudowa do konsoli [4]
+[NAME UA]Корпус для стаціонарної консолі [4]
+[NAME CZ]Skříň pro stacionární konzoli [4]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [4]
+[NAME RU]Корпус стацион. консоли [4]
+[DATE]FEB 1984
+[RES POINTS]1200
+[PRICE]350000
+[DEV COSTS]700000
+[TECHLEVEL]2
+[PIC]pCon1B.png
+[ONLY_STATIONARY]
+
+[ID]167
+[TYP]8
+[NAME EN]Case for Console [TYPE 6]
+[NAME GE]Gehäuse für stationäre Konsole [6]
+[NAME TU]Sabit Konsol Çantası [6]
+[NAME ES]Carcasa para consola estacionaria [6]
+[NAME PB]Carcaça para console fixo [6]
+[NAME JA]据え置き機筐体 [6]
+[NAME CH]Case for stationary console [6]
+[NAME CT]家用機機箱 [6]
+[NAME IT]Case per console fissa [6]
+[NAME FR]Boitier pour console fixe [6]
+[NAME PL]Obudowa do konsoli [6]
+[NAME UA]Корпус для стаціонарної консолі [6]
+[NAME CZ]Skříň pro stacionární konzoli [6]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [6]
+[NAME RU]Корпус стацион. консоли [6]
+[DATE]JUN 1988
+[RES POINTS]1700
+[PRICE]700000
+[DEV COSTS]1500000
+[TECHLEVEL]3
+[PIC]pCon2B.png
+[ONLY_STATIONARY]
+
+[ID]168
+[TYP]8
+[NAME EN]Case for Console [TYPE 8]
+[NAME GE]Gehäuse für stationäre Konsole [8]
+[NAME TU]Sabit Konsol Çantası [8]
+[NAME ES]Carcasa para consola estacionaria [8]
+[NAME PB]Carcaça para console fixo [8]
+[NAME JA]据え置き機筐体 [8]
+[NAME CH]Case for stationary console [8]
+[NAME CT]家用機機箱 [8]
+[NAME IT]Case per console fissa [8]
+[NAME FR]Boitier pour console fixe [8]
+[NAME PL]Obudowa do konsoli [8]
+[NAME UA]Корпус для стаціонарної консолі [8]
+[NAME CZ]Skříň pro stacionární konzoli [8]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [8]
+[NAME RU]Корпус стацион. консоли [8]
+[DATE]AUG 1994
+[RES POINTS]2200
+[PRICE]1500000
+[DEV COSTS]2500000
+[TECHLEVEL]4
+[PIC]pCon3B.png
+[ONLY_STATIONARY]
+
+[ID]169
+[TYP]8
+[NAME EN]Case for Console [TYPE 10]
+[NAME GE]Gehäuse für stationäre Konsole [10]
+[NAME TU]Sabit Konsol Çantası [10]
+[NAME ES]Carcasa para consola estacionaria [10]
+[NAME PB]Carcaça para console fixo [10]
+[NAME JA]据え置き機筐体 [10]
+[NAME CH]Case for stationary console [10]
+[NAME CT]家用機機箱 [10]
+[NAME IT]Case per console fissa [10]
+[NAME FR]Boitier pour console fixe [10]
+[NAME PL]Obudowa do konsoli [10]
+[NAME UA]Корпус для стаціонарної консолі [10]
+[NAME CZ]Skříň pro stacionární konzoli [10]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [10]
+[NAME RU]Корпус стацион. консоли [10]
+[DATE]DEC 1999
+[RES POINTS]2700
+[PRICE]3000000
+[DEV COSTS]7000000
+[TECHLEVEL]5
+[PIC]pCon4B.png
+[ONLY_STATIONARY]
+
+[ID]170
+[TYP]8
+[NAME EN]Case for Console [TYPE 12]
+[NAME GE]Gehäuse für stationäre Konsole [12]
+[NAME TU]Sabit Konsol Çantası [12]
+[NAME ES]Carcasa para consola estacionaria [12]
+[NAME PB]Carcaça para console fixo [12]
+[NAME JA]据え置き機筐体 [12]
+[NAME CH]Case for stationary console [12]
+[NAME CT]家用機機箱 [12]
+[NAME IT]Case per console fissa [12]
+[NAME FR]Boitier pour console fixe [12]
+[NAME PL]Obudowa do konsoli [12]
+[NAME UA]Корпус для стаціонарної консолі [12]
+[NAME CZ]Skříň pro stacionární konzoli [12]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [12]
+[NAME RU]Корпус стацион. консоли [12]
+[DATE]MAY 2006
+[RES POINTS]3200
+[PRICE]6000000
+[DEV COSTS]12000000
+[TECHLEVEL]6
+[PIC]pCon5B.png
+[ONLY_STATIONARY]
+
+[ID]171
+[TYP]8
+[NAME EN]Case for Console [TYPE 14]
+[NAME GE]Gehäuse für stationäre Konsole [14]
+[NAME TU]Sabit Konsol Çantası [14]
+[NAME ES]Carcasa para consola estacionaria [14]
+[NAME PB]Carcaça para console fixo [14]
+[NAME JA]据え置き機筐体 [14]
+[NAME CH]Case for stationary console [14]
+[NAME CT]家用機機箱 [14]
+[NAME IT]Case per console fissa [14]
+[NAME FR]Boitier pour console fixe [14]
+[NAME PL]Obudowa do konsoli [14]
+[NAME UA]Корпус для стаціонарної консолі [14]
+[NAME CZ]Skříň pro stacionární konzoli [14]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [14]
+[NAME RU]Корпус стацион. консоли [14]
+[DATE]APR 2014
+[RES POINTS]3700
+[PRICE]8500000
+[DEV COSTS]17000000
+[TECHLEVEL]7
+[PIC]pCon6B.png
+[ONLY_STATIONARY]
+
+[ID]172
+[TYP]8
+[NAME EN]Case for Console [TYPE 16]
+[NAME GE]Gehäuse für stationäre Konsole [16]
+[NAME TU]Sabit Konsol Çantası [16]
+[NAME ES]Carcasa para consola estacionaria [16]
+[NAME PB]Carcaça para console fixo [16]
+[NAME JA]据え置き機筐体 [16]
+[NAME CH]Case for stationary console [16]
+[NAME CT]家用機機箱 [16]
+[NAME IT]Case per console fissa [16]
+[NAME FR]Boitier pour console fixe [16]
+[NAME PL]Obudowa do konsoli [16]
+[NAME UA]Корпус для стаціонарної консолі [16]
+[NAME CZ]Skříň pro stacionární konzoli [16]
+[NAME TH]เคสสำหรับคอนโซลตั้งพื้น [16]
+[NAME RU]Корпус стацион. консоли [16]
+[DATE]AUG 2020
+[RES POINTS]5000
+[PRICE]13000000
+[DEV COSTS]23000000
+[TECHLEVEL]9
+[PIC]pCon7B.png
+[ONLY_STATIONARY]
+
+[ID]173
+[TYP]5
+[NAME EN]PlayStation 5 Liquid Metal Cooling
+[NAME GE]PlayStation 5 Liquid Metal Cooling
+[NAME TU]PlayStation 5 Liquid Metal Cooling
+[NAME ES]PlayStation 5 Liquid Metal Cooling
+[NAME PB]PlayStation 5 Liquid Metal Cooling
+[NAME JA]PlayStation 5 Liquid Metal Cooling
+[NAME CH]PlayStation 5 Liquid Metal Cooling
+[NAME CT]PlayStation 5 Liquid Metal Cooling
+[NAME IT]PlayStation 5 Liquid Metal Cooling
+[NAME FR]PlayStation 5 Liquid Metal Cooling
+[NAME PL]PlayStation 5 Liquid Metal Cooling
+[NAME UA]PlayStation 5 Liquid Metal Cooling
+[NAME CZ]PlayStation 5 Liquid Metal Cooling
+[NAME TH]PlayStation 5 Liquid Metal Cooling
+[NAME RU]PlayStation 5 Liquid Metal Cooling
+[DATE]NOV 2020
+[RES POINTS]4850
+[PRICE]650000
+[DEV COSTS]1900000
+[TECHLEVEL]9
+[ONLY_STATIONARY]
+
+[ID]174
+[TYP]5
+[NAME EN]High-Throughput Liquid Metal Cooling Array
+[NAME GE]Hochdurchsatz-Kühlarray mit Flüssigmetall
+[NAME TU]Yüksek Verimli Sıvı Metal Soğutma Dizisi
+[NAME ES]Conjunto de Refrigeración de Metal Líquido de Alto Rendimiento
+[NAME PB]Array de Resfriamento com Metal Líquido de Alta Vazão
+[NAME JA]高スループット液体金属冷却アレイ
+[NAME CH]高通量液态金属冷却阵列
+[NAME CT]高通量液態金屬冷卻陣列
+[NAME IT]Array di Raffreddamento ad Alto Flusso con Metallo Liquido
+[NAME FR]Ensemble de Refroidissement à Métal Liquide à Haut Débit
+[NAME PL]Zespół Chłodzenia z Cieczą Metaliczną o Wysokiej Przepustowości
+[NAME UA]Масив Охолодження з Рідким Металом Високої Пропускної Здатності
+[NAME CZ]Chladicí Pole s Kapalným Kovem Vysokého Průtoku
+[NAME TH]ชุดระบายความร้อนด้วยโลหะเหลวแบบประสิทธิภาพสูง
+[NAME RU]Охлаждающий Массив с Жидким Металлом Высокой Производительности
+[DATE]JAN 2030
+[RES POINTS]5100
+[PRICE]700000
+[DEV COSTS]2000000
+[TECHLEVEL]9
+[ONLY_STATIONARY]
+
+[ID]175
+[TYP]6
+[NAME EN]Nintendo Switch Game Card
+[NAME GE]Nintendo Switch Game Card
+[NAME TU]Nintendo Switch Game Card
+[NAME ES]Nintendo Switch Game Card
+[NAME PB]Nintendo Switch Game Card
+[NAME JA]Nintendo Switch Game Card
+[NAME CH]Nintendo Switch Game Card
+[NAME CT]Nintendo Switch Game Card
+[NAME IT]Nintendo Switch Game Card
+[NAME FR]Nintendo Switch Game Card
+[NAME PL]Nintendo Switch Game Card
+[NAME UA]Nintendo Switch Game Card
+[NAME CZ]Nintendo Switch Game Card
+[NAME TH]Nintendo Switch Game Card
+[NAME RU]Nintendo Switch Game Card
+[DATE]MAR 2017
+[RES POINTS]4700
+[PRICE]600000
+[DEV COSTS]1800000
+[TECHLEVEL]8
+[ONLY_HANDHELD]
+
+[ID]176
+[TYP]6
+[NAME EN]Ultra HD Blu-ray (100 GB)
+[NAME GE]Ultra HD Blu-ray (100 GB)
+[NAME TU]Ultra HD Blu-ray (100 GB)
+[NAME ES]Ultra HD Blu-ray (100 GB)
+[NAME PB]Ultra HD Blu-ray (100 GB)
+[NAME JA]Ultra HD Blu-ray (100 GB)
+[NAME CH]Ultra HD Blu-ray (100 GB)
+[NAME CT]Ultra HD Blu-ray (100 GB)
+[NAME IT]Ultra HD Blu-ray (100 GB)
+[NAME FR]Ultra HD Blu-ray (100 GB)
+[NAME PL]Ultra HD Blu-ray (100 GB)
+[NAME UA]Ultra HD Blu-ray (100 GB)
+[NAME CZ]Ultra HD Blu-ray (100 GB)
+[NAME TH]Ultra HD Blu-ray (100 GB)
+[NAME RU]Ultra HD Blu-ray (100 GB)
+[DATE]FEB 2016
+[RES POINTS]4700
+[PRICE]600000
+[DEV COSTS]1800000
+[TECHLEVEL]8
+[ONLY_STATIONARY]
+
+[ID]177
+[TYP]6
+[NAME EN]Nintendo Switch 2 Game Card
+[NAME GE]Nintendo Switch 2 Game Card
+[NAME TU]Nintendo Switch 2 Game Card
+[NAME ES]Nintendo Switch 2 Game Card
+[NAME PB]Nintendo Switch 2 Game Card
+[NAME JA]Nintendo Switch 2 Game Card
+[NAME CH]Nintendo Switch 2 Game Card
+[NAME CT]Nintendo Switch 2 Game Card
+[NAME IT]Nintendo Switch 2 Game Card
+[NAME FR]Nintendo Switch 2 Game Card
+[NAME PL]Nintendo Switch 2 Game Card
+[NAME UA]Nintendo Switch 2 Game Card
+[NAME CZ]Nintendo Switch 2 Game Card
+[NAME TH]Nintendo Switch 2 Game Card
+[NAME RU]Nintendo Switch 2 Game Card
+[DATE]JUN 2025
+[RES POINTS]5000
+[PRICE]700000
+[DEV COSTS]2000000
+[TECHLEVEL]9
+[ONLY_HANDHELD]
+
+[ID]178
+[TYP]6
+[NAME EN]Holographic Archival Disc (1 TB)
+[NAME GE]Holographischer Archivierungs-Datenträger (1 TB)
+[NAME TU]Holografik Arşiv Disk (1 TB)
+[NAME ES]Disco de Archivo Holográfico (1 TB)
+[NAME PB]Disco de Arquivamento Holográfico (1 TB)
+[NAME JA]ホログラフィックアーカイブディスク（1TB）
+[NAME CH]全息档案光盘（1 TB）
+[NAME CT]全息檔案光碟（1 TB）
+[NAME IT]Disco di Archivio Olografico (1 TB)
+[NAME FR]Disque d’Archivage Holographique (1 To)
+[NAME PL]Holograficzny Dysk Archiwalny (1 TB)
+[NAME UA]Голографічний Архівний Диск (1 ТБ)
+[NAME CZ]Holografický Archivní Disk (1 TB)
+[NAME TH]แผ่นดิสก์เก็บถาวรแบบโฮโลกราฟิก (1 TB)
+[NAME RU]Голографический Архивный Диск (1 ТБ)
+[DATE]JAN 2030
+[RES POINTS]5000
+[PRICE]700000
+[DEV COSTS]2000000
+[TECHLEVEL]9
+[ONLY_STATIONARY]
+
+[ID]180
+[TYP]0
+[NAME EN]Intel 80486DX2
+[NAME GE]Intel 80486DX2
+[NAME TU]Intel 80486DX2
+[NAME ES]Intel 80486DX2
+[NAME PB]Intel 80486DX2
+[NAME JA]Intel 80486DX2
+[NAME CH]Intel 80486DX2
+[NAME CT]Intel 80486DX2
+[NAME IT]Intel 80486DX2
+[NAME FR]Intel 80486DX2
+[NAME PL]Intel 80486DX2
+[NAME UA]Intel 80486DX2
+[NAME CZ]Intel 80486DX2
+[NAME TH]Intel 80486DX2
+[NAME RU]Intel 80486DX2
+[DATE]MAR 1992
+[RES POINTS]1100
+[PRICE]450000
+[DEV COSTS]1100000
+[TECHLEVEL]4
+
+[ID]181
+[TYP]0
+[NAME EN]Intel Pentium II
+[NAME GE]Intel Pentium II
+[NAME TU]Intel Pentium II
+[NAME ES]Intel Pentium II
+[NAME PB]Intel Pentium II
+[NAME JA]Intel Pentium II
+[NAME CH]Intel 奔腾 II
+[NAME CT]Intel 奔騰 II
+[NAME IT]Intel Pentium II
+[NAME FR]Intel Pentium II
+[NAME PL]Intel Pentium II
+[NAME UA]Intel Pentium II
+[NAME CZ]Intel Pentium II
+[NAME TH]Intel เพนเทียม II
+[NAME RU]Intel Pentium II
+[DATE]MAY 1997
+[RES POINTS]1350
+[PRICE]550000
+[DEV COSTS]1300000
+[TECHLEVEL]5
+
+[EOF]

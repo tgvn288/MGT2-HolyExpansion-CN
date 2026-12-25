@@ -1,0 +1,1192 @@
+﻿32X盒
+行动盒
+以太
+艾瑟拉
+阿尔法播放器
+街机大师
+街机播放器
+街机FX系统
+奥术方块
+奥术GO
+奥术站
+装甲方块
+装甲驱动
+装甲GO
+装甲玩
+装甲站
+星际刃 Pro
+星际芯片 Pro
+星际方块
+星际方块 Max
+星际方块 Prime
+星际方块 Zero
+星际框架 Infinite
+星际框架 Turbo
+星际GO
+星际手柄 Turbo
+星际玩
+星际机架 Lite
+星际壳 Edge
+星际壳 XL
+星际站
+星际宝库 Classic
+星际宝库 Edge
+星际宝库 Prime
+星际宝库 Pro
+亚特兰蒂斯
+亚特兰提克斯
+极光
+轴心驱动 Pro
+轴心玩 GO
+战斗方块
+战斗驱动
+战斗GO
+战斗装备 X
+战斗星球
+生物方块 9000
+生物方块 Z
+生物甲板 Mini
+生物框架 2.5
+生物框架 GO
+生物框架 Lite
+生物框架 Redux
+生物装备 GO
+生物手柄 64
+生物手柄 Mini
+生物壳 64
+生物壳 Z
+生物宝库 9000
+生物宝库 Xtreme
+黑盒 Prime
+黑方块
+黑驱动
+黑玩
+黑站
+卡迈恩
+卡米克斯
+频道 X
+奇美拉方块
+奇美拉驱动
+奇美拉玩
+克罗尼克斯
+柯罗诺斯
+钴蓝
+色彩方块
+色彩机器
+色彩站
+通讯系统
+对战核心
+对战方块
+对战GO
+对战玩
+对战站
+指令盒
+指令核心
+指令方块
+指令驱动
+指令玩
+核心玩 OS
+核心站 Elite
+科斯米克斯
+宇宙
+冷冻方块 Lite
+冷冻方块 Redux
+冷冻坞站 XL
+冷冻框架 Z
+冷冻节点 Z
+冷冻手柄 2.5
+冷冻手柄 GO
+冷冻壳 9000
+冷冻星球 Xtreme
+冷冻宝库 64
+冷冻宝库 Mini
+冷冻宝库 Redux
+冷冻宝库 Xtreme
+克莱昂方块
+克莱昂驱动
+克莱昂玩
+克莱昂星球
+水晶驱动
+水晶玩
+水晶站
+赛博方块系统
+赛博站 GO
+德尔塔方块
+德尔塔驱动
+德尔塔GO
+德尔塔玩
+德尔塔站
+海豚
+多尔菲克斯
+龙驱动
+梦驱动
+梦漂流
+梦漂流 GO
+梦漂流 Mini
+梦漂流 Pocket
+梦漂流 Redux
+梦漂流 Spark
+梦方块
+梦趣
+梦大师
+梦口袋
+梦符文
+梦星球
+梦星球 Classic
+梦星球 GO
+梦星球 Lite
+梦星球 Micro
+梦星球 Pocket
+梦星球 Pro
+梦星球 Spark
+梦站
+无人机方块
+无人机驱动
+无人机装备
+无人机玩
+无人机站
+杜兰戈
+杜兰科
+矮人方块
+回声
+回声方块系统
+回声站 Lite
+日食
+伊克利普索
+电光方块 Prime
+电光方块 Turbo
+电光方块 Zero
+电光引擎 V
+电光框架 Edge
+电光框架 Prime
+电光手柄 Classic
+电光手柄 Edge
+电光手柄 Max
+电光壳 Turbo
+电光平板 Edge
+电光宝库 Infinite
+电光宝库 Pro
+电光宝库 XL
+精灵装备
+附魔玩
+史诗驱动
+史诗玩
+史诗站
+外星方块
+外星驱动
+外星玩
+外星站
+寓言方块
+仙灵驱动
+仙灵玩
+仙灵站
+猎鹰
+通量方块
+通量驱动
+通量玩
+通量站
+原力方块
+原力驱动
+原力GO
+原力玩
+原力站
+前线方块
+前线驱动
+前线GO
+前线玩
+前线站
+趣童 Advance
+趣童 Color
+趣童 GO
+趣童 Micro
+趣童 Mini
+趣童 Pocket
+趣童 Spark
+趣装备
+聚变装备 Prime
+聚变玩核心
+盖亚
+盖乌斯
+银河方块
+银河GO
+银河玩
+银河站
+游戏盒
+游戏机器
+游戏 Max
+游戏多系统
+游戏站
+游戏视界
+游戏TEC
+游戏哥 GO
+游戏哥 Lite
+游戏哥 Micro
+游戏哥 Pocket
+游戏哥 Prime
+游戏哥 Spark
+游戏哥 XL
+游戏兄弟
+游戏冠军
+游戏冠军 Mini
+游戏儿童 Advance
+游戏儿童 GO
+游戏儿童 Mini
+游戏儿童 Pocket
+游戏儿童 Prime
+游戏儿童 Spark
+游戏儿童 X
+游戏伙计 Advance
+游戏伙计 GO
+游戏伙计 Lite
+游戏伙计 Pocket
+游戏伙计 Spark
+游戏FX
+游戏小子
+游戏王子
+游戏超人
+双子
+双子播放器
+创世纪播放器
+故障砖块 Prime
+故障核心 Infinite
+故障核心 Max
+故障核心 Prime
+故障核心 Zero
+故障方块 Turbo
+故障引擎 Prime
+故障框架 Edge
+故障装备 XL
+故障节点 Classic
+故障节点 Edge
+故障手柄 Infinite
+故障手柄 Max
+故障手柄 Pro
+故障手柄 XL
+故障机架 XL
+故障壳 Classic
+故障壳 Turbo
+故障壳 XL
+故障星球 Infinite
+故障站 404
+故障宝库 Infinite
+故障宝库 Max
+故障宝库 Prime
+故障宝库 XL
+故障宝库 Zero
+哥布林驱动
+哥布林GO
+哥布林玩
+重力盒
+重力方块
+重力玩
+重力站
+狮鹫驱动
+狮鹫GO
+狮鹫站
+赫克特雷克斯
+螺旋
+赫利克萨
+英雄方块
+英雄GO
+英雄装备
+家用街机系统
+家用盒
+家用站
+超能主机
+超能盒 Xtreme
+超能芯片 Lite
+超能方块互动
+超能方块 Mini
+超能方块 Xtreme
+超能方块 Z
+超能坞站 Xtreme
+超能框架 64
+超能装备 Lite
+超能手柄 2.5
+超能手柄 GO
+超能玩引擎
+超能壳 9000
+超能星球 Classic
+超能宝库 Mini
+超能宝库 Redux
+海伯利安
+无限玩 OS
+无限站 Pro
+英特尔方块
+英特尔驱动
+英特尔GO
+英特尔玩
+英特尔站
+智能趣 Prime
+智能站 Max
+离子
+艾奥诺斯
+木星
+朱庇特
+武士刀
+卡塔诺
+骑士盒
+骑士GO
+骑士玩
+传奇方块
+传奇驱动
+传奇星球
+洛克哈特
+山猫
+林克索
+麦哲伦
+麦哲龙
+魔法方块
+魔法GO
+魔法站
+法力方块
+法力玩
+法力站
+水手
+马里内克斯
+火星
+大师方块
+大师驱动
+大师引擎
+矩阵
+巨能方块
+巨能娱乐系统
+巨能游戏系统
+巨能方块 GO
+巨能方块 Lite
+巨能方块 Micro
+巨能方块 Pocket
+巨能方块 Prime
+巨能方块 Spark
+巨能方块 Z
+巨能掌机
+巨能乐 64
+巨能玩 64
+巨能玩 GO
+巨能玩 Lite
+巨能玩 Micro
+巨能玩 Mini
+巨能玩 Pocket
+巨能玩 Prime
+巨能玩 Spark
+梅林系统
+元盒 360
+元砖块 2.5
+元方块 9000
+元方块 Mini
+元驱动 Elite
+元框架 64
+元框架 Lite
+元装备 2.5
+元手柄 2.5
+元手柄 GO
+元手柄 Infinite
+元手柄 Z
+元壳 Lite
+元星球 Xtreme
+元宝库 Mini
+元宝库 Redux
+元宝库 Xtreme
+微型娱乐系统
+蜃景
+任务方块
+任务驱动
+任务玩
+任务星球
+任务站
+神秘玩
+秘术方块
+神话站
+神话驱动
+神话GO
+神话玩
+NX
+NX极限
+纳米刃 Lite
+纳米核心 Lite
+纳米方块 GO
+纳米坞站 Mini
+纳米框架 2.5
+纳米框架 64
+纳米框架 Lite
+纳米框架 Mini
+纳米玩科技
+纳米壳 9000
+纳米壳 Z
+纳米站 GO
+纳米宝库 9000
+纳米宝库 GO
+纳米宝库 Redux
+纳米宝库 Xtreme
+纳米宝库 Zero
+拿破仑
+纳波莱克斯
+星云方块
+星云驱动
+星云GO
+星云玩
+亡灵驱动
+亡灵玩
+亡灵站
+新刃 Pro
+新芯片 Mini
+新方块 2.5
+新方块 9000
+新方块 GO
+新方块 Mini
+新框架 64
+新框架 Lite
+新趣 GO
+新趣 Lite
+新趣 Mini
+新趣 Prime
+新趣 Spark
+新Lite
+新手柄 Redux
+新手柄 Xtreme
+新口袋 GO
+新平板 Mini
+新宝库 9000
+新宝库 GO
+新宝库 Z
+内普托
+海王星
+神经玩系统
+神经站 Lite
+次世代驱动
+次世代星球互动
+宁布拉
+雨云
+尼特里克
+硝基
+非任堂 DS GO
+非任堂 DS Lite
+非任堂 DS Max
+非任堂 DS Micro
+非任堂 DS Pocket
+非任堂 DS Prime
+非任堂 DS Spark
+非任堂 Flip
+非任堂 Flip GO
+非任堂 Flip Mini
+非任堂 Micro
+非任堂 Spark
+非任堂 Switch
+非任堂 Switch Lite
+非任堂 Switch Max
+非任堂 Switch Spark
+非任堂换趣
+新星
+新星方块
+新星方块 Prime
+新星GO
+新星玩
+新星玩引擎
+新星站
+诺维克斯
+奥德西
+奥德赛
+欧米伽
+欧米吉克斯
+全能芯片 Edge
+全能方块
+全能方块 Edge
+全能方块 GO
+全能方块 Infinite
+全能方块 Max
+全能方块 XL
+全能方块 Zero
+全能驱动
+全能框架 Max
+全能框架 XL
+全能装备 Turbo
+全能节点 Prime
+全能手柄 Prime
+全能手柄 Turbo
+全能玩
+全能玩核心 龙玩
+全能壳 Classic
+全能壳 Turbo
+全能站 Pro
+全能宝库 Pro
+全能扎尔
+在线盒
+作战方块
+作战GO
+作战装备
+作战玩
+作战站
+优选趣引擎
+优选站 GO
+神谕站
+神谕方块
+神谕玩
+神谕站
+轨道方块
+轨道驱动
+轨道玩
+轨道站
+奥比斯
+轨道驱动 Max
+轨道站 X
+奥布斯
+圣骑士方块
+圣骑士玩
+圣骑士站
+黑豹站
+黑豹系统
+佩加尼克斯
+飞马
+幻影能量盒
+幻影砖块 XL
+幻影方块 Infinite
+幻影方块 Max
+幻影方块 Prime
+幻影方块 Zero
+幻影框架 Edge
+幻影框架 Infinite
+幻影装备 GO
+幻影节点 XL
+幻影手柄 Classic
+幻影手柄 Prime
+幻影手柄 Pro
+幻影壳 Max
+幻影宝库 Prime
+幻影宝库 Turbo
+凤凰
+凤凰GO
+凤凰玩
+凤凰站
+像素核心 64
+像素方块 GO
+像素方块 Xtreme
+像素框架 Lite
+像素框架 Redux
+像素节点 GO
+像素手柄 64
+像素壳 Mini
+像素壳 Redux
+像素平板 9000
+像素宝库 2.5
+像素宝库 9000
+像素宝库 Z
+等离子方块
+等离子驱动
+等离子玩
+等离子站
+玩盒 720
+玩方块 Classic
+玩方块 GO
+玩方块 Mini
+玩方块 Pocket
+玩方块 Spark
+玩方块 Turbo
+玩形 GO
+玩形科技
+玩趣 2.5
+玩趣 GO
+玩趣 Lite
+玩趣 Max
+玩趣 Mini
+玩趣 Pocket
+玩趣 Spark
+玩趣可
+玩小子 GO
+玩小子 Lite
+玩小子 Micro
+玩小子 Prime
+玩小子 Spark
+玩小童
+玩逻辑 Edge
+玩逻辑 GO
+迷你玩
+玩网核心
+玩网聚变
+微玩
+口袋趣
+北极星
+波拉里克斯
+多边装备
+多边装备 GO
+多边装备 Lite
+多边装备 Max
+多边装备 Mini
+多边装备 Pocket
+多边装备 Spark
+多边迷你
+多边玩
+多边站 4K
+多边站 Edge
+多边站 GO
+多边站 Mini
+多边站 Pocket
+多边站 Prime
+多边站 Spark
+能量盒
+至臻趣互动
+至臻玩引擎
+真实计划
+普罗米修斯
+普罗米提克斯
+脉冲方块互动
+脉冲玩 GO
+昆提克斯
+量子
+量子盒 Xtreme
+量子砖块 Pro
+量子核心 Zero
+量子方块 Infinite
+量子方块 Prime
+量子坞站 Pro
+量子驱动 X
+量子框架 Classic
+量子框架 Edge
+量子节点 Edge
+量子手柄 Max
+量子手柄 Turbo
+量子手柄 Zero
+量子玩 Max
+量子星球 Zero
+量子宝库 XL
+类星体方块
+类星体GO
+类星体玩
+类星体站
+探索方块
+探索装备
+探索站
+真实互动系统
+侦察盒
+侦察方块
+侦察驱动
+侦察GO
+侦察站
+复古砖块 Prime
+复古核心 Z
+复古方块 2.5
+复古方块 Mini
+复古方块 Redux
+复古框架 2.5
+复古框架 Lite
+复古框架 Redux
+复古节点 64
+复古手柄 GO
+复古手柄 Z
+复古壳 64
+复古壳 9000
+复古宝库 64
+复古宝库 Xtreme
+雷沃站
+革命
+雷沃鲁克斯
+罗根
+游侠
+符文驱动
+符石 GO
+符石玩
+符石站
+军刀
+萨布里克
+萨特龙
+土星
+土星盒
+猩红
+斯嘉丽
+世嘉趣驱动
+世嘉创世纪 GO
+世嘉创世纪 Micro
+世嘉创世纪 Mini
+世嘉创世纪 Prime
+世嘉创世纪 Spark
+世嘉创世纪 Xtreme
+世嘉 Palm
+暗影装备
+暗影玩
+暗影站
+式熊
+式见
+智能站
+巫师方块
+巫师GO
+巫师玩
+特种部队方块
+特种部队驱动
+特种部队 GO
+特种部队玩
+特种部队站
+法术方块
+法术驱动
+法术GO
+法术站
+星门
+星卫
+平流层驱动 One
+平流层玩 Prime
+打击方块
+打击驱动
+打击GO
+打击玩
+打击站
+超级驱动
+超级站
+超级系统
+超级趣 9000
+超级趣 GO
+超级趣 Lite
+超级趣 Mini
+超级趣 Pocket
+超级趣 Prime
+超级趣 Spark
+超级趣盒
+超级Lite
+超级站 5
+超级站 Classic
+超级站 Edge
+超级站 GO
+超级站 Micro
+超级站 Pocket
+超级站便携
+超级站 Prime
+超级站 Spark
+换趣 Classic
+换趣 GO
+换趣 Lite
+换趣 Mini
+换趣 Pocket
+换趣 Prime
+换趣 Spark
+换趣 X
+合成方块 Infinite
+合成方块 Pro
+合成方块 XL
+合成方块 Zero
+合成坞站 Infinite
+合成框架 Classic
+合成框架 Infinite
+合成框架 Turbo
+合成装备 Pro
+合成手柄 Classic
+合成手柄 Prime
+合成壳 Max
+合成壳 Redux
+合成宝库 Edge
+合成宝库 Zero
+辛萨方块 Prime
+辛萨玩 GO
+系统 1000
+系统 64
+快子方块
+快子驱动
+快子GO
+快子玩
+战术方块
+战术驱动
+战术GO
+战术玩
+战术站
+科技玩 GO
+科技站 Elite
+电视播放器
+电视星系统
+暴风雨
+坦普拉
+泰坦
+泰坦方块
+泰坦驱动
+泰坦玩
+泰坦娜
+三叉戟
+巨魔驱动
+巨魔玩
+巨魔站
+涡轮盒
+涡轮方块
+涡轮站
+涡轮方块 Edge
+涡轮方块 Infinite
+涡轮方块 XL
+涡轮框架 Max
+涡轮框架 Prime
+涡轮框架 Pro
+涡轮装备 Infinite
+涡轮节点 Classic
+涡轮节点 Max
+涡轮手柄 Zero
+涡轮壳 Max
+涡轮宝库 Classic
+涡轮宝库 Max
+涡轮宝库 Turbo
+极致盒
+极致核心 GO
+极致方块 2.5
+极致方块 64
+极致方块 9000
+极致坞站 64
+极致驱动
+极致驱动 GO
+极致驱动 Max
+极致驱动 Pocket
+极致驱动 Prime
+极致驱动 Spark
+极致驱动 XL
+极致框架 64
+极致框架 GO
+极致框架 Lite
+极致趣
+极致节点 Z
+极致口袋
+极致壳 Redux
+极致星球 GO
+极致星球系统
+极致宝库 Mini
+极致宝库 Xtreme
+极致宝库 Z
+幽影
+暗布里昂
+单元方块
+单元驱动
+单元GO
+单元玩
+单元站
+矢量
+矢量机器
+矢量播放器
+维克特拉
+维尼克斯
+金星
+顶点驱动 GO
+顶点玩主机
+影像站
+虚拟核心 One
+虚拟装备系统
+虚拟游戏系统
+虚空砖块 Xtreme
+虚空方块
+虚空方块 GO
+虚空方块 Redux
+虚空方块 Xtreme
+虚空框架 2.5
+虚空框架 Lite
+虚空框架 Z
+虚空装备
+虚空手柄 Mini
+虚空手柄 Redux
+虚空玩
+虚空壳 2.5
+虚空壳 9000
+虚空站
+虚空宝库 64
+虚空宝库 Lite
+漩涡方块
+漩涡驱动
+漩涡GO
+漩涡玩
+声波盒
+火神
+火神砖块 Classic
+火神核心 2.5
+火神方块 Infinite
+火神方块 Prime
+火神方块 Zero
+火神框架 Edge
+火神框架 Max
+火神框架 Turbo
+火神装备 Edge
+火神节点 Zero
+火神手柄 Pro
+火神宝库 Classic
+火神宝库 XL
+沃尔崔克斯
+战争方块
+战争方块 X
+战争驱动
+战争GO
+战争站
+曲速
+曲速EX
+Wii伙伴
+Wii伙伴 GO
+Wii伙伴 Micro
+Wii伙伴 Pocket
+Wii伙伴 Prime
+Wii伙伴 Spark
+Wii伙伴 Turbo
+Wii朋友
+Wii任天堂
+WiiWoo
+WiiWoo Edge
+WiiWoo GO
+WiiWoo Max
+WiiWoo Mini
+WiiWoo Pocket
+WiiWoo Prime
+WiiWoo Spark
+WiiZard
+女巫盒
+巫师盒
+巫师装备
+巫师玩
+奇迹播放器
+奇迹系统
+巨龙装备
+巨龙玩
+巨龙站
+XBoy
+X方块 Classic
+X方块 GO
+X方块 Mini
+X方块 One
+X方块 Pocket
+X方块 Redux
+X方块 Spark
+X方块 Zero
+XEG系统
+X玩 64
+X玩 GO
+X玩 Lite
+X玩 Mini
+X玩 Pocket
+X玩 Prime
+X玩 Spark
+XPlayStation
+X站 360
+X站 GO
+X站 Lite
+X站 Micro
+X站 Mini
+X站 Pocket
+X站 Prime
+X站 Spark
+泽尔方块
+泽尔驱动
+泽尔玩
+泽尔站
+泽尼斯
+异星乐趣主机
+异星玩动力
+氙方块
+氙驱动
+氙玩
+氙站
+泽诺尼克斯
+Xtreme 多系统
+赛洛盒
+赛洛装备
+赛洛玩
+赛洛站
+世界树
+伊格拉
+扎恩盒
+扎恩驱动
+扎恩GO
+扎恩星球
+天顶方块系统
+天顶玩核心
+西风
+泽塔方块
+泽塔驱动
+泽塔玩
+泽塔站
+锡安
+锡安尼克斯
+地带方块
+地带驱动
+地带GO
+地带玩
+地带站
+iBox 3000
+iGame播放器
+米罗华奥德赛
+雅达利 2600
+ColecoVision
+Intellivision
+仙童 Channel F
+巴利 Astrocade
+RCA 工作室 II
+爱默生 Arcadia 2001
+Vectrex
+任天堂娱乐系统
+世嘉 Master System
+雅达利 7800
+TurboGrafx-16
+世嘉创世纪
+超级任天堂
+Neo Geo AES
+飞利浦 CD-i
+3DO互动多人游戏机
+雅达利 Jaguar
+世嘉土星
+索尼 PlayStation
+任天堂 64
+世嘉 Dreamcast
+PlayStation 2
+Xbox
+任天堂 GameCube
+PlayStation 3
+Xbox 360
+任天堂 Wii
+PlayStation 4
+Xbox One
+任天堂 Wii U
+任天堂 Switch
+PlayStation 5
+Xbox Series X
+Xbox Series S
+任天堂 Game Boy
+任天堂 Game Boy Color
+任天堂 Game Boy Advance
+任天堂 DS
+任天堂 3DS
+任天堂 2DS
+PlayStation Portable
+PlayStation Vita
+Neo Geo Pocket
+Neo Geo Pocket Color
+神奇天鹅
+神奇天鹅 Color
+世嘉 Game Gear
+雅达利 Lynx
+Virtual Boy
+Microvision
+Gizmondo
+Tapwave Zodiac
+诺基亚 N-Gage
+苹果 Pippin
+Ouya
+Steam Deck
+Playdate
+Analogue Pocket
+Evercade
+Intellivision Amico
+雅达利 VCS
+谷歌 Stadia
+亚马逊 Luna
+Meta Quest 2
+Meta Quest 3
+Oculus Rift
+Oculus Go
+HTC Vive
+Valve Index
+三星 Gear VR
+Pico 4
+Zeebo
+XaviXPORT
+TV Boy
+Super TV Boy
+Color TV Game
+Epoch Cassette Vision
+CreatiVision
+APF 想象机
+康懋达 64GS
+康懋达阿米加 CD32
+松下 Q
+坦迪 VIS
+Amstrad GX4000
+万代 Playdia
+万代苹果 Pippin
+FM Towns Marty
+夏普 X68000
+多美 Tutor
+NEC PC-FX
+世嘉 SG-1000
+世嘉 SC-3000
+任天堂 Famicom
+任天堂 Super Famicom
+任天堂 64DD
+世嘉 Mega-CD
+世嘉 32X
+雅达利 5200
+雅达利 Game Brain
+雅达利宇宙
+雅达利黑豹
+雅达利未来
+世嘉海王星
+世嘉冥王星
+世嘉金星
+任天堂高级视频系统
+任天堂 64DD
+任天堂 Switch Pro
+任天堂 XP
+任天堂 Iris
+索尼 PSX
+索尼 PlayStation Q
+索尼 PlayStation 手机
+索尼爱立信 Xperia Play
+索尼 PlayStation Vita 3000
+微软 xCloud 主机
+微软基石
+微软中途岛
+微软崔妮蒂
+微软森蚺
+微软洛克哈特
+微软斯嘉丽
+Infinium Labs 幻影
+孩之宝 Control-Vision
+松下 Jungle
+3DO M2
+坦迪 VIS
+苹果 Pippin 2
+万代 Pippin Atmark
+万代 Playdia
+康懋达 65
+康懋达 64GS
+Coleco Telstar Arcade II
+Coleco Super Game
+美泰 Aquarius II
+Amstrad GX4000 Plus
+FM Towns Marty 2
+夏普 X68000 Z
+Epoch Super Cassette Vision
+多美 Pyuuta Jr
+伟易达 Socrates
+伟易达 V Smile Pro
+Gizmondo 宽屏版
+Tapwave Zodiac 2
+诺基亚 N-Gage 2
+Ouya 2
+Steam Machine
+Alienware Alpha 主机
+谷歌 Nexus Player
+谷歌 Stadia 主机
+亚马逊 Fire TV 游戏版
+三星 GX 游戏中心
+LG 游戏盒
+英特尔游戏手柄
+雷蛇 Forge TV
+美加狮 MOJO
+SNK Neo Geo 2
+SNK 超能 Neo Geo 64 主机
+Neo Geo Portable
+Neo Geo Pocket 2
+神奇天鹅 Crystal
+神奇天鹅 Color II
+Virtual Boy 2
+任天堂 Game Boy Advance SP2
+任天堂 Game Boy Evolution
+PlayStation Portable Go 2
+PlayStation Vita Slim
+PlayStation Vita TV 2
+Xbox 便携版
+Xbox 掌机
+Xbox Surface
+Xbox 欧米伽
+Xbox 无限
+Xbox 循环
+Xbox 聚变
+Xbox 螺旋
+Xbox 新星
+Xbox 地平线
+Xbox 凤凰
+Xbox 北极星
+Xbox 阿卡迪亚
+Xbox 伊甸
+Xbox 伊甸 Prime
+Xbox 泰坦
+Xbox 织女星
+Xbox 猎户座
+Xbox 阿特拉斯
+Xbox 回声
+Xbox 和风
+Xbox 极光
+Xbox 裂隙
+Xbox 棱镜

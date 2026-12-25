@@ -1,0 +1,101 @@
+// The Holy Expansion - new topics.
+// [THEME]English name      starts an entry
+// [NAME XX]translation     optional, per language code (GE, FR, ...); missing languages use English
+// [FIT]<id><@key>...       genres that suit the topic (numbers = game genres, @key = expansion genres)
+// [AGE]1-5                 optional age rating (MGSR 6/12/16/18/X)
+// Genres listed in an expansion genre's [HOLY_THEMES] are added automatically.
+
+[THEME]Artificial Intelligence
+[NAME GE]Künstliche Intelligenz
+[NAME CH]人工智能
+[NAME CT]人工智慧
+[FIT]<2><3><4><7><12><13><14><15><16>
+[AGE]2
+
+[THEME]Social Media
+[NAME GE]Soziale Medien
+[NAME CH]社交媒体
+[NAME CT]社群媒體
+[FIT]<0><1><7><9><12><15>
+[AGE]1
+
+[THEME]Influencers
+[NAME GE]Influencer
+[NAME CH]网红主播
+[NAME CT]網紅實況主
+[FIT]<7><9><12><15>
+[AGE]1
+
+[THEME]Esports
+[NAME GE]E-Sport
+[NAME CH]电子竞技
+[NAME CT]電子競技
+[FIT]<7><8><9><10><13><14>
+
+[THEME]Heists
+[NAME GE]Raubüberfälle
+[NAME CH]劫案行动
+[NAME CT]劫案行動
+[FIT]<2><5><12><14><16>
+[AGE]3
+
+[THEME]Cryptocurrency
+[NAME GE]Kryptowährung
+[NAME CH]加密货币
+[NAME CT]加密貨幣
+[FIT]<1><7><9><15>
+
+[THEME]Virtual Reality
+[NAME GE]Virtuelle Realität
+[NAME CH]虚拟现实
+[NAME CT]虛擬實境
+[FIT]<0><2><3><5><6><12><14><15><16>
+[AGE]2
+
+[THEME]Climate Change
+[NAME GE]Klimawandel
+[NAME CH]气候变化
+[NAME CT]氣候變遷
+[FIT]<1><4><7><9><11><18>
+
+[THEME]Megacorporations
+[NAME GE]Megakonzerne
+[NAME CH]巨型财团
+[NAME CT]巨型財團
+[FIT]<2><4><9><12><13><14><15><16>
+[AGE]3
+
+[THEME]Time Loops
+[NAME GE]Zeitschleifen
+[NAME CH]时间循环
+[NAME CT]時間循環
+[FIT]<1><2><3><5><12><15>
+[AGE]2
+
+[THEME]Kaiju
+[NAME GE]Kaiju
+[NAME CH]巨型怪兽
+[NAME CT]巨型怪獸
+[FIT]<5><7><10><11><13>
+[AGE]2
+
+[THEME]Escape Rooms
+[NAME GE]Escape Rooms
+[NAME CH]密室逃脱
+[NAME CT]密室逃脫
+[FIT]<1><2><12><15>
+[AGE]1
+
+[THEME]Cults
+[NAME GE]Sekten
+[NAME CH]神秘教派
+[NAME CT]神秘教派
+[FIT]<2><3><5><12><15><16>
+[AGE]4
+
+[THEME]Underwater Cities
+[NAME GE]Unterwasserstädte
+[NAME CH]海底都市
+[NAME CT]海底都市
+[FIT]<2><3><4><5><7><9><11><18>
+[AGE]2

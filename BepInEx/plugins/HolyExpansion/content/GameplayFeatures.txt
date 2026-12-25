@@ -1,0 +1,241 @@
+// The Holy Expansion - new gameplay features.
+// Same format as Extern/Text/DATA/GameplayFeatures.txt. [ID]@key, <@key> genre references and
+// [NEED_GPF]@key / [NEED_GPF]English name are resolved when the game loads.
+
+[ID]@battle_pass
+[TYP]4
+[NAME EN]Battle Pass
+[NAME GE]Battle Pass
+[NAME CH]战斗通行证
+[NAME CT]戰鬥通行證
+[DESC EN]A seasonal reward track that players unlock by playing<br>- or by paying for the premium tier.
+[DESC GE]Eine saisonale Belohnungsleiste, die Spieler durch Spielen<br>freischalten - oder mit der Premiumstufe kaufen.
+[DESC CH]按赛季推进的奖励路线，玩家可通过游玩解锁，<br>或付费升级解锁高级奖励。
+[DESC CT]按賽季推進的獎勵路線，玩家可透過遊玩解鎖，<br>或付費升級解鎖高級獎勵。
+[DATE]AUG 2013
+[RES POINTS]900
+[PRICE]210000
+[DEV COSTS]110000
+[PIC]
+[GAMEPLAY]120
+[GRAPHIC]0
+[SOUND]0
+[TECH]20
+[GOOD]<5><8><10><13><14><16><17><@battle_royale><@hero_shooter><@moba><@extraction>
+[BAD]<1><2><12><15><@cozy><@soulslike>
+[NO_ARCADE]
+[INTERNET]
+
+[ID]@crossplay
+[TYP]6
+[NAME EN]Cross-Play
+[NAME GE]Crossplay
+[NAME CH]跨平台联机
+[NAME CT]跨平台連線
+[DESC EN]Players on different platforms can play<br>together in the same matches.
+[DESC GE]Spieler auf verschiedenen Plattformen können<br>gemeinsam in denselben Matches spielen.
+[DESC CH]让不同平台的玩家能够打破壁垒，<br>共同匹配进入同一场对局。
+[DESC CT]讓不同平台的玩家能夠打破壁壘，<br>共同配對進入同一場對局。
+[DATE]JUN 2018
+[RES POINTS]1050
+[PRICE]260000
+[DEV COSTS]130000
+[PIC]
+[GAMEPLAY]260
+[GRAPHIC]0
+[SOUND]0
+[TECH]120
+[GOOD]<8><10><13><14><16><17><@battle_royale><@hero_shooter><@moba><@auto_battler>
+[BAD]<2><12><15>
+[NEED_GPF]Online Multiplayer
+[NO_ARCADE]
+[INTERNET]
+
+[ID]@seasonal
+[TYP]4
+[NAME EN]Seasonal Events
+[NAME GE]Saisonale Events
+[NAME CH]季节限时活动
+[NAME CT]季節限時活動
+[DESC EN]Halloween maps, winter skins and summer festivals<br>keep the game fresh all year.
+[DESC GE]Halloween-Karten, Winter-Skins und Sommerfeste<br>halten das Spiel das ganze Jahr frisch.
+[DESC CH]万圣节地图、冬季限定皮肤与夏日庆典，<br>让游戏全年保持新鲜感。
+[DESC CT]萬聖節地圖、冬季限定造型與夏日慶典，<br>讓遊戲全年保持新鮮感。
+[DATE]OCT 2007
+[RES POINTS]720
+[PRICE]150000
+[DEV COSTS]80000
+[PIC]
+[GAMEPLAY]180
+[GRAPHIC]60
+[SOUND]20
+[TECH]0
+[GOOD]<7><8><11><14><16><@cozy><@gacha><@battle_royale><@hero_shooter>
+[BAD]<12><15><@soulslike>
+[NO_ARCADE]
+[INTERNET]
+
+[ID]@ranked
+[TYP]6
+[NAME EN]Ranked Mode
+[NAME GE]Ranglistenmodus
+[NAME CH]排位天梯模式
+[NAME CT]排位天梯模式
+[DESC EN]Competitive ladders with tiers, seasons and<br>bragging rights.
+[DESC GE]Kompetitive Ranglisten mit Stufen, Saisons und<br>Prestige.
+[DESC CH]带有段位、赛季结算与荣誉徽章的竞技天梯系统。
+[DESC CT]帶有段位、賽季結算與榮譽徽章的競技天梯系統。
+[DATE]MAR 2010
+[RES POINTS]820
+[PRICE]180000
+[DEV COSTS]88000
+[PIC]
+[GAMEPLAY]230
+[GRAPHIC]0
+[SOUND]0
+[TECH]40
+[GOOD]<8><10><13><14><16><17><@moba><@hero_shooter><@battle_royale><@auto_battler><@rhythm>
+[BAD]<2><3><9><11><12><15><@cozy>
+[NEED_GPF]Multiplayer Matchmaker
+[INTERNET]
+
+[ID]@spectator
+[TYP]6
+[NAME EN]Spectator Mode
+[NAME GE]Zuschauermodus
+[NAME CH]观战模式
+[NAME CT]觀戰模式
+[DESC EN]Free camera, player overlays and instant replays<br>for casters and fans.
+[DESC GE]Freie Kamera, Spieler-Overlays und Sofortwiederholungen<br>für Kommentatoren und Fans.
+[DESC CH]专为解说与观众打造的自由视角、选手数据面板与即时回放功能。
+[DESC CT]專為播報員與觀眾打造的自由視角、選手數據面板與即時重播功能。
+[DATE]SEP 2009
+[RES POINTS]800
+[PRICE]170000
+[DEV COSTS]70000
+[PIC]
+[GAMEPLAY]90
+[GRAPHIC]40
+[SOUND]0
+[TECH]60
+[GOOD]<8><10><13><14><16><17><@moba><@hero_shooter><@battle_royale>
+[BAD]<1><2><12><15><@cozy>
+[NEED_GPF]Online Multiplayer
+[NO_MOBILE]
+[INTERNET]
+
+[ID]@lootboxes
+[TYP]4
+[NAME EN]Loot Boxes
+[NAME GE]Lootboxen
+[NAME CH]战利品开箱
+[NAME CT]戰利品抽箱
+[DESC EN]Randomized item crates for real money. Very profitable,<br>very controversial.
+[DESC GE]Zufällige Itemkisten für echtes Geld. Sehr profitabel,<br>sehr umstritten.
+[DESC CH]需真金白银购买的随机道具宝箱。<br>极其吸金，但也备受争议。
+[DESC CT]需真金白銀購買的隨機道具寶箱。<br>極其吸金，但也備受爭議。
+[DATE]FEB 2010
+[RES POINTS]640
+[PRICE]120000
+[DEV COSTS]90000
+[PIC]
+[GAMEPLAY]-700
+[GRAPHIC]0
+[SOUND]0
+[TECH]0
+[GOOD]<@gacha>
+[BAD]<1><2><3><9><11><12><15><@cozy><@soulslike><@roguelike><@deckbuilder>
+[NO_ARCADE]
+[INTERNET]
+
+[ID]@haptics
+[TYP]5
+[NAME EN]Adaptive Haptics
+[NAME GE]Adaptive Haptik
+[NAME CH]自适应触觉反馈
+[NAME CT]自適應觸覺回饋
+[DESC EN]Triggers that push back and rumble you can feel<br>in every footstep.
+[DESC GE]Trigger mit Widerstand und Vibration, die man<br>bei jedem Schritt spürt.
+[DESC CH]带有阻力反馈的自适应扳机与细腻震动，<br>让每一步都触感真实。
+[DESC CT]帶有阻力回饋的自適應扳機與細膩震動，<br>讓每一步都觸感真實。
+[DATE]NOV 2020
+[RES POINTS]1150
+[PRICE]280000
+[DEV COSTS]120000
+[PIC]
+[GAMEPLAY]80
+[GRAPHIC]0
+[SOUND]40
+[TECH]160
+[GOOD]<5><8><10><14><16><17><@survival_horror><@soulslike><@rhythm>
+[BAD]<1><9><11><12><15>
+[NO_MOBILE]
+
+[ID]@permadeath
+[TYP]4
+[NAME EN]Permadeath
+[NAME GE]Permadeath
+[NAME CH]永久死亡机制
+[NAME CT]永久死亡機制
+[DESC EN]When you die, you start over. Every decision matters.
+[DESC GE]Wer stirbt, fängt von vorne an. Jede Entscheidung zählt.
+[DESC CH]一旦阵亡即从头再来，每一个决策都至关重要。
+[DESC CT]一旦陣亡即從頭再來，每一個決策都至關重要。
+[DATE]AUG 1981
+[RES POINTS]260
+[PRICE]40000
+[DEV COSTS]20000
+[PIC]
+[GAMEPLAY]90
+[GRAPHIC]0
+[SOUND]0
+[TECH]0
+[GOOD]<18><@roguelike><@extraction><@survival_horror><@deckbuilder>
+[BAD]<1><12><15><@cozy><@gacha><@moba>
+
+[ID]@ai_npcs
+[TYP]2
+[NAME EN]AI-Driven NPCs
+[NAME GE]KI-gesteuerte NPCs
+[NAME CH]AI 驱动 NPC
+[NAME CT]AI 驅動 NPC
+[DESC EN]Characters who remember you and answer anything you say,<br>powered by language models.
+[DESC GE]Figuren, die sich an dich erinnern und auf alles antworten,<br>angetrieben von Sprachmodellen.
+[DESC CH]由大语言模型驱动的智能角色，<br>不仅能记住你的过往，还能自由回应你的任何对话。
+[DESC CT]由大語言模型驅動的智慧角色，<br>不僅能記住你的過往，還能自由回應你的任何對話。
+[DATE]JUN 2024
+[RES POINTS]1350
+[PRICE]340000
+[DEV COSTS]160000
+[PIC]
+[GAMEPLAY]260
+[GRAPHIC]0
+[SOUND]60
+[TECH]140
+[GOOD]<2><3><7><12><15><@cozy><@stealth>
+[BAD]<0><8><10><17><@rhythm><@auto_battler>
+[INTERNET]
+
+[ID]@photo_sharing
+[TYP]4
+[NAME EN]Creator Tools
+[NAME GE]Creator-Tools
+[NAME CH]玩家创作工具
+[NAME CT]玩家創作工具
+[DESC EN]Built-in clip recording, map sharing and a hub<br>for player-made content.
+[DESC GE]Eingebaute Clip-Aufnahme, Karten-Sharing und ein Hub<br>für Inhalte von Spielern.
+[DESC CH]内置精彩片段录制、地图分享功能，<br>以及玩家自制内容创意社区。
+[DESC CT]內建精彩片段錄製、地圖分享功能，<br>以及玩家自製內容創意社群。
+[DATE]APR 2015
+[RES POINTS]960
+[PRICE]230000
+[DEV COSTS]100000
+[PIC]
+[GAMEPLAY]170
+[GRAPHIC]30
+[SOUND]0
+[TECH]60
+[GOOD]<7><11><6><17><@cozy><@battle_royale><@hero_shooter>
+[BAD]<12><15>
+[NO_ARCADE]
+[INTERNET]

@@ -1,0 +1,148 @@
+// The Holy Expansion - new engine features. Same format as Extern/Text/DATA/EngineFeatures.txt.
+
+[ID]@raytracing
+[TYP]0
+[NAME EN]Ray-Traced Lighting
+[NAME GE]Raytracing-Beleuchtung
+[NAME CH]光线追踪照明
+[NAME CT]光線追蹤照明
+[DESC EN]Physically correct light, shadows and reflections.<br>Gorgeous, and very demanding.
+[DESC GE]Physikalisch korrektes Licht, Schatten und Spiegelungen.<br>Wunderschön und sehr anspruchsvoll.
+[DESC CH]基于物理的真实光影与反射效果。<br>画面极其惊艳，但对硬件要求极高。
+[DESC CT]基於物理的真實光影與反射效果。<br>畫面極其驚豔，但對硬體要求極高。
+[DATE]SEP 2018
+[RES POINTS]2150
+[PRICE]430000
+[DEV COSTS]215000
+[TECHLEVEL]8
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]3700
+[SOUND]0
+[TECH]0
+
+[ID]@upscaling
+[TYP]0
+[NAME EN]AI Upscaling
+[NAME GE]KI-Hochskalierung
+[NAME CH]AI 超分辨率技术
+[NAME CT]AI 超解析度技術
+[DESC EN]Render at low resolution and let a neural network<br>sharpen the picture. More frames for free.
+[DESC GE]In niedriger Auflösung rendern und ein neuronales Netz<br>das Bild schärfen lassen. Mehr Bilder pro Sekunde.
+[DESC CH]以低分辨率渲染，再用神经网络锐化重建画面。<br>轻松白嫖更高帧率。
+[DESC CT]以低解析度渲染，再用神經網路銳化重建畫面。<br>輕鬆提升更高幀率。
+[DATE]FEB 2019
+[RES POINTS]2150
+[PRICE]420000
+[DEV COSTS]200000
+[TECHLEVEL]8
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]3000
+[SOUND]0
+[TECH]800
+
+[ID]@photogrammetry
+[TYP]0
+[NAME EN]Photogrammetry Assets
+[NAME GE]Photogrammetrie-Assets
+[NAME CH]摄影测量素材扫描
+[NAME CT]攝影測量素材掃描
+[DESC EN]Scanned real-world rocks, trees and buildings<br>for photo-real worlds.
+[DESC GE]Eingescannte echte Felsen, Bäume und Gebäude<br>für fotorealistische Welten.
+[DESC CH]扫描现实世界的岩石、树木与建筑，<br>打造照片级逼真游戏世界。
+[DESC CT]掃描現實世界的岩石、樹木與建築，<br>打造照片級逼真遊戲世界。
+[DATE]MAY 2014
+[RES POINTS]1950
+[PRICE]390000
+[DEV COSTS]190000
+[TECHLEVEL]7
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]3100
+[SOUND]0
+[TECH]0
+
+[ID]@spatial_audio
+[TYP]1
+[NAME EN]Object-Based Spatial Audio
+[NAME GE]Objektbasierter Raumklang
+[NAME CH]对象级空间音频
+[NAME CT]物件級空間音訊
+[DESC EN]Every sound has a place in 3D space, even on headphones.
+[DESC GE]Jedes Geräusch hat seinen Platz im Raum, auch mit Kopfhörern.
+[DESC CH]每道声音在三维空间中都有精准方位，佩戴耳机亦能身临其境。
+[DESC CT]每道聲音在三維空間中都有精準方位，佩戴耳機亦能身歷其境。
+[DATE]JUN 2017
+[RES POINTS]2050
+[PRICE]410000
+[DEV COSTS]165000
+[TECHLEVEL]7
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]0
+[SOUND]3600
+[TECH]0
+
+[ID]@ml_animation
+[TYP]3
+[NAME EN]Machine-Learned Animation
+[NAME GE]Maschinell gelernte Animation
+[NAME CH]机器学习动作系统
+[NAME CT]機器學習動作系統
+[DESC EN]Characters move naturally on any terrain thanks to<br>motion models trained on real movement.
+[DESC GE]Figuren bewegen sich auf jedem Gelände natürlich dank<br>Bewegungsmodellen, die an echten Bewegungen trainiert wurden.
+[DESC CH]基于真人动作训练的运动模型，<br>让角色在任何地形上都能自然流畅移动。
+[DESC CT]基於真人動作訓練的運動模型，<br>讓角色在任何地形上都能自然流暢移動。
+[DATE]MAR 2021
+[RES POINTS]2250
+[PRICE]450000
+[DEV COSTS]205000
+[TECHLEVEL]8
+[PIC]
+[GAMEPLAY]2100
+[GRAPHIC]0
+[SOUND]0
+[TECH]2100
+
+[ID]@generative_ai
+[TYP]2
+[NAME EN]Generative AI Director
+[NAME GE]Generativer KI-Regisseur
+[NAME CH]生成式 AI 导演系统
+[NAME CT]生成式 AI 導演系統
+[DESC EN]An AI that writes quests, places enemies and adapts<br>the story to every player.
+[DESC GE]Eine KI, die Quests schreibt, Gegner platziert und die<br>Geschichte an jeden Spieler anpasst.
+[DESC CH]由 AI 动态编写任务、配置敌人，<br>并为每位玩家实时定制剧情走向。
+[DESC CT]由 AI 動態編寫任務、配置敵人，<br>並為每位玩家即時客製劇情走向。
+[DATE]SEP 2025
+[RES POINTS]2650
+[PRICE]505000
+[DEV COSTS]235000
+[TECHLEVEL]9
+[PIC]
+[GAMEPLAY]2600
+[GRAPHIC]0
+[SOUND]0
+[TECH]2300
+
+[ID]@neural_rendering
+[TYP]0
+[NAME EN]Neural Rendering
+[NAME GE]Neuronales Rendering
+[NAME CH]神经渲染技术
+[NAME CT]神經渲染技術
+[DESC EN]The image is partly dreamed up by AI from a rough frame.<br>Near movie quality in real time.
+[DESC GE]Das Bild wird teilweise von einer KI aus einem groben Frame<br>erträumt. Fast Kinoqualität in Echtzeit.
+[DESC CH]由 AI 基于草图帧实时脑补并精绘画面，<br>实现近乎电影级的实时视觉效果。
+[DESC CT]由 AI 基於草圖幀即時腦補並精繪畫面，<br>實現近乎電影級的即時視覺效果。
+[DATE]NOV 2030
+[RES POINTS]3000
+[PRICE]560000
+[DEV COSTS]280000
+[TECHLEVEL]9
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]5200
+[SOUND]0
+[TECH]0

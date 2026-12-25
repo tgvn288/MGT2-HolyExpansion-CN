@@ -1,0 +1,198 @@
+﻿////							 ANTI-CHEAT SOFTWARE 								////
+// Parameters:                                                                        //
+//                                                                         			  //
+// [ID]int 					= The ID of the object.                                   //
+// [NAME (LANG)]string 		= The name of the anti-cheat in the respective language.  //
+// [DATE](MONTH) (YEAR) 	= The date when the anti-cheat software is available.     //
+// [PRICE]int				= How much the anti-cheat software costs.                 //
+// [DEV COSTS]int			= The development costs of the anti-cheat software.       //
+//                                                                                    //
+////////////////////////////////////////////////////////////////////////////////////////
+
+[ID]1
+[NAME EN]PunkBuster
+[NAME GE]PunkBuster
+[NAME CH]PunkBuster
+[NAME TU]PunkBuster
+[NAME FR]PunkBuster
+[NAME CT]PunkBuster
+[NAME RU]PunkBuster
+[NAME IT]PunkBuster
+[NAME JA]PunkBuster
+[NAME UA]PunkBuster
+[NAME TH]PunkBuster
+[DATE]SEP 2000
+[PRICE]55000
+[DEV COSTS]15000
+
+[ID]2
+[NAME EN]Valve Anti-Cheat
+[NAME GE]Valve Anti-Cheat
+[NAME CH]Valve Anti-Cheat
+[NAME TU]Valve Anti-Cheat
+[NAME FR]Valve Anti-Cheat
+[NAME CT]Valve Anti-Cheat
+[NAME RU]Valve Anti-Cheat
+[NAME IT]Valve Anti-Cheat
+[NAME JA]Valve Anti-Cheat
+[NAME UA]Valve Anti-Cheat
+[NAME TH]Valve Anti-Cheat
+[DATE]APR 2002
+[PRICE]60000
+[DEV COSTS]17000
+
+[ID]3
+[NAME EN]BattlEye
+[NAME GE]BattlEye
+[NAME CH]BattlEye
+[NAME TU]BattlEye
+[NAME FR]BattlEye
+[NAME CT]BattlEye
+[NAME RU]BattlEye
+[NAME IT]BattlEye
+[NAME JA]BattlEye
+[NAME UA]BattlEye
+[NAME TH]BattlEye
+[DATE]OCT 2004
+[PRICE]65000
+[DEV COSTS]19000
+
+[ID]4
+[NAME EN]Valve Anti-Cheat 2
+[NAME GE]Valve Anti-Cheat 2
+[NAME CH]Valve Anti-Cheat 2
+[NAME TU]Valve Anti-Cheat 2
+[NAME FR]Valve Anti-Cheat 2
+[NAME CT]Valve Anti-Cheat 2
+[NAME RU]Valve Anti-Cheat 2
+[NAME IT]Valve Anti-Cheat 2
+[NAME JA]Valve Anti-Cheat 2
+[NAME UA]Valve Anti-Cheat 2
+[NAME TH]Valve Anti-Cheat 2
+[DATE]MAR 2005
+[PRICE]65000
+[DEV COSTS]19000
+
+[ID]5
+[NAME EN]FairFight
+[NAME GE]FairFight
+[NAME CH]FairFight
+[NAME TU]FairFight
+[NAME FR]FairFight
+[NAME CT]FairFight
+[NAME RU]FairFight
+[NAME IT]FairFight
+[NAME JA]FairFight
+[NAME UA]FairFight
+[NAME TH]FairFight
+[DATE]MAR 2014
+[PRICE]100000
+[DEV COSTS]29000
+
+[ID]6
+[NAME EN]Easy Anti-Cheat
+[NAME GE]Easy Anti-Cheat
+[NAME CH]Easy Anti-Cheat
+[NAME TU]Easy Anti-Cheat
+[NAME FR]Easy Anti-Cheat
+[NAME CT]Easy Anti-Cheat
+[NAME RU]Easy Anti-Cheat
+[NAME IT]Easy Anti-Cheat
+[NAME JA]Easy Anti-Cheat
+[NAME UA]Easy Anti-Cheat
+[NAME TH]Easy Anti-Cheat
+[DATE]NOV 2014
+[PRICE]100000
+[DEV COSTS]29000
+
+[ID]7
+[NAME EN]Denuvo Anti-Cheat
+[NAME GE]Denuvo Anti-Cheat
+[NAME CH]Denuvo Anti-Cheat
+[NAME TU]Denuvo Anti-Cheat
+[NAME FR]Denuvo Anti-Cheat
+[NAME CT]Denuvo Anti-Cheat
+[NAME RU]Denuvo Anti-Cheat
+[NAME IT]Denuvo Anti-Cheat
+[NAME JA]Denuvo Anti-Cheat
+[NAME UA]Denuvo Anti-Cheat
+[NAME TH]Denuvo Anti-Cheat
+[DATE]MAY 2020
+[PRICE]115000
+[DEV COSTS]35000
+
+[ID]8
+[NAME EN]Easy Anti-Cheat (Epic Online Services)
+[NAME GE]Easy Anti-Cheat (Epic Online Services)
+[NAME CH]Easy Anti-Cheat (Epic Online Services)
+[NAME TU]Easy Anti-Cheat (Epic Online Services)
+[NAME FR]Easy Anti-Cheat (Epic Online Services)
+[NAME CT]Easy Anti-Cheat (Epic Online Services)
+[NAME RU]Easy Anti-Cheat (Epic Online Services)
+[NAME IT]Easy Anti-Cheat (Epic Online Services)
+[NAME JA]Easy Anti-Cheat (Epic Online Services)
+[NAME UA]Easy Anti-Cheat (Epic Online Services)
+[NAME TH]Easy Anti-Cheat (Epic Online Services)
+[DATE]JUN 2021
+[PRICE]115000
+[DEV COSTS]35000
+[ENDLESS]
+
+[ID]9
+[NAME EN]Warden
+[NAME GE]Warden
+[NAME CH]Warden
+[NAME TU]Warden
+[NAME FR]Warden
+[NAME CT]Warden
+[NAME RU]Warden
+[NAME IT]Warden
+[NAME JA]Warden
+[NAME UA]Warden
+[NAME TH]Warden
+[DATE]OCT 2005
+[PRICE]0
+[DEV COSTS]0
+[ENDLESS]
+[INHOUSE]Blizzard Entertainment
+[KIND]0
+
+[ID]10
+[NAME EN]Riot Vanguard
+[NAME GE]Riot Vanguard
+[NAME CH]Riot Vanguard
+[NAME TU]Riot Vanguard
+[NAME FR]Riot Vanguard
+[NAME CT]Riot Vanguard
+[NAME RU]Riot Vanguard
+[NAME IT]Riot Vanguard
+[NAME JA]Riot Vanguard
+[NAME UA]Riot Vanguard
+[NAME TH]Riot Vanguard
+[DATE]APR 2020
+[PRICE]0
+[DEV COSTS]0
+[ENDLESS]
+[INHOUSE]Riot Games
+[KIND]2
+
+[ID]11
+[NAME EN]Ricochet Anti-Cheat
+[NAME GE]Ricochet Anti-Cheat
+[NAME CH]Ricochet Anti-Cheat
+[NAME TU]Ricochet Anti-Cheat
+[NAME FR]Ricochet Anti-Cheat
+[NAME CT]Ricochet Anti-Cheat
+[NAME RU]Ricochet Anti-Cheat
+[NAME IT]Ricochet Anti-Cheat
+[NAME JA]Ricochet Anti-Cheat
+[NAME UA]Ricochet Anti-Cheat
+[NAME TH]Ricochet Anti-Cheat
+[DATE]DEC 2021
+[PRICE]0
+[DEV COSTS]0
+[ENDLESS]
+[INHOUSE]Activision
+[KIND]2
+
+[EOF]

@@ -1,0 +1,285 @@
+﻿////							 	COPY PROTECTION 									  ////
+// Parameters:                                                                              //
+//                                                                         					//
+// [ID]int 					= The ID of the object.                                   		//
+// [NAME (LANG)]string 		= The name of the copy protection in the respective language.   //
+// [DATE](MONTH) (YEAR) 	= The date when the copy protection is available.     			//
+// [PRICE]int				= How much the copy protection costs.                 			//
+// [DEV COSTS]int			= The development costs of the copy protection.       			//
+//                                                                                    		//
+//////////////////////////////////////////////////////////////////////////////////////////////
+
+[ID]1
+[NAME EN]Speedlock
+[NAME GE]Speedlock
+[NAME CH]Speedlock
+[NAME TU]Speedlock
+[NAME FR]Speedlock
+[NAME CT]Speedlock
+[NAME RU]Speedlock
+[NAME IT]Speedlock
+[NAME JA]Speedlock
+[NAME UA]Speedlock
+[NAME TH]Speedlock
+[DATE]NOV 1984
+[PRICE]25000
+[DEV COSTS]4000
+
+[ID]2
+[NAME EN]Lenslok
+[NAME GE]Lenslok
+[NAME CH]Lenslok
+[NAME TU]Lenslok
+[NAME FR]Lenslok
+[NAME CT]Lenslok
+[NAME RU]Lenslok
+[NAME IT]Lenslok
+[NAME JA]Lenslok
+[NAME UA]Lenslok
+[NAME TH]Lenslok
+[DATE]NOV 1985
+[PRICE]25000
+[DEV COSTS]4000
+
+[ID]3
+[NAME EN]Rob Northen Copylock
+[NAME GE]Rob Northen Copylock
+[NAME CH]Rob Northen Copylock
+[NAME TU]Rob Northen Copylock
+[NAME FR]Rob Northen Copylock
+[NAME CT]Rob Northen Copylock
+[NAME RU]Rob Northen Copylock
+[NAME IT]Rob Northen Copylock
+[NAME JA]Rob Northen Copylock
+[NAME UA]Rob Northen Copylock
+[NAME TH]Rob Northen Copylock
+[DATE]DEC 1987
+[PRICE]30000
+[DEV COSTS]5000
+
+[ID]4
+[NAME EN]LaserLock
+[NAME GE]LaserLock
+[NAME CH]LaserLock
+[NAME TU]LaserLock
+[NAME FR]LaserLock
+[NAME CT]LaserLock
+[NAME RU]LaserLock
+[NAME IT]LaserLock
+[NAME JA]LaserLock
+[NAME UA]LaserLock
+[NAME TH]LaserLock
+[DATE]DEC 1995
+[PRICE]50000
+[DEV COSTS]9000
+
+[ID]5
+[NAME EN]CD-Cops
+[NAME GE]CD-Cops
+[NAME CH]CD-Cops
+[NAME TU]CD-Cops
+[NAME FR]CD-Cops
+[NAME CT]CD-Cops
+[NAME RU]CD-Cops
+[NAME IT]CD-Cops
+[NAME JA]CD-Cops
+[NAME UA]CD-Cops
+[NAME TH]CD-Cops
+[DATE]NOV 1996
+[PRICE]55000
+[DEV COSTS]10000
+
+[ID]6
+[NAME EN]SafeDisc
+[NAME GE]SafeDisc
+[NAME CH]SafeDisc
+[NAME TU]SafeDisc
+[NAME FR]SafeDisc
+[NAME CT]SafeDisc
+[NAME RU]SafeDisc
+[NAME IT]SafeDisc
+[NAME JA]SafeDisc
+[NAME UA]SafeDisc
+[NAME TH]SafeDisc
+[DATE]DEC 1998
+[PRICE]60000
+[DEV COSTS]11000
+
+[ID]7
+[NAME EN]SecuROM
+[NAME GE]SecuROM
+[NAME CH]SecuROM
+[NAME TU]SecuROM
+[NAME FR]SecuROM
+[NAME CT]SecuROM
+[NAME RU]SecuROM
+[NAME IT]SecuROM
+[NAME JA]SecuROM
+[NAME UA]SecuROM
+[NAME TH]SecuROM
+[DATE]DEC 1998
+[PRICE]60000
+[DEV COSTS]11000
+
+[ID]8
+[NAME EN]StarForce
+[NAME GE]StarForce
+[NAME CH]StarForce
+[NAME TU]StarForce
+[NAME FR]StarForce
+[NAME CT]StarForce
+[NAME RU]StarForce
+[NAME IT]StarForce
+[NAME JA]StarForce
+[NAME UA]StarForce
+[NAME TH]StarForce
+[DATE]SEP 2000
+[PRICE]65000
+[DEV COSTS]12000
+
+[ID]9
+[NAME EN]SafeDisc 2
+[NAME GE]SafeDisc 2
+[NAME CH]SafeDisc 2
+[NAME TU]SafeDisc 2
+[NAME FR]SafeDisc 2
+[NAME CT]SafeDisc 2
+[NAME RU]SafeDisc 2
+[NAME IT]SafeDisc 2
+[NAME JA]SafeDisc 2
+[NAME UA]SafeDisc 2
+[NAME TH]SafeDisc 2
+[DATE]NOV 2000
+[PRICE]65000
+[DEV COSTS]12000
+
+[ID]10
+[NAME EN]TAGES
+[NAME GE]TAGES
+[NAME CH]TAGES
+[NAME TU]TAGES
+[NAME FR]TAGES
+[NAME CT]TAGES
+[NAME RU]TAGES
+[NAME IT]TAGES
+[NAME JA]TAGES
+[NAME UA]TAGES
+[NAME TH]TAGES
+[DATE]DEC 2001
+[PRICE]65000
+[DEV COSTS]12000
+
+[ID]11
+[NAME EN]SafeDisc 4
+[NAME GE]SafeDisc 4
+[NAME CH]SafeDisc 4
+[NAME TU]SafeDisc 4
+[NAME FR]SafeDisc 4
+[NAME CT]SafeDisc 4
+[NAME RU]SafeDisc 4
+[NAME IT]SafeDisc 4
+[NAME JA]SafeDisc 4
+[NAME UA]SafeDisc 4
+[NAME TH]SafeDisc 4
+[DATE]FEB 2005
+[PRICE]75000
+[DEV COSTS]14000
+
+[ID]12
+[NAME EN]Games for Windows Live
+[NAME GE]Games for Windows Live
+[NAME CH]Games for Windows Live
+[NAME TU]Games for Windows Live
+[NAME FR]Games for Windows Live
+[NAME CT]Games for Windows Live
+[NAME RU]Games for Windows Live
+[NAME IT]Games for Windows Live
+[NAME JA]Games for Windows Live
+[NAME UA]Games for Windows Live
+[NAME TH]Games for Windows Live
+[DATE]MAY 2007
+[PRICE]80000
+[DEV COSTS]15000
+
+[ID]13
+[NAME EN]SecuROM Product Activation
+[NAME GE]SecuROM Product Activation
+[NAME CH]SecuROM Product Activation
+[NAME TU]SecuROM Product Activation
+[NAME FR]SecuROM Product Activation
+[NAME CT]SecuROM Product Activation
+[NAME RU]SecuROM Product Activation
+[NAME IT]SecuROM Product Activation
+[NAME JA]SecuROM Product Activation
+[NAME UA]SecuROM Product Activation
+[NAME TH]SecuROM Product Activation
+[DATE]AUG 2007
+[PRICE]80000
+[DEV COSTS]15000
+
+[ID]14
+[NAME EN]Steamworks
+[NAME GE]Steamworks
+[NAME CH]Steamworks
+[NAME TU]Steamworks
+[NAME FR]Steamworks
+[NAME CT]Steamworks
+[NAME RU]Steamworks
+[NAME IT]Steamworks
+[NAME JA]Steamworks
+[NAME UA]Steamworks
+[NAME TH]Steamworks
+[DATE]MAY 2008
+[PRICE]80000
+[DEV COSTS]15000
+
+[ID]15
+[NAME EN]Steamworks CEG
+[NAME GE]Steamworks CEG
+[NAME CH]Steamworks CEG
+[NAME TU]Steamworks CEG
+[NAME FR]Steamworks CEG
+[NAME CT]Steamworks CEG
+[NAME RU]Steamworks CEG
+[NAME IT]Steamworks CEG
+[NAME JA]Steamworks CEG
+[NAME UA]Steamworks CEG
+[NAME TH]Steamworks CEG
+[DATE]MAR 2009
+[PRICE]85000
+[DEV COSTS]16000
+
+[ID]16
+[NAME EN]SecuROM 8
+[NAME GE]SecuROM 8
+[NAME CH]SecuROM 8
+[NAME TU]SecuROM 8
+[NAME FR]SecuROM 8
+[NAME CT]SecuROM 8
+[NAME RU]SecuROM 8
+[NAME IT]SecuROM 8
+[NAME JA]SecuROM 8
+[NAME UA]SecuROM 8
+[NAME TH]SecuROM 8
+[DATE]OCT 2010
+[PRICE]90000
+[DEV COSTS]17000
+
+[ID]17
+[NAME EN]Denuvo Anti-Tamper
+[NAME GE]Denuvo Anti-Tamper
+[NAME CH]Denuvo Anti-Tamper
+[NAME TU]Denuvo Anti-Tamper
+[NAME FR]Denuvo Anti-Tamper
+[NAME CT]Denuvo Anti-Tamper
+[NAME RU]Denuvo Anti-Tamper
+[NAME IT]Denuvo Anti-Tamper
+[NAME JA]Denuvo Anti-Tamper
+[NAME UA]Denuvo Anti-Tamper
+[NAME TH]Denuvo Anti-Tamper
+[DATE]SEP 2014
+[PRICE]100000
+[DEV COSTS]19000
+[ENDLESS]
+
+[EOF]
