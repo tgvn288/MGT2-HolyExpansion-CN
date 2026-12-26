@@ -609,4 +609,486 @@
 [HOLY_GOOD]Online Multiplayer;Multiplayer Matchmaker;E-Sport Mode;Voice Over IP;See Replay Function;Character Customization;Online Leaderboards
 [HOLY_BAD]Save Games;Interactive Story;Pause Function;Splitscreen Multiplayer
 
+// ---- 1.16: twelve more genres (appended, so the ids of the fifteen above never move) ----
+
+[ID]@shmup
+[NAME EN]Shoot 'em Up
+[NAME GE]Shoot 'em up
+[NAME CH]清版射击
+[NAME CT]清版射擊
+[DESC EN]One small ship against waves of enemies and<br>a screen full of bullets. Dodge, shoot, repeat.
+[DESC GE]Ein kleines Schiff gegen Wellen von Gegnern und<br>einen Bildschirm voller Kugeln. Ausweichen, schießen, nochmal.
+[DESC CH]一架小战机面对铺天盖地的敌机与<br>满屏弹幕。闪避、射击、周而复始。
+[DESC CT]一架小戰機面對鋪天蓋地的敵機與<br>滿屏彈幕。閃避、射擊、周而復始。
+[DATE]JUL 1978
+[RES POINTS]400
+[PRICE]35000
+[DEV COSTS]3000
+[PIC]@iconShmup.png
+[TGROUP]<KID><TEEN><ADULT>
+[GAMEPLAY]20
+[GRAPHIC]30
+[SOUND]20
+[CONTROL]30
+[GENRE COMB]<0><5><6><@roguelike><@rail_shooter>
+[FOCUS0]3
+[FOCUS1]2
+[FOCUS2]6
+[FOCUS3]5
+[FOCUS4]1
+[FOCUS5]3
+[FOCUS6]10
+[FOCUS7]10
+[ALIGN0]5
+[ALIGN1]5
+[ALIGN2]9
+[P_PC]80
+[P_CONSOLE]100
+[P_HANDHELD]100
+[P_PHONE]80
+[P_ARCADE]100
+[HOLY_THEMES]Space;Spaceships;Aliens;UFOs;Airplanes;Helicopters;Robots;Mecha;Asteroids;Planets;Military;World Wars;Insects;Dragons;Witches;Cyborgs;Drones;Submarines;Tanks;Space Stations;Astronauts;Kaiju
+[HOLY_GOOD]Local High Scores;Online Leaderboards;Arcade Joystick Support;Dynamic Level of Difficulty;Check Points;Splitscreen Multiplayer;Drop in Drop Out Multiplayer;See Replay Function
+[HOLY_BAD]Interactive Story;Side Quests;Skill Trees;Morale Mechanics;Voice Over IP
+
+[ID]@action_rpg
+[NAME EN]Action RPG
+[NAME GE]Action-Rollenspiel
+[NAME CH]动作角色扮演
+[NAME CT]動作角色扮演
+[DESC EN]Levels, loot and stats, but every sword swing<br>is yours. Fights happen in real time.
+[DESC GE]Level, Beute und Werte, aber jeden Schwerthieb<br>führst du selbst. Gekämpft wird in Echtzeit.
+[DESC CH]升级、刷宝与属性配点一应俱全，但每一记挥剑<br>都由你亲手操控，战斗全程实时进行。
+[DESC CT]升級、刷寶與屬性配點一應俱全，但每一記揮劍<br>都由你親手操控，戰鬥全程即時進行。
+[DATE]SEP 1984
+[RES POINTS]1000
+[PRICE]90000
+[DEV COSTS]3000
+[PIC]@iconActionRpg.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]35
+[GRAPHIC]30
+[SOUND]15
+[CONTROL]20
+[GENRE COMB]<3><5><2><16><18><@soulslike><@roguelike><@looter_shooter><@metroidvania>
+[FOCUS0]7
+[FOCUS1]6
+[FOCUS2]4
+[FOCUS3]3
+[FOCUS4]6
+[FOCUS5]6
+[FOCUS6]5
+[FOCUS7]3
+[ALIGN0]3
+[ALIGN1]7
+[ALIGN2]6
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]90
+[P_PHONE]70
+[P_ARCADE]20
+[HOLY_THEMES]Fantasy;Dungeons;Dragons;Knights;Wizards;Demons;Orcs;Elves;Dwarfs;Magic;Middle Ages;Skeletons;Vampires;Treasure;Castles;Mercenary;Samurai;Vikings;Witches;Goblins;Cyberpunk;Steampunk;Barbarians;Curses;Druids;Trolls
+[HOLY_GOOD]Character Progression;Skill Trees;Side Quests;Character Customization;New Game Plus;Save Games;Repeatable Quests;Secrets;Online Multiplayer
+[HOLY_BAD]Local High Scores;Password Saves;Lightgun Support;E-Sport Mode
+
+[ID]@beat_em_up
+[NAME EN]Beat 'em Up
+[NAME GE]Beat 'em up
+[NAME CH]横版清关动作
+[NAME CT]橫版清關動作
+[DESC EN]Walk to the right and punch everyone on the<br>way. Best with a friend on the second pad.
+[DESC GE]Nach rechts laufen und jeden verprügeln, der im<br>Weg steht. Am besten zu zweit.
+[DESC CH]一路向右推进，拳打脚踢沿途所有敌人。<br>拉上朋友拿起 2P 手柄双打最过瘾。
+[DESC CT]一路向右推進，拳打腳踢沿途所有敵人。<br>拉上朋友拿起 2P 手把雙打最過癮。
+[DATE]DEC 1984
+[RES POINTS]1000
+[PRICE]90000
+[DEV COSTS]3000
+[PIC]@iconBeatEmUp.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]25
+[GRAPHIC]30
+[SOUND]15
+[CONTROL]30
+[GENRE COMB]<5><10><6><@action_rpg>
+[FOCUS0]4
+[FOCUS1]3
+[FOCUS2]7
+[FOCUS3]3
+[FOCUS4]4
+[FOCUS5]9
+[FOCUS6]7
+[FOCUS7]3
+[ALIGN0]6
+[ALIGN1]8
+[ALIGN2]6
+[P_PC]60
+[P_CONSOLE]100
+[P_HANDHELD]90
+[P_PHONE]50
+[P_ARCADE]100
+[HOLY_THEMES]Martial Arts;Kung Fu;Karate;Ninjas;Gangsters;Crime;Mafia;Yakuza;Police;Cities;Superheroes;Super Villains;Samurai;Wrestling;Kickboxing;Boxing;Barbarians;Gladiators;Mutants;Cyberpunk;Vikings;Knights
+[HOLY_GOOD]Splitscreen Multiplayer;Drop in Drop Out Multiplayer;Arcade Joystick Support;Local High Scores;Check Points;Character Customization;Secrets
+[HOLY_BAD]Sandbox Mode;Level Editor;Morale Mechanics;Day-Night Cycle;Mouse Support
+
+[ID]@life_sim
+[NAME EN]Life Simulation
+[NAME GE]Lebenssimulation
+[NAME CH]生活模拟
+[NAME CT]生活模擬
+[DESC EN]Tiny people with jobs, moods and messy homes.<br>Players run their lives, for better or worse.
+[DESC GE]Kleine Leute mit Jobs, Launen und chaotischen Wohnungen.<br>Die Spieler lenken ihr Leben, im Guten wie im Schlechten.
+[DESC CH]小人们有工作、有情绪，还有乱糟糟的家。<br>玩家将掌控他们的喜怒哀乐与整个人生。
+[DESC CT]小人們有工作、有情緒，還有亂糟糟的家。<br>玩家將掌控他們的喜怒哀樂與整個人生。
+[DATE]SEP 1985
+[RES POINTS]1000
+[PRICE]90000
+[DEV COSTS]3000
+[PIC]@iconLifeSim.png
+[TGROUP]<KID><TEEN><ADULT><OLD><ALL>
+[GAMEPLAY]45
+[GRAPHIC]30
+[SOUND]15
+[CONTROL]10
+[GENRE COMB]<7><9><11><15><@cozy>
+[FOCUS0]9
+[FOCUS1]7
+[FOCUS2]8
+[FOCUS3]6
+[FOCUS4]1
+[FOCUS5]7
+[FOCUS6]1
+[FOCUS7]1
+[ALIGN0]9
+[ALIGN1]2
+[ALIGN2]2
+[P_PC]100
+[P_CONSOLE]70
+[P_HANDHELD]90
+[P_PHONE]100
+[P_ARCADE]5
+[HOLY_THEMES]Everyday Life;Pets;Cats;Dogs;Fashion;Dating;Romance;Kids;School;Cities;Cooking;Renovation;Fitness;Parties;Vacation;University;Dolls;Showbiz;Fish;Horses;Plants;Makeup;Doctors;Villages;Social Media;Influencers
+[HOLY_GOOD]Character Customization;Sandbox Mode;Save Games;Day-Night Cycle;Mod Support;Random Story Events;Photo Mode;Mouse Support;Creator Tools
+[HOLY_BAD]Local High Scores;E-Sport Mode;Check Points;Lightgun Support;Permadeath
+
+[ID]@rail_shooter
+[NAME EN]Rail Shooter
+[NAME GE]Rail-Shooter
+[NAME CH]轨道射击
+[NAME CT]軌道射擊
+[DESC EN]The game steers, the player aims. A wild ride<br>where everything on screen wants to be shot.
+[DESC GE]Das Spiel lenkt, der Spieler zielt. Eine wilde Fahrt,<br>bei der alles auf dem Bildschirm abgeschossen werden will.
+[DESC CH]游戏负责移动，玩家负责瞄准。<br>一场肾上腺素飙升、见啥打啥的刺激之旅。
+[DESC CT]遊戲負責移動，玩家負責瞄準。<br>一場腎上腺素飆升、見啥打啥的刺激之旅。
+[DATE]OCT 1985
+[RES POINTS]1000
+[PRICE]90000
+[DEV COSTS]3000
+[PIC]@iconRailShooter.png
+[TGROUP]<KID><TEEN><ADULT>
+[GAMEPLAY]10
+[GRAPHIC]45
+[SOUND]25
+[CONTROL]20
+[GENRE COMB]<5><14><16><12><@shmup><@survival_horror>
+[FOCUS0]2
+[FOCUS1]1
+[FOCUS2]8
+[FOCUS3]5
+[FOCUS4]4
+[FOCUS5]4
+[FOCUS6]10
+[FOCUS7]6
+[ALIGN0]7
+[ALIGN1]7
+[ALIGN2]5
+[P_PC]50
+[P_CONSOLE]90
+[P_HANDHELD]50
+[P_PHONE]60
+[P_ARCADE]100
+[HOLY_THEMES]Space;Spaceships;Aliens;Zombies;Dinosaurs;Police;Special Forces;Helicopters;Airplanes;Robots;Monster;Horror;Theme Parks;Trains;Wild West;Cowboys;Pirates;Military;Agents;UFOs;Dragons;Kaiju;Virtual Reality
+[HOLY_GOOD]Lightgun Support;Local High Scores;Arcade Joystick Support;Check Points;Splitscreen Multiplayer;Motion Controller Support;Quick Time Events;Flight Stick Support
+[HOLY_BAD]Sandbox Mode;Side Quests;Level Editor;Morale Mechanics
+
+[ID]@tactical_rpg
+[NAME EN]Tactical RPG
+[NAME GE]Taktik-Rollenspiel
+[NAME CH]战棋角色扮演
+[NAME CT]戰棋角色扮演
+[DESC EN]Turn-based battles on a grid, with heroes who<br>level up and can be lost for good.
+[DESC GE]Rundenkämpfe auf einem Raster, mit Helden, die<br>aufsteigen und für immer fallen können.
+[DESC CH]在棋盘网格上展开回合制战斗，<br>英雄能够升级成长，也可能就此永久阵亡。
+[DESC CT]在棋盤網格上展開回合制戰鬥，<br>英雄能夠升級成長，也可能就此永久陣亡。
+[DATE]APR 1990
+[RES POINTS]1200
+[PRICE]150000
+[DEV COSTS]3000
+[PIC]@iconTacticalRpg.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]50
+[GRAPHIC]20
+[SOUND]15
+[CONTROL]15
+[GENRE COMB]<3><4><15><@deckbuilder><@fourx><@gacha><@roguelike>
+[FOCUS0]8
+[FOCUS1]9
+[FOCUS2]2
+[FOCUS3]3
+[FOCUS4]7
+[FOCUS5]7
+[FOCUS6]2
+[FOCUS7]2
+[ALIGN0]1
+[ALIGN1]5
+[ALIGN2]8
+[P_PC]90
+[P_CONSOLE]100
+[P_HANDHELD]100
+[P_PHONE]70
+[P_ARCADE]5
+[HOLY_THEMES]Fantasy;Knights;Middle Ages;Dragons;Wizards;Mercenary;Noble Houses;Conquest;Military;Mecha;Samurai;Revolution;Demons;Castles;Elves;Orcs;Historical;Politics;Angels;Magic;Dwarfs;Chess;World Wars;Special Forces;Anime
+[HOLY_GOOD]Character Progression;Skill Trees;Save Games;Multiple Ends;Morale Mechanics;New Game Plus;Side Quests;Permadeath;Cut scenes
+[HOLY_BAD]Quick Time Events;Lightgun Support;Local High Scores;Splitscreen Multiplayer
+
+[ID]@fourx
+[NAME EN]4X Strategy
+[NAME GE]4X-Strategie
+[NAME CH]4X 策略
+[NAME CT]4X 策略
+[DESC EN]Explore, expand, exploit, exterminate. Lead an<br>empire from one town to the whole map.
+[DESC GE]Erkunden, ausbreiten, ausbeuten, auslöschen. Führe ein<br>Reich von einer Stadt bis über die ganze Karte.
+[DESC CH]探索、扩张、开发、征服。<br>带领帝国从一座小镇崛起，最终统一整张版图。
+[DESC CT]探索、擴張、開發、征服。<br>帶領帝國從一座小鎮崛起，最終統一整張版圖。
+[DATE]SEP 1991
+[RES POINTS]1300
+[PRICE]170000
+[DEV COSTS]3000
+[PIC]@iconFourX.png
+[TGROUP]<ADULT><OLD>
+[GAMEPLAY]55
+[GRAPHIC]15
+[SOUND]10
+[CONTROL]20
+[GENRE COMB]<4><9><11><13><7><@tactical_rpg>
+[FOCUS0]10
+[FOCUS1]10
+[FOCUS2]1
+[FOCUS3]5
+[FOCUS4]1
+[FOCUS5]1
+[FOCUS6]4
+[FOCUS7]8
+[ALIGN0]0
+[ALIGN1]4
+[ALIGN2]7
+[P_PC]100
+[P_CONSOLE]40
+[P_HANDHELD]40
+[P_PHONE]50
+[P_ARCADE]5
+[HOLY_THEMES]Civilizations;Conquest;Colonization;Space;Planets;Historical;Diplomacy;Politics;Roman Empire;Romans;Ancient;Ancient Egypt;Ancient China;Aliens;Terraforming;Middle Ages;Science;Economy;Vikings;Evolution;Spaceships;Gods;Greek Mythology;Aztecs;Inca;Industrialization;Revolution;World Wars;Space Stations;Stone Age
+[HOLY_GOOD]Save Games;Tutorial;Mod Support;Online Multiplayer;Procedurally Created Game World;Mouse Support;Level Editor;Random Story Events;Sandbox Mode;Morale Mechanics
+[HOLY_BAD]Check Points;Quick Time Events;Arcade Joystick Support;Lightgun Support;Local High Scores
+
+[ID]@kart_racer
+[NAME EN]Kart Racer
+[NAME GE]Kart-Rennspiel
+[NAME CH]卡丁车竞速
+[NAME CT]卡丁車競速
+[DESC EN]Small karts, wild tracks and items that turn<br>first place into last. Friendships may suffer.
+[DESC GE]Kleine Karts, wilde Strecken und Items, die aus dem<br>ersten Platz den letzten machen. Freundschaften leiden.
+[DESC CH]小巧卡丁车、疯狂赛道，还有能把第一炸成最后的道具。<br>友情小船随时可能翻车。
+[DESC CT]小巧卡丁車、瘋狂賽道，還有能把第一炸成最後的道具。<br>友情小船隨時可能翻車。
+[DATE]AUG 1992
+[RES POINTS]1400
+[PRICE]200000
+[DEV COSTS]3000
+[PIC]@iconKartRacer.png
+[TGROUP]<KID><TEEN><ADULT><ALL>
+[GAMEPLAY]20
+[GRAPHIC]35
+[SOUND]20
+[CONTROL]25
+[GENRE COMB]<17><8><6><0><@party>
+[FOCUS0]3
+[FOCUS1]2
+[FOCUS2]10
+[FOCUS3]4
+[FOCUS4]1
+[FOCUS5]8
+[FOCUS6]9
+[FOCUS7]3
+[ALIGN0]10
+[ALIGN1]1
+[ALIGN2]3
+[P_PC]60
+[P_CONSOLE]100
+[P_HANDHELD]100
+[P_PHONE]80
+[P_ARCADE]80
+[HOLY_THEMES]Kart Racing;Motorsports;Cars;Kids;Animals;Toys;Theme Parks;Candy;Monkeys;Comedy;Plumber;Robots;Dinosaurs;Islands;Jungle;Hedgehogs;Stuffed Animals;Building Blocks;Circus;Fruit;Crocodiles;Cats;Dogs;Anime;Superheroes;Rabbits;Frogs
+[HOLY_GOOD]Splitscreen Multiplayer;Wheel Support;Online Multiplayer;Drop in Drop Out Multiplayer;See Replay Function;Local High Scores;Online Leaderboards;Controller Support;Force Feedback
+[HOLY_BAD]Interactive Story;Skill Trees;Side Quests;Morale Mechanics;Mouse Support
+
+[ID]@monster_collecting
+[NAME EN]Monster Collecting
+[NAME GE]Monstersammeln
+[NAME CH]怪物收集
+[NAME CT]怪物收集
+[DESC EN]Catch creatures, train them and battle other<br>trainers. Nobody stops before the set is full.
+[DESC GE]Kreaturen fangen, trainieren und gegen andere Trainer<br>antreten. Niemand hört auf, bevor die Sammlung voll ist.
+[DESC CH]捕捉生物、悉心培育并与其他训练家对决。<br>在集齐全部图鉴之前，谁都不会停下来。
+[DESC CT]捕捉生物、悉心培育並與其他訓練家對決。<br>在集齊全部圖鑑之前，誰都不會停下來。
+[DATE]FEB 1996
+[RES POINTS]1450
+[PRICE]220000
+[DEV COSTS]3000
+[PIC]@iconMonster.png
+[TGROUP]<KID><TEEN><ALL>
+[GAMEPLAY]45
+[GRAPHIC]25
+[SOUND]15
+[CONTROL]15
+[GENRE COMB]<3><2><4><@gacha><@tactical_rpg><@life_sim><@cozy>
+[FOCUS0]9
+[FOCUS1]7
+[FOCUS2]8
+[FOCUS3]3
+[FOCUS4]4
+[FOCUS5]8
+[FOCUS6]1
+[FOCUS7]0
+[ALIGN0]8
+[ALIGN1]1
+[ALIGN2]3
+[P_PC]60
+[P_CONSOLE]90
+[P_HANDHELD]100
+[P_PHONE]100
+[P_ARCADE]5
+[HOLY_THEMES]Monster;Animals;Pets;Dragons;Dinosaurs;Insects;Fantasy;Kids;Anime;Evolution;Robots;Mecha;Fish;Birds;Elements;Nature;Stuffed Animals;Cats;Dogs;Genetics;Zoo;Mutants;Demons;Ghosts;Islands;School;Kaiju
+[HOLY_GOOD]Character Progression;Save Games;Side Quests;Repeatable Quests;Online Multiplayer;Secrets;Day-Night Cycle;New Game Plus;Seasonal Events
+[HOLY_BAD]Lightgun Support;Permadeath;Adjustable Censoring;Quick Time Events;Local High Scores
+
+[ID]@party
+[NAME EN]Party Game
+[NAME GE]Partyspiel
+[NAME CH]派对游戏
+[NAME CT]派對遊戲
+[DESC EN]A board, a pile of minigames and four pads.<br>Made for the couch and a room full of people.
+[DESC GE]Ein Spielbrett, ein Haufen Minispiele und vier Controller.<br>Gemacht fürs Sofa und ein Zimmer voller Leute.
+[DESC CH]一张棋盘、一大堆迷你游戏和四个手柄。<br>专为客厅沙发与满屋好友欢聚而生。
+[DESC CT]一張棋盤、一大堆迷你遊戲和四個手把。<br>專為客廳沙發與滿屋好友歡聚而生。
+[DATE]DEC 1998
+[RES POINTS]1550
+[PRICE]260000
+[DEV COSTS]3000
+[PIC]@iconParty.png
+[TGROUP]<KID><TEEN><ADULT><OLD><ALL>
+[GAMEPLAY]30
+[GRAPHIC]25
+[SOUND]20
+[CONTROL]25
+[GENRE COMB]<0><1><8><@rhythm><@kart_racer>
+[FOCUS0]2
+[FOCUS1]1
+[FOCUS2]10
+[FOCUS3]8
+[FOCUS4]1
+[FOCUS5]7
+[FOCUS6]4
+[FOCUS7]7
+[ALIGN0]10
+[ALIGN1]0
+[ALIGN2]2
+[P_PC]50
+[P_CONSOLE]100
+[P_HANDHELD]70
+[P_PHONE]80
+[P_ARCADE]40
+[HOLY_THEMES]Parties;Parlor Games;Dice Games;Kids;Comedy;Quiz Show;Toys;Playing Cards;Candy;Animals;Music;Dancing;Singing;Sports;Circus;Television;Building Blocks;Monkeys;Theme Parks;Vacation;Fruit;Food;Stuffed Animals;Darts;Bowling;Billiards;Social Media
+[HOLY_GOOD]Mini Games;Splitscreen Multiplayer;Drop in Drop Out Multiplayer;Motion Controller Support;Online Multiplayer;Motion Camera Support;Tutorial;Controller Support
+[HOLY_BAD]Skill Trees;Interactive Story;Side Quests;Permadeath;Morale Mechanics
+
+[ID]@looter_shooter
+[NAME EN]Looter Shooter
+[NAME GE]Loot-Shooter
+[NAME CH]刷宝射击
+[NAME CT]刷寶射擊
+[DESC EN]Shoot, grab the loot, find a better gun and<br>do it again. Made for playing with friends.
+[DESC GE]Schießen, Beute einsammeln, eine bessere Waffe finden<br>und wieder von vorn. Gemacht für Runden mit Freunden.
+[DESC CH]开枪、捡装备、换把更强的枪，然后循环往复。<br>天生适合与好友联机开黑。
+[DESC CT]開槍、撿裝備、換把更強的槍，然後循環往復。<br>天生適合與好友連線開黑。
+[DATE]OCT 2009
+[RES POINTS]1750
+[PRICE]320000
+[DEV COSTS]3000
+[PIC]@iconLooterShooter.png
+[TGROUP]<TEEN><ADULT>
+[GAMEPLAY]35
+[GRAPHIC]35
+[SOUND]10
+[CONTROL]20
+[GENRE COMB]<14><16><3><5><@action_rpg><@hero_shooter><@extraction>
+[FOCUS0]9
+[FOCUS1]7
+[FOCUS2]4
+[FOCUS3]3
+[FOCUS4]3
+[FOCUS5]5
+[FOCUS6]5
+[FOCUS7]4
+[ALIGN0]3
+[ALIGN1]8
+[ALIGN2]6
+[P_PC]100
+[P_CONSOLE]100
+[P_HANDHELD]30
+[P_PHONE]30
+[P_ARCADE]5
+[HOLY_THEMES]Space;Aliens;Bounty Hunter;Mercenary;Apocalypse;End Times;Robots;Cyberpunk;Mutants;Treasure Hunters;Planets;Special Forces;Wild West;Bunker;Radioactivity;Dieselpunk;Cyborgs;Zombies;Demons;Desert;Treasure;Space Stations;Military;Monster;Megacorporations
+[HOLY_GOOD]Online Multiplayer;Character Progression;Skill Trees;Repeatable Quests;Side Quests;Multiplayer Matchmaker;Drop in Drop Out Multiplayer;Character Customization;Seasonal Events;Cross-Play
+[HOLY_BAD]Password Saves;Local High Scores;Permadeath;Lightgun Support
+
+[ID]@idle
+[NAME EN]Idle Game
+[NAME GE]Idle-Spiel
+[NAME CH]放置挂机
+[NAME CT]放置掛機
+[DESC EN]Numbers go up, even while nobody is playing.<br>One more upgrade, then really off to bed.
+[DESC GE]Zahlen steigen, auch wenn gerade niemand spielt.<br>Noch ein Upgrade, dann aber wirklich ins Bett.
+[DESC CH]哪怕没人操作，数值也会一路狂飙。<br>“再升最后一级，这次我真的去睡觉了。”
+[DESC CT]哪怕沒人操作，數值也會一路狂飆。<br>「再升最後一級，這次我真的去睡覺了。」
+[DATE]AUG 2013
+[RES POINTS]1950
+[PRICE]370000
+[DEV COSTS]3000
+[PIC]@iconIdle.png
+[TGROUP]<KID><TEEN><ADULT><OLD><ALL>
+[GAMEPLAY]60
+[GRAPHIC]20
+[SOUND]10
+[CONTROL]10
+[GENRE COMB]<9><0><11><7><@cozy><@gacha><@tower_defense>
+[FOCUS0]10
+[FOCUS1]6
+[FOCUS2]10
+[FOCUS3]6
+[FOCUS4]1
+[FOCUS5]2
+[FOCUS6]1
+[FOCUS7]4
+[ALIGN0]10
+[ALIGN1]0
+[ALIGN2]1
+[P_PC]90
+[P_CONSOLE]20
+[P_HANDHELD]50
+[P_PHONE]100
+[P_ARCADE]5
+[HOLY_THEMES]Economy;Companies;Factories;Mining;Agriculture;Food;Candy;Cooking;Raw Materials;Machines;Stock Exchanges;Gambling;Casinos;Cats;Kids;Science;Space;Plants;Fruit;Restaurants;Ants;Industrialization;Game Development;Fishing;Digging;Chickens;Treasure;Evolution;Cryptocurrency
+[HOLY_GOOD]In-App Purchases;Cloud Service;Achievements;Touch Screen Support;New Game Plus;Mouse Support;Seasonal Events;Social Media Integration;Online Leaderboards
+[HOLY_BAD]Check Points;Quick Time Events;Splitscreen Multiplayer;Voice Acting;Lightgun Support;Permadeath
+
 [EOF]
