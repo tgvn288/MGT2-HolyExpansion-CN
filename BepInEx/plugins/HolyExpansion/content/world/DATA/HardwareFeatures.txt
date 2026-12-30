@@ -62,7 +62,7 @@
 [NAME PB]Retrocompatibilidade
 [NAME ES]Compatible con versiones anteriores
 [NAME JA]後方互換
-[NAME CH]向上支持
+[NAME CH]向下兼容
 [NAME CT]後向支援
 [NAME FR]Rétrocompatible
 [NAME PL]Wsteczna kompatybilność
@@ -196,7 +196,7 @@
 [DESC PB]Bluetooth permite uma conexão sem fio com<br>uma ampla variedade de dispositivos opcionais.
 [DESC ES]Bluetooth permite la conexión inalámbrica<br>con una amplia variedad de dispositivos opcionales.
 [DESC JA]Bluetoothを使用すれば、様々な周辺機器とワイヤレス接続できます。
-[DESC CH]Bluetooth允许与各种设备进行无线连接。
+[DESC CH]蓝牙允许与各种设备进行无线连接。
 [DESC CT]Bluetooth允許無線連接各種附加裝置。
 [DESC IT]Bluetooth consente la connessione wireless<br>con un'ampia varietà di dispositivi opzionali.
 [DESC FR]Bluetooth permet une connexion sans fil<br>avec une grande variété de périphériques optionnels.
@@ -258,7 +258,7 @@
 [NAME PB]Suporte para controle remoto
 [NAME ES]Soporte de control remoto
 [NAME JA]ワイヤレスコントローラー対応
-[NAME CH]无线手柄支持
+[NAME CH]遥控器支持
 [NAME CT]遙控掣支援
 [NAME IT]Supporto Telecomando
 [NAME FR]Support de télécommande
@@ -272,7 +272,7 @@
 [DESC PB]Um controle remoto opcional é popular entre os clientes,<br>que também usam seu console como um centro de mídia.
 [DESC ES]Un control remoto opcional es popular entre los clientes,<br>que también utilizan su consola como centro multimedia.
 [DESC JA]ゲーム機をメディアプレイヤーとしても使用しているユーザーには、<br>リモコンが人気です。
-[DESC CH]可选的手柄很受欢迎，<br>他们也将主机用作多媒体中心
+[DESC CH]可选的遥控器很受顾客欢迎，<br>他们也会将主机用作多媒体中心。
 [DESC CT]選購的遙控掣在當作遊戲機為多媒體中心的顧客特別受歡迎。
 [DESC IT]Un telecomando opzionale è molto apprezzato dai clienti<br>che utilizzano la console anche come media center.
 [DESC FR]Une télécommande en option est populaire auprès des clients,<br>qui utilisent également leur console comme centre multimédia.
@@ -942,7 +942,7 @@
 [DESC PB]Esse recurso permite transmitir seus jogos<br>ao vivo em sites populares sem perda de desempenho.
 [DESC ES]Con esta función puedes transmitir tus juegos en vivo<br>en sitios web populares sin problemas de rendimiento.
 [DESC JA]この機能により、パフォーマンスに影響を与えずに<br>人気のWebサイトでゲームをライブ配信できます。
-[DESC CH]此功能允許玩家在熱門網站上直播遊戲，<br>不會影響效能。
+[DESC CH]此功能允许玩家在热门网站上直播游戏，<br>且不会影响性能。
 [DESC CT]此功能允許玩家在熱門網站上直播遊戲，<br>不影響效能。
 [DESC IT]Con questa funzione puoi trasmettere i tuoi giochi in diretta<br>su siti Web popolari senza problemi di prestazioni.
 [DESC FR]Grâce à cette fonctionnalité, vous pouvez diffuser vos jeux en direct<br>sur des sites populaires sans aucun problème de performances.
@@ -1164,7 +1164,7 @@
 [NAME PB]Multi-Monitor Support
 [NAME ES]Compatibilidad con varios monitores
 [NAME JA]マルチディスプレイ対応
-[NAME CH]Multi-Monitor Support
+[NAME CH]多显示器支持
 [NAME CT]多顯示器支援
 [NAME IT]Ecran-Multi Support
 [NAME FR]Prise en charge du Multi-Ecran
@@ -1178,7 +1178,7 @@
 [DESC PB]This feature allows multiple TVs or monitors<br>to be connected to stationary consoles.
 [DESC ES]Esta característica permite múltiples televisores o monitores<br>para conectar a consolas estacionarias.
 [DESC JA]複数のテレビやモニターを<br>据え置きゲーム機に接続できる。
-[DESC CH]This feature allows multiple TVs or monitors<br>to be connected to stationary consoles.
+[DESC CH]此功能允许家用主机同时连接<br>多台电视或显示器。
 [DESC CT]這個功能允許家用機連接多個電視機或顯示器。
 [DESC IT]This feature allows multiple TVs or monitors<br>to be connected to stationary consoles.
 [DESC FR]Cette fonctionnalité permet à plusieurs téléviseurs ou moniteurs<br>d'être connectés à des consoles fixes.
@@ -1496,8 +1496,8 @@
 [DESC PB]Conectividade sem fio à internet<br>para recursos online e atualizações.
 [DESC ES]Conectividad inalámbrica a internet<br>para funciones en línea y actualizaciones.
 [DESC JA]オンライン機能やアップデートのための<br>Wi-Fi接続を提供します。
-[DESC CH]无线网络连接，<br>支持在线功能和更新。
-[DESC CT]無線網路連線，<br>支援線上功能與更新。
+[DESC CH]有线局域网连接，<br>提供更稳定的联机与更新体验。
+[DESC CT]有線區域網路連線，<br>提供更穩定的連線與更新體驗。
 [DESC IT]Connessione internet wireless<br>per funzionalità online e aggiornamenti.
 [DESC FR]Connexion internet sans fil<br>pour les fonctionnalités en ligne et les mises à jour.
 [DESC PL]Bezprzewodowe połączenie z internetem<br>dla funkcji online i aktualizacji.
@@ -1893,8 +1893,8 @@
 [DESC PB]Detecta movimento e inclinação para controles por gestos<br>e experiências de jogo imersivas.
 [DESC ES]Detecta movimiento e inclinación para controles por gestos<br>y experiencias de juego inmersivas.
 [DESC JA]動きや傾きを検知し、ジェスチャー操作や<br>没入感のあるゲーム体験を可能にします。
-[DESC CH]检测动作和倾斜，实现基于手势的控制<br>和沉浸式游戏体验。
-[DESC CT]偵測動作與傾斜，支援手勢控制<br>與沉浸式遊戲體驗。
+[DESC CH]优化掌机功耗与电源管理，<br>显著延长电池续航时间。
+[DESC CT]最佳化掌機功耗與電源管理，<br>顯著延長電池續航時間。
 [DESC IT]Rileva movimento e inclinazione per controlli gestuali<br>e esperienze di gioco coinvolgenti.
 [DESC FR]Détecte les mouvements et l'inclinaison pour les commandes gestuelles<br>et une expérience de jeu immersive.
 [DESC PL]Wykrywa ruch i przechylenie dla sterowania gestami<br>i wciągającej rozgrywki.

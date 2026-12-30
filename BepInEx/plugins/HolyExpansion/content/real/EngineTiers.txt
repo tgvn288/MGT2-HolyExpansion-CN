@@ -1,0 +1,63 @@
+// Missing generations in the real-world catalog. Append after all existing IDs.
+[ID]@screen_shadows
+[TYP]0
+[NAME EN]Screen-Space Shadows
+[NAME GE]Bildraum-Schatten
+[NAME CH]屏幕空间阴影
+[NAME CT]螢幕空間陰影
+[DESC EN]Use the depth buffer to shade small gaps and corners.
+[DESC GE]Der Tiefenpuffer hilft, kleine Spalten und Ecken abzudunkeln.
+[DESC CH]利用深度缓冲区为细小缝隙与角落增添自然阴影。
+[DESC CT]利用深度緩衝區為細小縫隙與角落增添自然陰影。
+[DATE]NOV 2007
+[RES POINTS]1540
+[PRICE]310000
+[DEV COSTS]155000
+[TECHLEVEL]6
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]2150
+[SOUND]0
+[TECH]0
+
+[ID]@fm_synthesis
+[TYP]1
+[NAME EN]FM Sound Synthesis
+[NAME GE]FM-Klangsynthese
+[NAME CH]FM 调频音频合成
+[NAME CT]FM 調頻音訊合成
+[DESC EN]Modulate one waveform with another to create richer tones.
+[DESC GE]Moduliere eine Wellenform mit einer anderen für vollere Klänge.
+[DESC CH]用一种波形调制另一种波形，合成更饱满多变的音色。
+[DESC CT]用一種波形調製另一種波形，合成更飽滿多變的音色。
+[DATE]MAR 1985
+[RES POINTS]275
+[PRICE]45000
+[DEV COSTS]21500
+[TECHLEVEL]2
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]0
+[SOUND]275
+[TECH]0
+
+[ID]@acoustic_rays
+[TYP]1
+[NAME EN]Acoustic Ray Tracing
+[NAME GE]Akustisches Raytracing
+[NAME CH]声学光线追踪
+[NAME CT]聲學光線追蹤
+[DESC EN]Trace reflections to make sounds change as doors open and close.
+[DESC GE]Berechne Schallreflexionen beim Öffnen und Schließen von Türen.
+[DESC CH]实时追踪声波反射路径，让声音随门窗开合自然变化。
+[DESC CT]即時追蹤聲波反射路徑，讓聲音隨門窗開合自然變化。
+[DATE]MAY 2020
+[RES POINTS]1190
+[PRICE]211000
+[DEV COSTS]96000
+[TECHLEVEL]8
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]0
+[SOUND]4200
+[TECH]0

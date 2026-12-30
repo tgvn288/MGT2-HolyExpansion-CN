@@ -584,7 +584,7 @@
 [NAME TU]Taito
 [NAME FR]Taito
 [NAME JA]タイトー
-[NAME CH]太東
+[NAME CH]太东
 [NAME UA]Taito
 [NAME TH]ไทโต
 [DATE]JAN 1976
@@ -4787,7 +4787,7 @@
 [NAME TU]Massive Miniteam
 [NAME FR]Massive Miniteam
 [NAME JA]マッシブ・ミニチーム
-[NAME CH]小型大軍
+[NAME CH]小型大军
 [NAME UA]Massive Miniteam
 [NAME TH]แมสซิฟมินิทีม
 [DATE]FEB 2020
@@ -4851,7 +4851,7 @@
 [NAME TU]Embracer Group
 [NAME FR]Embracer Group
 [NAME JA]エンブレイサー・グループ
-[NAME CH]擁抱者集團
+[NAME CH]拥抱者集团
 [NAME UA]Embracer Group
 [NAME TH]อิมเบรเซอร์กรุ๊ป
 [DATE]MAY 2011

@@ -239,3 +239,183 @@
 [BAD]<12><15>
 [NO_ARCADE]
 [INTERNET]
+
+[ID]@dlss
+[TYP]0
+[NAME EN]NVIDIA DLSS
+[NAME CH]NVIDIA DLSS
+[NAME CT]NVIDIA DLSS
+[DESC EN]Reconstruct a sharper image from a lower internal resolution.
+[DESC CH]从较低的内部渲染分辨率重建出更锐利清晰的画面。
+[DESC CT]從較低的內部算繪解析度重建出更銳利清晰的畫面。
+[DATE]DEC 2018
+[RES POINTS]1850
+[PRICE]460000
+[DEV COSTS]220000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]510
+[SOUND]0
+[TECH]210
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+
+[ID]@fsr
+[TYP]0
+[NAME EN]AMD FSR
+[NAME CH]AMD FSR
+[NAME CT]AMD FSR
+[DESC EN]Spatial upscaling with broad graphics card support.
+[DESC CH]空间超分辨率技术，广泛兼容各类显卡。
+[DESC CT]空間超解析度技術，廣泛相容各類顯示卡。
+[DATE]JUN 2021
+[RES POINTS]1300
+[PRICE]310000
+[DEV COSTS]150000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]350
+[SOUND]0
+[TECH]230
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+
+[ID]@xess
+[TYP]0
+[NAME EN]Intel XeSS
+[NAME CH]Intel XeSS
+[NAME CT]Intel XeSS
+[DESC EN]Use temporal samples to restore fine detail.
+[DESC CH]利用时域采样还原细腻的画面细节。
+[DESC CT]利用時域取樣還原細膩的畫面細節。
+[DATE]SEP 2022
+[RES POINTS]1600
+[PRICE]390000
+[DEV COSTS]185000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]440
+[SOUND]0
+[TECH]250
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+
+[ID]@dlss_fg
+[TYP]0
+[NAME EN]NVIDIA DLSS Frame Generation
+[NAME CH]NVIDIA DLSS 帧生成
+[NAME CT]NVIDIA DLSS 影格生成
+[DESC EN]Generate intermediate frames using motion data. Requires NVIDIA DLSS.
+[DESC CH]利用运动数据生成中间帧以大幅提升帧率。需要 NVIDIA DLSS。
+[DESC CT]利用運動資料生成中間影格以大幅提升影格率。需要 NVIDIA DLSS。
+[DATE]OCT 2022
+[RES POINTS]2250
+[PRICE]580000
+[DEV COSTS]265000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]320
+[SOUND]0
+[TECH]530
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+[NEED_GPF]@dlss
+
+[ID]@fsr_fg
+[TYP]0
+[NAME EN]AMD FSR Frame Generation
+[NAME CH]AMD FSR 帧生成
+[NAME CT]AMD FSR 影格生成
+[DESC EN]Interpolate frames between rendered images. Requires AMD FSR.
+[DESC CH]在已渲染画面之间插值生成额外帧。需要 AMD FSR。
+[DESC CT]在已算繪畫面之間插值生成額外影格。需要 AMD FSR。
+[DATE]SEP 2023
+[RES POINTS]1750
+[PRICE]440000
+[DEV COSTS]210000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]250
+[SOUND]0
+[TECH]450
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+[NEED_GPF]@fsr
+
+[ID]@xess_fg
+[TYP]0
+[NAME EN]Intel XeSS Frame Generation
+[NAME CH]Intel XeSS 帧生成
+[NAME CT]Intel XeSS 影格生成
+[DESC EN]Smooth motion using predicted frames. Requires Intel XeSS.
+[DESC CH]借助预测帧让动态画面更加流畅顺滑。需要 Intel XeSS。
+[DESC CT]借助預測影格讓動態畫面更加流暢順滑。需要 Intel XeSS。
+[DATE]DEC 2024
+[RES POINTS]2000
+[PRICE]510000
+[DEV COSTS]235000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]290
+[SOUND]0
+[TECH]490
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+[NEED_GPF]@xess
+
+[ID]@studio_up
+[TYP]0
+[NAME EN]In-house Upscaling
+[NAME CH]自研超分辨率
+[NAME CT]自研超解析度
+[DESC EN]Use the upscaler developed for your own graphics chips.
+[DESC CH]采用专为自家显卡芯片研发的超分辨率技术。
+[DESC CT]採用專為自家顯示卡晶片研發的超解析度技術。
+[DATE]JAN 9999
+[RES POINTS]1700
+[PRICE]0
+[DEV COSTS]90000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]490
+[SOUND]0
+[TECH]250
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+
+[ID]@studio_fg
+[TYP]0
+[NAME EN]In-house Frame Generation
+[NAME CH]自研帧生成
+[NAME CT]自研影格生成
+[DESC EN]Generate extra frames on your own graphics chips. Requires your upscaler.
+[DESC CH]在自家显卡芯片上生成额外帧。需要先启用自家超分辨率技术。
+[DESC CT]在自家顯示卡晶片上生成額外影格。需要先啟用自家超解析度技術。
+[DATE]JAN 9999
+[RES POINTS]2150
+[PRICE]0
+[DEV COSTS]135000
+[PIC]
+[GAMEPLAY]0
+[GRAPHIC]330
+[SOUND]0
+[TECH]500
+[GOOD]<0><5><6><7><8><10><14><16><17><18>
+[BAD]<15>
+[NO_ARCADE]
+[NO_MOBILE]
+[NEED_GPF]@studio_up

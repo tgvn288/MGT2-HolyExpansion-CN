@@ -567,8 +567,8 @@
 [DESC EN]High dynamic range lighting simulates real-world contrast, preserving detail across dark shadows and bright highlights. Tonemapping converts HDR values for display output, balancing exposure and realism.
 [NAME GE]HDR-Beleuchtung & Tonemapping
 [DESC GE]Hochdynamische Beleuchtung ermöglicht realistische Kontraste mit Details in Schatten und Glanzlichtern; Tonemapping gleicht die Darstellung aus.
-[NAME CH]HDR光照與色調映射圖形
-[DESC CH]高動態範圍光照呈現真實對比，在暗部與高光保留細節，透過色調映射調整輸出效果。
+[NAME CH]HDR光照与色调映射图形
+[DESC CH]高动态范围光照呈现真实对比度，在暗部与高光保留细节，并通过色调映射调整输出效果。
 [NAME TU]HDR Aydınlatma ve Tonemapping
 [DESC TU]Yüksek dinamik ışıklandırma karanlık ve aydınlık bölgelerde detay korur; tonemapping görüntüleme için ışık değerlerini dengeler.
 [NAME FR]Lumière HDR & Tonemapping
@@ -1056,8 +1056,8 @@
 [DESC EN]Digital audio is rendered using pulse-code modulation across two channels, allowing sound to pan left and right with improved realism and immersive fidelity.
 [NAME GE]Stereo-PCM-Audio-Wiedergabe
 [DESC GE]Digitaler Klang wird über zwei PCM-Kanäle wiedergegeben — mit realistischer Links/Rechts-Ortung und verbesserter Klangtiefe.
-[NAME CH]立體聲PCM音頻播放
-[DESC CH]數位音訊透過脈衝編碼（PCM）以雙聲道播放，可實現左右聲像定位並提升臨場感。
+[NAME CH]立体声PCM音频播放
+[DESC CH]数字音频通过脉冲编码调制（PCM）以双声道播放，实现左右声像定位并提升临场感。
 [NAME TU]Stereo PCM Ses Oynatma
 [DESC TU]Dijital ses iki PCM kanalında oynatılarak sol/sağ konumlandırma ve daha gerçekçi dinleme sunar.
 [NAME FR]Lecture audio PCM stéréo
@@ -1105,8 +1105,8 @@
 [DESC EN]Digital audio channels can be played and blended simultaneously, enabling music, ambient loops, effects, and voice to coexist — each controlled and prioritized independently.
 [NAME GE]Mehrkanal-Audiomischung
 [DESC GE]Mehrere digitale Audiokanäle können gleichzeitig abgespielt und gemischt werden, inklusive Musik, Effekten und Sprache — mit individueller Steuerung.
-[NAME CH]多聲道音頻混音
-[DESC CH]數位音頻可同時播放並混合處理，支援音樂、環境音、特效與語音的分層共存與獨立控制。
+[NAME CH]多声道音频混音
+[DESC CH]数字音频可同时播放并混合处理，支持音乐、环境音、特效与语音的分层共存与独立控制。
 [NAME TU]Çok Kanallı Ses Karıştırma
 [DESC TU]Müzik, ortam sesi, efekt ve konuşma gibi dijital kanallar aynı anda oynatılıp ayrı ayrı kontrol edilir.
 [NAME FR]Mixage audio multicanal
@@ -1154,8 +1154,8 @@
 [DESC EN]Adaptive differential pulse-code modulation compresses audio with variable precision — preserving speech and effects at smaller file sizes, ideal for limited memory and bandwidth conditions.
 [NAME GE]ADPCM-Tonkompression
 [DESC GE]Adaptive Differenz-Pulscodemodulation komprimiert Audio bei variabler Präzision — spart Speicher, ideal für Sprache und Effekte.
-[NAME CH]ADPCM聲音壓縮
-[DESC CH]採用自適應差分脈衝編碼（ADPCM）以可變精度壓縮音頻，在有限記憶體條件下保留語音與音效品質。
+[NAME CH]ADPCM音频压缩
+[DESC CH]采用自适应差分脉冲编码（ADPCM）以可变精度压缩音频，在有限内存条件下保留语音与音效品质。
 [NAME TU]ADPCM Ses Sıkıştırma
 [DESC TU]Adaptif fark kodlamalı ADPCM ile ses değişken hassasiyetle sıkıştırılır — bellek kısıtlı sistemler için idealdir.
 [NAME FR]Compression audio ADPCM
@@ -1203,8 +1203,8 @@
 [DESC EN]Audio is encoded at 16 bits per sample across two channels, offering increased dynamic range, reduced quantization noise, and studio-grade clarity for speech, music, and effects.
 [NAME GE]16-Bit-Stereoton
 [DESC GE]Ton wird mit 16 Bit pro Sample über zwei Kanäle codiert — höhere Dynamik, geringeres Quantisierungsrauschen und Studioqualität.
-[NAME CH]16位立體聲音訊
-[DESC CH]以每取樣點16位編碼雙聲道音訊，提高動態範圍、降低量化雜訊，音質達到錄音室等級。
+[NAME CH]16位立体声音频
+[DESC CH]以每采样点16位编码双声道音频，提高动态范围、降低量化噪声，音质达到录音室级别。
 [NAME TU]16-bit Stereo Ses
 [DESC TU]Ses iki kanalda 16 bit hassasiyetle kodlanır — dinamik aralık artar, gürültü azalır, netlik yükselir.
 [NAME FR]Son stéréo 16 bits
@@ -1252,8 +1252,8 @@
 [DESC EN]Audio mixing operations are offloaded to dedicated sound hardware, reducing CPU usage and improving real-time responsiveness for overlapping music, effects, and speech.
 [NAME GE]Hardware-Audiomisch-Beschleunigung
 [DESC GE]Audiomischvorgänge werden von der CPU auf spezialisierte Soundhardware übertragen — ermöglicht reaktionsschnelle und effiziente Klangverarbeitung.
-[NAME CH]硬體音訊混音加速
-[DESC CH]將音訊混音任務交由專用硬體處理，降低CPU負荷並提升多聲道即時混音效率。
+[NAME CH]硬件音频混音加速
+[DESC CH]将音频混音任务交由专用硬件处理，降低CPU负荷并提升多声道实时混音效率。
 [NAME TU]Donanım Ses Karıştırma Hızlandırma
 [DESC TU]Ses karıştırma işlemleri ses donanımıyla gerçekleştirilir — CPU yükü azalır ve anlık ses tepki süresi artar.
 [NAME FR]Accélération matérielle du mixage audio
@@ -1300,8 +1300,8 @@
 [DESC EN]Sound playback includes simulated reverb based on virtual surroundings — adding delay, echo, and decay parameters that mimic acoustic environments like halls, caves, and tunnels.
 [NAME GE]Umgebungs-Halleffekte
 [DESC GE]Soundwiedergabe beinhaltet simulierten Hall basierend auf der virtuellen Umgebung — mit Verzögerung, Echo und Nachklang zur Nachbildung realer Räume.
-[NAME CH]環境混響效果
-[DESC CH]根據虛擬場景模擬回響效果，加入延遲、餘音與衰減參數，再現如大廳、洞窟等空間聲學特性。
+[NAME CH]环境混响效果
+[DESC CH]根据虚拟场景模拟回响效果，加入延迟、余音与衰减参数，再现大厅、洞窟等空间声学特性。
 [NAME TU]Çevresel Reverb Efektleri
 [DESC TU]Sesler sanal çevreye göre yankı, gecikme ve çözülme özellikleriyle oynatılır — mağara, salon gibi akustik mekânlar taklit edilir.
 [NAME FR]Effets de réverbération environnementale
@@ -1350,7 +1350,7 @@
 [NAME GE]3D-Positionsaudio
 [DESC GE]Sound wird räumlich im Spiel positioniert — Lautstärke und Richtung passen sich dynamisch an die Position und Blickrichtung des Spielers an.
 [NAME CH]3D定位音效
-[DESC CH]聲音播放根據虛擬位置進行空間定位，音量、聲像與濾波效果會依玩家位置與朝向即時調整。
+[DESC CH]根据虚拟空间位置播放音频，音量、声像与滤波效果会随玩家位置和朝向实时调整。
 [NAME TU]3D Konumlu Ses
 [DESC TU]Sesler oyun dünyasında sabit noktalarla ilişkilendirilir — oyuncunun konumuna göre anlık ses değişiklikleri yapılır.
 [NAME FR]Audio 3D positionnel
@@ -1398,8 +1398,8 @@
 [DESC EN]Audio is distributed across six discrete channels — front left, center, front right, rear left, rear right, and subwoofer — allowing directional sound placement and immersive acoustics in virtual environments.
 [NAME GE]Surround Sound (5.1)
 [DESC GE]Klang wird auf sechs getrennte Kanäle verteilt — Vorderseite, Rückseite und Subwoofer — für räumliche Ortung und ein immersives Hörerlebnis.
-[NAME CH]環繞音效（5.1）
-[DESC CH]音訊分配至六個獨立聲道：前左、前右、中、後左、後右與低音，打造沉浸式空間定位與聲學環境。
+[NAME CH]环绕音效（5.1）
+[DESC CH]将音频分配至六个独立声道：前左、前右、中置、后左、后右与低音，打造沉浸式空间定位与声学环境。
 [NAME TU]Surround Ses (5.1)
 [DESC TU]Ses altı kanala yayılır: ön sol, ön sağ, merkez, arka sol, arka sağ ve subwoofer — çevresel konumlandırma sağlar.
 [NAME FR]Son surround 5.1
@@ -1447,8 +1447,8 @@
 [DESC EN]Audio files are decoded and played in real time from memory or disk, allowing long tracks, ambient loops, and voiceover without loading delays or RAM constraints.
 [NAME GE]Streaming-Audio-Unterstützung
 [DESC GE]Audio wird direkt aus Speicher oder Festplatte dekodiert und wiedergegeben — ideal für lange Musikstücke, Ambientloops und Sprachausgabe ohne Ladeunterbrechungen.
-[NAME CH]串流音訊支援
-[DESC CH]音訊可從記憶體或儲存裝置即時解碼與播放，支援長時間背景音樂、環境音與旁白等不受RAM限制。
+[NAME CH]流式音频支持
+[DESC CH]音频可从内存或存储设备实时解码与播放，支持长时间背景音乐、环境音与旁白而不受内存容量限制。
 [NAME TU]Ses Akışı Desteği
 [DESC TU]Ses dosyaları bellekten veya diskten gerçek zamanlı çözülerek oynatılır — uzun parçalarda ve dış seslerde gecikmesiz yürütme sağlanır.
 [NAME FR]Support de streaming audio
@@ -1496,8 +1496,8 @@
 [DESC EN]Speech playback is given elevated processing priority during overlapping sounds, allowing in-game dialogue to override or duck background effects, music, or ambient audio in real time.
 [NAME GE]Dynamische Sprachpriorisierung
 [DESC GE]Sprachausgabe erhält höhere Priorität bei gleichzeitigem Klang — Effekte und Musik werden dynamisch abgesenkt, damit Dialoge deutlich bleiben.
-[NAME CH]動態語音優先權
-[DESC CH]語音播放在混音時會自動優先處理，可降低背景音與音樂音量，使對話清晰呈現。
+[NAME CH]动态语音优先级
+[DESC CH]语音播放在混音时自动优先处理，动态压低背景音与音乐音量，使角色对话清晰呈现。
 [NAME TU]Dinamik Ses Önceliği
 [DESC TU]Konuşma sesleri diğer arka plan seslerini bastırarak öncelikli çalınır — diyaloglar net biçimde duyulur.
 [NAME FR]Priorité vocale dynamique
@@ -1545,8 +1545,8 @@
 [DESC EN]Digital signal processors apply effects like EQ, reverb, echo, and pitch-shifting during live playback — enabling dynamic adjustments to speech, music, and ambient sound without interrupting the audio stream.
 [NAME GE]Echtzeit-DSP-Effekte
 [DESC GE]Digitale Signalprozessoren fügen während der Wiedergabe Effekte wie EQ, Hall, Echo und Pitch-Shifting hinzu — ohne Unterbrechung des Audiostreams.
-[NAME CH]即時DSP音效處理
-[DESC CH]數位訊號處理器能即時對語音與音樂加入EQ、混響、回音、變調等音效，無需中斷播放。
+[NAME CH]实时DSP音效处理
+[DESC CH]数字信号处理器能实时为语音与音乐添加均衡器、混响、回音、变调等音效，无需中断播放。
 [NAME TU]Gerçek Zamanlı DSP Efektleri
 [DESC TU]Dijital sinyal işlemcileri konuşma ve müzik üzerinde anlık EQ, yankı, ses değişimi gibi efektleri uygular — akış kesilmeden.
 [NAME FR]Effets DSP en temps réel
@@ -1594,8 +1594,8 @@
 [DESC EN]Audio playback supports uncompressed formats with full bit depth and sampling rate — eliminating perceptual loss and preserving studio-grade detail across music, effects, and voiceover.
 [NAME GE]Hochwertiges verlustfreies Audio
 [DESC GE]Audiowiedergabe unterstützt unkomprimierte Formate mit voller Bitrate — ohne Qualitätsverlust für Musik, Sprache und Effekte.
-[NAME CH]高保真無損音訊
-[DESC CH]支援FLAC、ALAC等無損格式播放，具完整取樣率與位元深度，保留音樂、語音與特效的精緻細節。
+[NAME CH]高保真无损音频
+[DESC CH]支持FLAC、ALAC等无损格式播放，具备完整采样率与位深，保留音乐、语音与特效的精细细节。
 [NAME TU]Yüksek Sadakatli Kayıpsız Ses
 [DESC TU]Ses FLAC ve WAV gibi kayıpsız formatlarda oynatılır — orijinal kaliteyle müzik, efekt ve konuşmalar korunur.
 [NAME FR]Audio sans perte haute fidélité
@@ -1643,8 +1643,8 @@
 [DESC EN]The engine supports modular audio systems like FMOD or Wwise — allowing designers to configure sound events, adaptive mixing, and spatial logic outside the core codebase for flexible, scalable sound architecture.
 [NAME GE]Audio-Middleware-Integration
 [DESC GE]Die Engine unterstützt modulare Soundsysteme wie FMOD oder Wwise — Soundlogik und Audiomischung werden flexibel außerhalb des Kerncodes verwaltet.
-[NAME CH]音訊中介軟體整合
-[DESC CH]支援如FMOD、Wwise等音效中介系統，可在程式外管理聲音事件、空間邏輯與混音流程，提升開發彈性與規模。
+[NAME CH]音频中间件集成
+[DESC CH]支持FMOD、Wwise等专业音频中间件，可在程序外管理声音事件、空间逻辑与混音流程，大幅提升开发效率与规模。
 [NAME TU]Ses Aracı Yazılım Entegrasyonu
 [DESC TU]Motor FMOD ve Wwise gibi ses ara yazılımlarını destekler — ses olayları ve konumsal mantık çekirdek koddan bağımsız ayarlanabilir.
 [NAME FR]Intégration middleware audio
@@ -1692,8 +1692,8 @@
 [DESC EN]Non-player characters operate using fixed behavioral states — such as idle, patrol, chase, or attack — triggered by specific conditions. Logic follows defined transitions, without memory or adaptation.
 [NAME GE]Endlicher Zustandsautomat
 [DESC GE]NPCs verhalten sich basierend auf festen Zuständen wie „Warten“ oder „Angriff“ — Übergänge folgen festen Regeln, ohne Lernen oder Gedächtnis.
-[NAME CH]有限狀態行為
-[DESC CH]角色以固定狀態運作（待命、巡邏、攻擊等），依條件觸發轉換，無學習與記憶能力。
+[NAME CH]有限状态行为
+[DESC CH]角色按固定状态运行（待命、巡逻、攻击等），依预设条件触发状态转换，不具备学习与记忆能力。
 [NAME TU]Sonlu Durum Davranışı
 [DESC TU]NPC’ler sabit durumlardan geçer (bekleme, saldırı vb.) — tepki mantığı önceden tanımlıdır, öğrenme yoktur.
 [NAME FR]Comportement à états finis
@@ -1741,8 +1741,8 @@
 [DESC EN]AI uses tile-based routing algorithms like A* or Dijkstra to move across game maps — navigating around obstacles and calculating the shortest available path between nodes based on terrain cost and movement rules.
 [NAME GE]Pfadfindung über Gitter
 [DESC GE]KI navigiert mithilfe von Rasteralgorithmen wie A* oder Dijkstra durch die Spielwelt — Hindernisse werden umgangen, und kürzeste Wege werden berechnet.
-[NAME CH]網格尋路導航
-[DESC CH]AI運用A*、Dijkstra等演算法在地圖網格中規劃路徑，可繞過障礙並計算最短距離。
+[NAME CH]网格寻路导航
+[DESC CH]AI运用A*、Dijkstra等算法在地图网格中规划路径，可绕过障碍并计算最短路线。
 [NAME TU]Kare Tabanlı Yol Bulma
 [DESC TU]AI, A* ve Dijkstra gibi algoritmalarla haritada engelleri aşarak en uygun rotayı bulur.
 [NAME FR]Navigation par grille
@@ -1790,8 +1790,8 @@
 [DESC EN]AI behavior is controlled using decision matrices that define possible reactions to stimuli — allowing varied responses based on factors like player location, threat level, or recent actions. This enables slight adaptation without full learning systems.
 [NAME GE]Adaptive Reaktionstabellen
 [DESC GE]KI reagiert anhand von Entscheidungstabellen auf Spielereignisse — unterschiedliche Antworten je nach Bedrohung, Position oder Timing.
-[NAME CH]適應性反應表
-[DESC CH]AI透過反應矩陣根據玩家位置、威脅程度與事件狀況選擇應對方式，使行為更具彈性但仍具規則性。
+[NAME CH]自适应反应表
+[DESC CH]AI通过反应矩阵根据玩家位置、威胁程度与事件状况选择应对方式，使行为更具弹性同时保持可控规则。
 [NAME TU]Uyarlanabilir Tepki Tabloları
 [DESC TU]Yapay zeka farklı koşullara göre davranış matrisiyle tepki verir — oyuncu konumu ve tehdit seviyesine göre esnek yanıtlar sağlar.
 [NAME FR]Tableaux de réactions adaptatives
@@ -1839,8 +1839,8 @@
 [DESC EN]NPCs assess multiple actors and threats in real time — using proximity, damage potential, visibility, or aggression level to determine which target or tactic to prioritize. Enables smarter combat behavior and defensive decision-making.
 [NAME GE]Bedrohungs-Priorisierungslogik
 [DESC GE]NPCs analysieren Gegner nach Nähe, Schaden und Sichtbarkeit — Entscheidungen zur Zielwahl und Taktik basieren auf Gefahrenbewertung.
-[NAME CH]威脅優先邏輯
-[DESC CH]AI可即時分析多個目標之威脅程度，包括距離、攻擊力、是否可見等條件，以決定優先應對對象。
+[NAME CH]威胁优先级逻辑
+[DESC CH]AI可实时分析多个目标的威胁程度，综合距离、攻击力、是否可见等条件决定优先应对对象。
 [NAME TU]Tehdit Önceliklendirme Mantığı
 [DESC TU]NPC’ler tehlike düzeyine göre hedef seçimi yapar — mesafe, hasar potansiyeli ve saldırı davranışı değerlendirilir.
 [NAME FR]Logique de priorité de menace
@@ -1888,8 +1888,8 @@
 [DESC EN]AI decisions are influenced by multi-level inputs instead of strict yes/no triggers — enabling nuanced actions based on probability, confidence, or emotional states like “slightly afraid” or “mostly uncertain.” Behavior can vary even within the same scenario.
 [NAME GE]Fuzzy-Logik-Verhaltensmodellierung
 [DESC GE]KI bewertet Situationen anhand gradueller Eingaben — erlaubt variierende Aktionen je nach Wahrscheinlichkeit oder Gefühlslage wie „leicht nervös“.
-[NAME CH]模糊邏輯行為建模
-[DESC CH]AI不再以單一條件判斷，而是根據模糊程度（如稍微緊張、可能成功）來推導行動策略。
+[NAME CH]模糊逻辑行为建模
+[DESC CH]AI不再依赖单一条件判断，而是根据模糊程度（如略微紧张、可能成功）推导行动策略。
 [NAME TU]Bulanık Mantık Tepki Modellemesi
 [DESC TU]Yapay zeka tepki kararlarını ikili değil dereceye dayalı verilerle şekillendirir — belirsizlik ve duygu durumlarını dikkate alır.
 [NAME FR]Modélisation comportementale floue
@@ -1937,8 +1937,8 @@
 [DESC EN]Multiple AI agents operate with shared objectives and inter-agent awareness — issuing flank commands, line-of-sight relays, suppression orders, or fallback routines based on global squad behavior. Enables team-based tactics beyond solo reaction logic.
 [NAME GE]Taktische Truppkoordination
 [DESC GE]Mehrere KI-Einheiten agieren mit gemeinsamen Zielen und gegenseitiger Abstimmung — Flankenbewegungen, Rückzugslogik und Sichtweitergabe.
-[NAME CH]戰術小隊協作
-[DESC CH]多個AI角色具備共同目標並共享情報，可協調執行迂迴、壓制、撤退等團隊戰術。
+[NAME CH]战术小队协作
+[DESC CH]多个AI角色具备共同目标并共享情报，可协同执行迂回、压制、撤退等团队战术。
 [NAME TU]Taktiksel Takım Koordinasyonu
 [DESC TU]Birden çok AI karakteri ortak hedefle ve birbirinin pozisyonunu algılayarak taktik manevralar gerçekleştirebilir.
 [NAME FR]Coordination tactique d’escouade
@@ -1986,8 +1986,8 @@
 [DESC EN]AI behavior evolves over time by monitoring player patterns — adjusting movement, timing, countermeasures, and skill selection through feedback-driven updates to internal weights or heuristic parameters. Enables persistent adaptation across sessions.
 [NAME GE]Neuronales Lernmodul
 [DESC GE]KI analysiert Spielerverhalten und passt Aktionen über Gewichtsveränderungen und Feedbackregeln dynamisch an — Verhalten verändert sich dauerhaft.
-[NAME CH]神經式學習模組
-[DESC CH]AI根據玩家行為持續調整其反應邏輯，透過神經網路參數改變移動、施招與判斷模式，使表現逐漸進化。
+[NAME CH]神经网络学习模块
+[DESC CH]AI根据玩家行为持续调整反应逻辑，通过神经网络参数改变移动、出招与判断模式，使表现逐步进化。
 [NAME TU]Nöral Öğrenme Modülü
 [DESC TU]AI, oyuncu davranışlarına göre hareket, refleks ve karşı önlemleri zamanla uyarlayarak gelişen bir öğrenme modeli uygular.
 [NAME FR]Module d’apprentissage neuronal
@@ -2035,8 +2035,8 @@
 [DESC EN]NPCs form and revise long-term goals based on their status, environment, and relationships — pursuing needs like shelter, resources, or faction loyalty, then reprioritizing when conditions shift. Enables autonomous multi-phase behavior across persistent simulations.
 [NAME GE]Kontextabhängige Zielplanung
 [DESC GE]NPCs setzen sich langfristige Ziele abhängig von Umgebung, Rollen und Beziehungen — diese werden bei veränderten Umständen dynamisch angepasst.
-[NAME CH]情境式目標規劃
-[DESC CH]AI角色根據自身狀況、環境與關係決定長期目標並動態調整，如生存、陣營忠誠或資源管理。
+[NAME CH]情境目标规划
+[DESC CH]AI角色根据自身状态、环境与人际关系制定长期目标并动态调整，如生存、阵营忠诚或资源管理。
 [NAME TU]Bağlamsal Hedef Planlaması
 [DESC TU]NPC’ler ortam, ihtiyaç ve ilişkiler doğrultusunda uzun vadeli hedefler belirleyip güncelleyebilir — görevler aşamalı olarak değişir.
 [NAME FR]Planification d’objectifs contextuelle
@@ -2084,8 +2084,8 @@
 [DESC EN]AI agents respond not just to events, but to their own emotional context — with states like fear, joy, anger, or suspicion influencing choices, timing, and interaction style. Emotional feedback loops cause shifting priorities, risk tolerance, and social behavior over time.
 [NAME GE]Emotionsbasierte KI-Simulation
 [DESC GE]NPCs verhalten sich je nach emotionalem Zustand — Angst, Wut oder Misstrauen verändern Zielwahl, Handlungsbereitschaft und Kommunikation.
-[NAME CH]情緒驅動AI模擬
-[DESC CH]AI角色將情緒納入行為邏輯中，例如恐懼或憤怒會影響決策順序、風險偏好與互動反應。
+[NAME CH]情绪驱动AI模拟
+[DESC CH]AI角色将情绪纳入行为逻辑，例如恐惧或愤怒会影响决策顺序、风险偏好与互动反应。
 [NAME TU]Duygu Tabanlı AI Simülasyonu
 [DESC TU]NPC’ler olaylara değil, duygularına göre tepki verir — korku, öfke veya neşe eylem tercihlerini değiştirir.
 [NAME FR]Simulation émotionnelle de l’IA
@@ -2133,8 +2133,8 @@
 [DESC EN]NPCs maintain evolving relationships and reputations based on past encounters, faction alignment, and personality traits — enabling dynamic dialogue, alliances, rivalries, and memory-based decision logic. Social outcomes emerge naturally without prewritten sequences.
 [NAME GE]Prozedurale soziale Interaktion
 [DESC GE]NPCs bauen Beziehungen und Ruf dynamisch auf — basierend auf Spieleraktionen, Gruppenzugehörigkeit und Merkmalen entstehen Allianzen oder Konflikte.
-[NAME CH]程序性社交互動
-[DESC CH]AI角色根據過往互動、陣營關係與個性形成社交關係，並展現動態對話與非預設行為。
+[NAME CH]程序化社交互动
+[DESC CH]AI角色根据过往互动、阵营关系与个性建立社交联系，并展现动态对话与非预设行为。
 [NAME TU]Prosedürel Sosyal Etkileşim
 [DESC TU]NPC’ler geçmiş deneyim, taraf bağı ve kişilik doğrultusunda ilişkiler kurar — dostluk, düşmanlık ve hatırlama davranışı gelişir.
 [NAME FR]Interaction sociale procédurale
@@ -2182,8 +2182,8 @@
 [DESC EN]AI analyzes simulation-wide conditions and applies systemic adjustments — dynamically evolving faction politics, ecological cycles, market prices, or infrastructure in response to player activity, global stressors, and agent behavior. Enables non-scripted world progression with persistent consequences.
 [NAME GE]Emergente Weltanpassungssysteme
 [DESC GE]KI passt Spielsysteme dynamisch an — Politik, Ökonomie und Umwelt reagieren auf globale Zustände und Spieleraktionen.
-[NAME CH]突現式世界系統調整
-[DESC CH]AI根據遊戲整體狀況（玩家行為、角色發展、資源壓力）自動調整政治、生態與經濟系統。
+[NAME CH]涌现式世界系统适应
+[DESC CH]AI根据游戏整体局势（玩家行为、角色发展、资源压力）自动调整政治、生态与经济系统。
 [NAME TU]Ortaya Çıkan Dünya Sistemi Uyarlaması
 [DESC TU]AI, dünya simülasyonunun tüm verisini analiz ederek taraf dengesi, ekonomi ve çevre gibi sistemleri oynanışa göre uyarlayıp evrimleştirir.
 [NAME FR]Adaptation émergente des systèmes mondiaux
@@ -2231,8 +2231,8 @@
 [DESC EN]AI agents generate emergent intentions using neural networks trained on internal traits, experiences, relationships, and environmental factors — forming spontaneous goals like revenge, loyalty, migration, or trade based on memory and context. Behavior adapts over time without scripting, creating fully self-motivated actors.
 [NAME GE]Intentionsbasierte neuronale Simulation
 [DESC GE]NPCs entwickeln Ziele eigenständig anhand persönlicher Eigenschaften und Erlebnisse — etwa Rache oder Flucht — vollständig ohne feste Skripte.
-[NAME CH]意圖導向神經模擬
-[DESC CH]AI角色以個性、記憶與環境因素自主生成目標，如報仇、忠誠、遷徙或交易等，展現出不依劇本而產生的意圖驅動行為。
+[NAME CH]意图导向神经模拟
+[DESC CH]AI角色基于个性、记忆与环境自主生成意图与目标，如复仇、忠诚、迁徙或交易，呈现脱离剧本的自主行为。
 [NAME TU]Niyet Odaklı Nöral Simülasyon
 [DESC TU]NPC’ler kişilik, geçmiş ve bağlam üzerinden kendi amaçlarını üretir — bağlılık veya intikam gibi — senaryoya dayanmadan.
 [NAME FR]Simulation neuronale à intentions
@@ -2280,8 +2280,8 @@
 [DESC EN]Collision detection is handled using axis-aligned bounding rectangles — determining overlap between fixed-size boxes to simulate impact or contact. Fast and reliable, but limited to simple shapes and coarse spatial resolution.
 [NAME GE]Diskrete Kollisionsboxen
 [DESC GE]Kollisionsprüfung erfolgt durch rechteckige Begrenzungen — einfache und effiziente Methode für Kollisionserkennung.
-[NAME CH]離散碰撞箱
-[DESC CH]以軸對齊的矩形邊界偵測碰撞，效率高但無法準確處理複雜形狀。
+[NAME CH]离散碰撞箱
+[DESC CH]以轴对齐的矩形边界检测碰撞，运算效率高，但无法精确处理复杂几何形状。
 [NAME TU]Ayrık Çarpışma Kutuları
 [DESC TU]Çarpışma algılama sabit boyutlu dikdörtgen kutularla yapılır — hızlı ama şekil karmaşıklığı kısıtlıdır.
 [NAME FR]Boîtes de collision discrètes
@@ -2329,8 +2329,8 @@
 [DESC EN]Objects and characters experience simulated vertical acceleration due to gravity — enabling falling, jumping arcs, projectile descent, and ground adherence. Typically uses a constant force applied along the negative Y-axis, transforming environments into dynamic vertical spaces.
 [NAME GE]Gravitationsbasierte Bewegung
 [DESC GE]Objekte unterliegen einer konstanten Schwerkraftkraft — ermöglicht realistisches Fallen, Springen und Abprallen.
-[NAME CH]重力驅動移動
-[DESC CH]透過對物件施加持續向下的加速度模擬重力，使其能下墜、跳躍並遵循物理軌跡。
+[NAME CH]重力驱动运动
+[DESC CH]通过对物体施加持续向下的加速度模拟重力，使其能够下坠、跳跃并遵循物理轨迹。
 [NAME TU]Yerçekimine Dayalı Hareket
 [DESC TU]Cisimler düşey eksende sabit bir ivme ile hareket eder — zıplama ve düşme gibi doğal etkilere olanak sağlar.
 [NAME FR]Mouvement basé sur la gravité
@@ -2378,8 +2378,8 @@
 [DESC EN]Collision logic evaluates direct overlap between visual sprites — using bounding edges, pixel masks, or alpha channels to determine impact zones. Allows precise contact feedback for fast 2D gameplay and improves responsiveness in combat, movement, and object interaction.
 [NAME GE]Sprite-basierte Kollisionsprüfung
 [DESC GE]Treffer werden anhand von Sprite-Grafiken erkannt — entweder pixelgenau oder über Randbereiche. Erhöht Präzision bei Interaktionen.
-[NAME CH]精確精靈碰撞偵測
-[DESC CH]透過精靈圖形邊界、像素遮罩或透明區塊判斷碰撞點，提高2D遊戲的反應與打擊準度。
+[NAME CH]精灵级碰撞检测
+[DESC CH]通过精灵图形边界、像素遮罩或透明区域判断碰撞点，提高2D游戏的响应与打击精度。
 [NAME TU]Sprite Düzeyinde Çarpışma Algılama
 [DESC TU]Çarpışmalar görsel sprite’ların kenarları ya da piksel maskeleriyle değerlendirilir — hızlı ve kesin tepki sağlar.
 [NAME FR]Détection de collisions par sprite
@@ -2427,8 +2427,8 @@
 [DESC EN]Objects are treated as solid bodies with mass, velocity, and angular momentum<br>reacting to applied forces through linear and rotational motion.<br>This enables physical behaviors like bouncing, tumbling, sliding, and stacking with plausible inertia and friction, without deformation.
 [NAME GE]Einfache starre Körper-Simulation
 [DESC GE]Objekte verhalten sich wie feste Körper mit Masse und Impuls — reagieren physikalisch korrekt auf Kräfte, ohne Verformung.
-[NAME CH]基本剛體模擬
-[DESC CH]將物件視為具有質量與速度之剛體，可對外力產生線性與旋轉運動，模擬彈跳、滑動等物理效果。
+[NAME CH]基础刚体模拟
+[DESC CH]将物体视为具有质量与速度的刚体，可在外力作用下产生平动与旋转，模拟弹跳、滑动等物理效果。
 [NAME TU]Temel Katı Cisim Simülasyonu
 [DESC TU]Objeler kütle, hız ve dönme momentiyle fiziksel etkilere tepki verir — deformasyon olmadan doğal hareketler oluşur.
 [NAME FR]Simulation basique de corps rigides
@@ -2476,8 +2476,8 @@
 [DESC EN]Collision outcomes are calculated using conservation of momentum and elasticity — allowing objects to bounce, reflect, or redirect realistically after impact. <br>Supports vector-based impulse calculation, angle deflection, and frictional transfer with no energy loss in ideal cases.
 [NAME GE]Elastische Kollisionsauflösung
 [DESC GE]Kollisionen werden über Impulserhaltung und Elastizität berechnet — Objekte prallen realistisch ab. <br>Vektoren, Winkeländerung und Reibungstransfer sind unterstützt.
-[NAME CH]彈性碰撞解算
-[DESC CH]碰撞結果以動量與彈性原則推導，使物體可反彈與轉向。<br>支援向量衝量、角度偏移與理想情況下的無能量損耗。
+[NAME CH]弹性碰撞解算
+[DESC CH]按动量与弹性力学推导碰撞结果，使物体能够反弹与转向。<br>支持矢量冲量、角度偏移及理想条件下的无能量损耗。
 [NAME TU]Elastik Çarpışma Çözümlemesi
 [DESC TU]Çarpışma sonucu momentum ve elastikiyet üzerinden hesaplanır — nesneler gerçekçi şekilde seker. <br>Vektör itme, açı değişimi ve sürtünme aktarımı desteklenir.
 [NAME FR]Résolution de collision élastique
@@ -2525,8 +2525,8 @@
 [DESC EN]Physics systems apply positional and rotational constraints between connected bodies — enabling hinges, sliders, springs, and skeletal articulation. <br>Solvers dynamically calculate allowable movement ranges, stiffness, and force propagation for realistic linked motion across ragdolls, vehicles, and machinery.
 [NAME GE]Gelenk-Kontrollsysteme
 [DESC GE]Physikmodule berechnen Einschränkungen zwischen Körpern — Gelenke, Federungen und Knochenverbindungen sind möglich. <br>Bewegungsspielräume und Kraftverläufe werden dynamisch angepasst.
-[NAME CH]關節約束解算器
-[DESC CH]物理系統可於物件之間施加關節、滑軌與彈簧等約束條件，實現骨架與連接機構的真實運動。<br>動態解算允許自訂活動範圍與傳遞力道。
+[NAME CH]关节约束解算器
+[DESC CH]物理系统可在物体之间施加关节、滑轨与弹簧等约束条件，实现骨骼与连接机构的真实运动。<br>动态解算允许自定义活动范围与力的传递。
 [NAME TU]Eklem Kısıtlama Çözücüleri
 [DESC TU]Fizik sistemi cisimler arasına menteşe, yay ve kaydırma bağlantıları uygular — araçlar ve iskeletler için gerçekçi etkileşim sağlar. <br>Hareket aralığı ve kuvvet dağılımı çözülür.
 [NAME FR]Solveurs de contraintes articulaires
@@ -2574,8 +2574,8 @@
 [DESC EN]Small entities are generated at runtime from emitters and influenced by gravity, wind, and velocity — enabling visual effects like fire, smoke, rain, dust, and magic trails. <br>Particles can fade, collide, stretch, or animate, supporting high-volume simulation and layered graphical responses.
 [NAME GE]Partikelsystem mit Emission
 [DESC GE]Feine Einheiten werden dynamisch erzeugt und reagieren auf Umgebungskräfte — Flammen, Staub oder Funken entstehen. <br>Partikel können sich bewegen, verschwinden, kollidieren oder animieren.
-[NAME CH]粒子發射系統
-[DESC CH]粒子由發射器生成並受重力、風速與速度影響，用於呈現火焰、煙霧與魔法軌跡等效果。<br>支援粒子消散、碰撞、延展與動畫表現。
+[NAME CH]粒子发射系统
+[DESC CH]粒子由发射器生成并受重力、风速与速度影响，用于呈现火焰、烟雾与魔法轨迹等效果。<br>支持粒子消散、碰撞、拉伸与动画表现。
 [NAME TU]Parçacık Yayılım Sistemi
 [DESC TU]Küçük grafik öğeleri sistem üzerinden yayılarak rüzgar, yerçekimi gibi etkilere tepki verir — alev, sis, yağmur gibi görsel efektler sağlar. <br>Parçacıklar kaybolabilir, çarpışabilir veya animasyon barındırabilir.
 [NAME FR]Système de particules émissives
@@ -2623,8 +2623,8 @@
 [DESC EN]Meshes are treated as flexible entities with bend, stretch, and deformation properties — enabling realistic simulation of fabrics, tissue, and soft surfaces. <br>Systems calculate vertex-level constraints and spring forces between nodes, allowing reactive motion from wind, impact, or collision.
 [NAME GE]Stoff- und Weichkörperphysik
 [DESC GE]Netze verhalten sich flexibel — Stoffe, Haut und weiche Oberflächen reagieren physikalisch. <br>Federbasierte Kräfte und Kollisionsantworten steuern die Bewegung.
-[NAME CH]布料與軟體物理模擬
-[DESC CH]網格以可彎曲、延展與變形形式處理，可模擬布料、肌肉或軟性表面。<br>系統計算節點間之彈力與碰撞反應，對風與外力即時回應。
+[NAME CH]布料与柔体物理模拟
+[DESC CH]网格以可弯曲、拉伸和变形的方式处理，可模拟布料、肌肉或柔性表面。<br>系统计算节点间的弹力与碰撞反应，对风力与外力实时响应。
 [NAME TU]Kumaş ve Yumuşak Cisim Fiziği
 [DESC TU]Ağ yapılar esnek şekilde ele alınır — kumaşlar ve yumuşak yüzeyler realistçe bükülür. <br>Parçacıklar arasındaki yaylı bağlantılar tepkiyi oluşturur.
 [NAME FR]Physique des tissus et corps mous
@@ -2672,8 +2672,8 @@
 [DESC EN]Fluids are simulated on fixed grid cells with velocity, pressure, and density values updated over time — using Eulerian techniques to approximate flow dynamics. <br>Supports smoke, fire, water currents, and gas expansion with grid resolution governing accuracy and visual fidelity.
 [NAME GE]Euler’sche Flüssigkeitssimulation
 [DESC GE]Flüssigkeiten werden über feste Rasterzellen mit Druck- und Geschwindigkeitsfeldern simuliert — verwendet eulerische Integration. <br>Realistische Rauch-, Wasser- und Feuerverläufe sind möglich.
-[NAME CH]歐拉流體模擬
-[DESC CH]以固定網格對流體進行速度、密度與壓力更新，模擬水流、煙霧與氣體膨脹。<br>解析度越高則動態越細緻。
+[NAME CH]欧拉流体模拟
+[DESC CH]以固定网格更新流体的速度、密度与压力，模拟水流、烟雾与气体膨胀。<br>网格分辨率越高，流体动态越细腻。
 [NAME TU]Euler Akışkan Simülasyonu
 [DESC TU]Sıvılar sabit ızgara üzerinde hız ve basınç değerleriyle hesaplanır — akış davranışı euler yöntemiyle çözümlenir. <br>Hareketli duman, alev ve sıvılar gerçekçi görünür.
 [NAME FR]Simulation de fluides (Eulerienne)
@@ -2721,8 +2721,8 @@
 [DESC EN]Characters are represented as linked rigid bodies connected via joint constraints — allowing limbs and torso to react naturally to force, impact, and momentum. <br>Enables lifelike collapse, stumbling, and death animations driven by physics instead of preset sequences.
 [NAME GE]Ganzkörper-Ragdoll-Physik
 [DESC GE]Charaktere bestehen aus verbundenen Körpern, die physikalisch interagieren — realistische Stürze und Reaktionen sind möglich. <br>Kräfte beeinflussen Bewegungen in Echtzeit.
-[NAME CH]全身布偶物理
-[DESC CH]角色以多個剛體連結模擬關節與動作，可因撞擊或重力自然倒地或失衡。<br>死亡或跌倒由物理決定而非預設動畫。
+[NAME CH]全身布娃娃物理
+[DESC CH]角色通过多个刚体连接模拟关节与动作，可因撞击或重力自然倒地或失衡。<br>死亡或跌倒由物理运算决定而非预设动画。
 [NAME TU]Tam Vücut Ragdoll Fiziği
 [DESC TU]Karakterler eklemlerle bağlanmış sert cisimlerden oluşur — çarpma ve düşme doğal şekilde canlandırılır. <br>Önceden tanımlanmış değil, fiziksel tepkiyle gerçekleşir.
 [NAME FR]Physique Ragdoll Intégrale
@@ -2770,8 +2770,8 @@
 [DESC EN]Environmental conditions like temperature, wind, humidity, and atmospheric pressure influence physics and simulation — affecting object movement, terrain, particle behavior, and AI decision-making. <br>Supports heat convection, cold impact, storm systems, and dynamic wind forces across volumetric space.
 [NAME GE]Wetter- und Thermodynamik-Effekte
 [DESC GE]Temperatur, Wind und Luftdruck beeinflussen die Spielphysik — Objekte, Partikeleffekte und KI reagieren auf Klima. <br>Hitzeleitung, Kälteeinwirkung und dynamische Winde werden simuliert.
-[NAME CH]天氣與熱力效應
-[DESC CH]溫度、風速與氣壓等氣候條件可影響物理運動與模擬結果，包括風場變化與熱傳導等機制。<br>支援冷熱影響、風暴模擬與粒子反應。
+[NAME CH]天气与热力学效应
+[DESC CH]温度、风速与气压等气候条件可影响物理运动与模拟结果，包括风场变化与热传导机制。<br>支持冷热影响、风暴模拟与粒子交互。
 [NAME TU]Hava ve Termodinamik Etkiler
 [DESC TU]Sıcaklık, rüzgar ve nem fizik simülasyonunu etkiler — nesne hareketi ve ortam dinamikleri doğrudan tepki verir. <br>Sıcaklık aktarımı, fırtına oluşumu ve hacimsel rüzgar davranışı desteklenir.
 [NAME FR]Effets météorologiques et thermodynamiques
@@ -2819,8 +2819,8 @@
 [DESC EN]Land surfaces respond to weight, impact, and stress by modifying the terrain mesh — allowing depressions, craters, tracks, and compression zones to form in real time. <br>Supports persistent changes from explosions, vehicle movement, character footprints, and geological interaction.
 [NAME GE]Verformung weicher Terrainoberflächen
 [DESC GE]Gelände reagiert dynamisch auf Belastung — Spuren, Krater und Vertiefungen entstehen durch Fahrzeuge oder Explosionen. <br>Änderungen bleiben bestehen und beeinflussen das Gameplay.
-[NAME CH]軟地形變形
-[DESC CH]地形可根據壓力與碰撞即時改變網格形狀，呈現輪胎痕跡、彈坑或腳印。<br>支援永久性地貌改變與地質互動。
+[NAME CH]软地形形变
+[DESC CH]地形可根据压力与碰撞实时改变网格形状，呈现车辙、弹坑或脚印。<br>支持永久性地貌改变与地表互动。
 [NAME TU]Yumuşak Arazi Deformasyonu
 [DESC TU]Araziler ağırlık ve darbelere göre şekil değiştirir — iz, çukur ve ezilme bölgeleri gerçek zamanlı oluşur. <br>Patlamalar veya araçlar kalıcı arazi etkisi yaratır.
 [NAME FR]Déformation souple du terrain
@@ -2868,8 +2868,8 @@
 [DESC EN]Physics calculations such as collision, particle motion, cloth simulation, and force response are processed on the GPU using compute shaders — enabling massive parallelism for faster, high-fidelity simulation. <br>Supports real-time deformation, destruction, fluid flow, and interaction at far greater scale than CPU-based systems.
 [NAME GE]GPU-beschleunigte Physik
 [DESC GE]Physikberechnungen laufen über Compute-Shaders auf der GPU — parallele Verarbeitung erlaubt detaillierte Echtzeitsimulation. <br>Verformung, Zerstörung und Flüssigkeitsdynamik laufen schneller als auf der CPU.
-[NAME CH]GPU加速物理運算
-[DESC CH]透過GPU運算核心進行碰撞、粒子、布料與力反應模擬，加速計算效率並提升細節表現。<br>支援即時變形、破壞與流體運動，效能遠超過傳統CPU。
+[NAME CH]GPU加速物理运算
+[DESC CH]利用GPU计算核心执行碰撞、粒子、布料与力学反应模拟，显著提升计算效率与细节表现。<br>支持实时形变、破坏与流体运动，性能远超传统CPU。
 [NAME TU]GPU Hızlandırmalı Fizik Hesaplama
 [DESC TU]Çarpışma, kumaş ve sıvı simülasyonları GPU üzerinde hesaplanır — yüksek paralellik sayesinde hızlı ve ayrıntılı tepki sağlanır. <br>Gerçek zamanlı deformasyon ve etkileşim mümkün olur.
 [NAME FR]Physique accélérée par GPU
@@ -2917,8 +2917,8 @@
 [DESC EN]Skeleton-based characters solve multi-limb joint positions in real time by calculating inverse kinematic chains — adapting foot placement, hand reach, spine twist, and gaze targets in response to terrain or object interaction. <br>Supports multi-anchor constraint resolution with animated blending for natural movement.
 [NAME GE]Mehrkörper-Inverse-Kinematik
 [DESC GE]Charaktere berechnen Gelenkstellungen über inverse Kinematik — Arme, Beine und Blickrichtung passen sich dem Terrain an. <br>Mehrpunkt-Verankerung und fließende Animationen werden unterstützt.
-[NAME CH]多重骨骼反向運動解算
-[DESC CH]角色骨架可即時運算各部位關節位置，自動調整手足擺位、脊椎彎曲與注視方向。<br>支援多點約束與動作混合以達自然移動。
+[NAME CH]多骨骼反向运动学解算
+[DESC CH]角色骨架可实时运算各部位关节位置，自动调整手足落点、脊柱弯曲与视线方向。<br>支持多点约束与动作混合，呈现自然移动姿态。
 [NAME TU]Çoklu Beden Ters Kinematik
 [DESC TU]İskeletli karakterler, uzuv pozisyonlarını ters kinematik ile çözümler — ayak yerleşimi, sırt eğimi ve hedefe bakış ayarlanır. <br>Doğal hareket için çoklu bağ noktası ve animasyon karışımı desteklenir.
 [NAME FR]Cinématique inverse multisegment
@@ -2966,8 +2966,8 @@
 [DESC EN]Water, liquids, and viscous substances are simulated as particle groups interacting via pressure, density, and smoothing kernels — capturing splash behavior, surface tension, and fluid coherence. <br>Supports realistic flow across boundaries, real-time pouring, impact dispersion, and multi-phase liquid systems.
 [NAME GE]Flüssigkeitssimulation (SPH)
 [DESC GE]Flüssigkeiten werden als Teilchenverbund modelliert — Druck, Dichte und Glättung erzeugen realistische Spritz- und Fließbewegungen. <br>Effekte wie Schwallverhalten, Randinteraktion und Mehrphasenflüssigkeit werden unterstützt.
-[NAME CH]流體模擬（SPH粒子法）
-[DESC CH]以粒子群方式模擬水與液體流動，透過壓力與密度計算達成濺水與表面張力等效果。<br>支援邊界流動、倒液行為與多相互動液體模擬。
+[NAME CH]流体模拟（SPH粒子法）
+[DESC CH]以粒子群方式模拟水与液体流动，通过压力与密度计算实现飞溅与表面张力等效果。<br>支持边界流动、倾倒行为与多相互动液体模拟。
 [NAME TU]Akışkan Simülasyonu (SPH)
 [DESC TU]Sıvılar, birbirini etkileyen parçacıklar olarak modellenir — basınç, yoğunluk ve yüzey gerilimi gerçekçi şekilde temsil edilir. <br>Gerçek zamanlı dökülme, sıçrama ve faz geçişli sıvı davranışı desteklenir.
 [NAME FR]Simulation de fluides (SPH)
@@ -3015,8 +3015,8 @@
 [DESC EN]AI agents use trained neural networks to forecast movement paths based on terrain, intent, prior behavior, and environmental cues — dynamically selecting future positions and motion styles with contextual accuracy. <br>Supports seamless animation blending, obstacle avoidance, path prediction, and terrain-adaptive gait cycles.
 [NAME GE]Neuronale Bewegungsprognose
 [DESC GE]KI sagt zukünftige Bewegungen durch neuronale Modelle voraus — Gelände, Absichten und frühere Muster fließen ein. <br>Nahtlose Animationen, Hindernisvermeidung und realistische Gangarten werden unterstützt.
-[NAME CH]神經式動作預測
-[DESC CH]AI透過神經網路根據地形、意圖與行為紀錄預測角色移動路徑與動作樣式。<br>支援動畫銜接、障礙閃避與依地形調整的步態切換。
+[NAME CH]神经网络动作预测
+[DESC CH]AI通过神经网络结合地形、意图与行为记录预测角色移动路径与动作模式。<br>支持动画衔接、障碍闪避及随地形自适应的步态切换。
 [NAME TU]Nöral Hareket Tahmini
 [DESC TU]AI, eğitimli ağlar ile arazi ve niyetlere göre hareketi tahmin eder — geçmiş davranıştan öğrenerek pozisyon ve stil seçer. <br>Engel aşma, yol öngörüsü ve animasyon geçişleri desteklenir.
 [NAME FR]Prédiction de mouvement neuronale
@@ -3064,8 +3064,8 @@
 [DESC EN]Character motion incorporates dynamic muscle models that simulate contraction, stretch, tension, and fatigue across anatomical zones — producing weight-bearing posture, limb acceleration, and organic movement responses. <br>Supports tissue elasticity, joint torque feedback, load balancing, and biologically plausible motion arcs.
 [NAME GE]Echtzeit-Muskel-Simulation
 [DESC GE]Bewegungen basieren auf simulierten Muskelmodellen — inklusive Kontraktion, Spannung und Ermüdung. <br>Realistische Körperhaltung, Gelenkdrehmomente und Muskelreaktionen werden berechnet.
-[NAME CH]即時肌肉模擬
-[DESC CH]角色動作整合肌肉動態模型，模擬收縮、拉伸與疲勞等生理反應。<br>支援組織彈性、關節力矩回饋與真實動作軌跡。
+[NAME CH]实时肌肉模拟
+[DESC CH]角色动作整合肌肉动力学模型，模拟收缩、拉伸与疲劳等生理反应。<br>支持组织弹性、关节力矩反馈与真实动作轨迹。
 [NAME TU]Gerçek Zamanlı Kas Simülasyonu
 [DESC TU]Hareketler kas kasılması ve yorulma gibi biyolojik modellerle işlenir — vücut tepkisi daha doğal hale gelir. <br>Geleneksel fizik yerine anatomik etkileşim kullanılır.
 [NAME FR]Simulation musculaire en temps réel
@@ -3113,8 +3113,8 @@
 [DESC EN]Agent movement is influenced by local forces, pathfinding fields, and avoidance behaviors — simulating crowd pressure, social space, bottlenecks, and flowing traffic. <br>Supports real-time density adjustment, terrain adaptation, directional bias, and emergent path correction.
 [NAME GE]Physikbasierte Menschenmengen-Dynamik
 [DESC GE]Charaktere folgen sozialen Kräften und vermeiden Hindernisse — Massenverhalten, Engstellen und Gruppendruck entstehen organisch. <br>Unterstützt Dichteanpassung, Richtungspräferenzen und Terrainreaktion.
-[NAME CH]物理式群體動態模擬
-[DESC CH]角色移動受局部力場與社交空間影響，可模擬人群密度、瓶頸擁擠與動態路線選擇。<br>支援即時密度調整、地形反應與方向偏好。
+[NAME CH]基于物理的群体动态模拟
+[DESC CH]角色移动受局部力场与社交距离影响，可模拟人群密度、瓶颈拥挤与动态路径选择。<br>支持实时密度调整、地形响应与方向偏好。
 [NAME TU]Fizik Tabanlı Kalabalık Dinamiği
 [DESC TU]Ajanlar etrafındaki kuvvetlere, yönelimlere ve kaçınma davranışlarına göre hareket eder — sıkışıklık, yoğunluk ve sosyal alanlar simüle edilir. <br>Yoğunluk ayarı, arazi uyumu ve yönsel tercih desteklenir.
 [NAME FR]Dynamique des foules basée sur la physique
@@ -3211,8 +3211,8 @@
 [DESC EN]Ambient audio is generated and modulated dynamically by AI systems — shifting tone, density, and instrumentation in response to game events, player behavior, or emotional cues.
 [NAME GE]Adaptive Klanglandschaften
 [DESC GE]Umgebungsgeräusche werden von KI dynamisch generiert und angepasst — je nach Spielverlauf, Verhalten oder emotionaler Stimmung.
-[NAME CH]自適應環境音效
-[DESC CH]背景音效由AI根據遊戲事件與玩家行為即時生成與調整，包括音色、層次與情緒氛圍等。
+[NAME CH]自适应环境音效
+[DESC CH]背景音效由AI根据游戏事件与玩家行为实时生成和调整，涵盖音色、层次与情绪氛围。
 [NAME TU]Uyarlanabilir Ses Manzaraları
 [DESC TU]Ortam sesleri yapay zeka tarafından olaylara, oyuncuya ve ruh haline göre uyarlanır — yoğunluk ve enstrümantasyon dinamik olarak değişir.
 [NAME FR]Paysages sonores adaptatifs
@@ -3260,8 +3260,8 @@
 [DESC EN]Audio playback is shaped by neural models trained on individual listening profiles — adapting frequency balance, spatial placement, and sonic emphasis in real time based on biological feedback, hearing characteristics, and emotional state.
 [NAME GE]Neuronale Audiopersonalisierung
 [DESC GE]Wiedergabe wird von neuronalen Modellen personalisiert — Frequenzprofil, Raumklang und Klanggewichtung passen sich biologischem Feedback und Emotion an.
-[NAME CH]神經音訊個人化調整
-[DESC CH]藉由神經模型即時依照使用者聽覺特徵、生理反應與情緒狀態進行音訊平衡與空間配置調整。
+[NAME CH]神经音频个性化调整
+[DESC CH]借助神经网络模型，根据用户听觉特征、生理反应与情绪状态实时优化音频平衡与空间配置。
 [NAME TU]Nöral Ses Kişiselleştirmesi
 [DESC TU]Dinleme biçimi, biyolojik geri bildirim ve duygu durumuna göre nöral ağlar sesin yerleşimi ve dengelerini dinamik biçimde ayarlar.
 [NAME FR]Personnalisation audio neuronale
