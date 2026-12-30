@@ -3,6 +3,24 @@ BepInEx/plugins/HolyExpansion/cache/
 BepInEx/LogOutput.log
 *.log
 
+# Private game data, local tools and debugging output
+**/BepInEx/config/
+**/BepInEx/cache/
+**/HolyExpansion/cache/
+MGT2Profiles/
+*_Saves/
+*.cfg
+*.sav
+*.bak
+*.tmp
+*.pdb
+*.dmp
+.env
+.env.*
+profile.id
+MGT2_Profile.dll
+ZZ_MGT2_LocalChecks.dll
+
 # OS / Editor junk
 .DS_Store
 Thumbs.db

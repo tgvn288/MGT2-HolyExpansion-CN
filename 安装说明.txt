@@ -19,14 +19,20 @@ HolyExpansion 1.20.2 全汉化独立版 — 纯净版（简体中文）
    · 1.20.2 硬编码英文自动汉化（笔记本机身名、PC 机箱名、NPC 厂商独占名）
    · 自动修复 RealismMod 路径下的真实平台图标与硬件外壳图标重定向，防止出现 missing.png
    · 修复关闭 MMO 版本时的界面排版偏移
-   · 本版本完全不改动任何原版数值、AI 机制或经济平衡，保持原汁原味
+   · 沿用原版经营机制，包含公共数据和兼容修复
 5. ConfigurationManager.dll（游戏内按 F1 可随时打开全中文配置面板）
+6. HolyExpansion.CN.Fixes.dll v1.0.0（颁奖礼保存、标签读取、平台销量与图标裁切修复）
+
+【升级与存档】
+本次使用新的类型、授权与平台数据，建议开新局。旧档中的授权条目可能错位，请先单独备份，再决定是否继续旧局。
+升级时同时更新 HolyExpansion 目录和 HolyExpansion.CN.Fixes.dll。仅更新中文补丁会漏掉数据修复和颁奖礼保存修复。
+本包不含配置和存档，也不会改变存档路径。
 
 【安装方法】
-1. 确保游戏已安装 BepInEx 5（x86 32 位版本，游戏根目录已有 winhttp.dll 与 BepInEx\core）。
-2. 若之前装过旧版 HolyExpansion，请先删除游戏目录 BepInEx\plugins\HolyExpansion 文件夹（含 cache 缓存），以免残留旧缓存。
-3. 将本压缩包内的 BepInEx 文件夹直接复制到游戏根目录（Mad Games Tycoon 2\）合并覆盖即可。
-4. 启动游戏后将语言选为「简体中文」，按 F1 可随时开关各项子系统。
+1. 退出游戏，确认已安装 BepInEx 5 x86（32 位），游戏根目录已有 winhttp.dll 和 BepInEx\core。
+2. 从旧版升级时，先把游戏目录下原有的 BepInEx\plugins\HolyExpansion 文件夹移到游戏目录外，防止旧缓存残留。
+3. 将完整包中的 BepInEx 文件夹复制到游戏根目录并合并。
+4. 启动游戏并选择简体中文，按 F1 可查看配置。
 
-【如需 AI 增强与数字商店一键续约功能】
-可下载同版本的 HolyExpansion_1.20.2_CN_AI_Enhanced.zip，或仅替换 BepInEx\plugins\000_HolyExpansion_BepInEx_CN.dll 即可无缝切换。
+【增强版】
+如需 AI 商业扩展与数字商店一键续约，可按增强补丁说明覆盖同名中文 DLL。请勿将两份中文补丁改名后同时加载。
