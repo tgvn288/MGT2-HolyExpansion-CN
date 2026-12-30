@@ -22,7 +22,7 @@
 | **AI 实验室扩展**：Scaling Law、4 款新一代 GPU 机柜与精密空调、7 项 AI 科技、2026 现实 13 强竞品、4 标签商业中心（双轨旗舰+Flash、四档分级订阅、个人/开发者 API、跨行业企业自动周结 API、游戏厂商专线 B2B） | — | ✅（F1 可按项开关） |
 | **平衡性微调滑块**：盗版/破解/模拟器、市场饱和度基数归一化、开发工期兼容修复 | — | ✅（F1 可按项调节） |
 
-> 提示：两个版本的 `HolyExpansion` 核心资源完全一致，区别仅在于 `BepInEx/plugins/000_HolyExpansion_BepInEx_CN.dll`（纯净版为 `v1.4.0`，增强版为 `v1.10.0`），随时可以直接替换该 DLL 互相切换。
+> 提示：两个版本的 `HolyExpansion` 核心资源完全一致，区别仅在于 `BepInEx/plugins/000_HolyExpansion_BepInEx_CN.dll`（纯净版为 `v1.4.1`，增强版为 `v1.10.1`），随时可以直接替换该 DLL 互相切换。
 
 ---
 
@@ -41,12 +41,17 @@
 - **修复多处硬件特性漏翻与错翻**：
   - `HardwareFeatures.txt`：修正「向上支持」→「向下兼容」、「无线手柄支持」→「遥控器支持」、补全未翻译的「多显示器支持」及「Bluetooth」→「蓝牙」、修复「局域网连接」误用无线网络说明与「电池管理」误用加速度计说明的错位问题。
   - `Hardware.txt`：补全 32 项主机/掌机外壳（`家用主机外壳 [1..16]`、`掌机外壳 [1..16]`）以及「现代手柄6型」「苹果 III 散热机身」的中文名称。
-- **补丁级硬编码英文修复（`V1202HardcodedCnPatch`）**：自动在中文模式下汉化 DLL 内硬编码的「笔记本机身」「PC 机箱」名称以及第三方 NPC 厂商独占显示名。
+- **修复上游百科数据表 Bug**：
+  - `world/DATA/Platforms.txt`：补齐 `Nintendo DS`（`[DATE END]DEC 2013`）与 `Nintendo 3DS`（`[DATE END]SEP 2020`）漏写的退市日期，解决 2018 年后老掌机永不退市、2.3 亿装机长期稀释新掌机/自研掌机市占率的问题。
+  - `world/DATA/NpcEngines.txt`：修复 2 组重复引擎 ID（`Construct` 重复占用 `51` → 改至空缺位 `61`；`Phaser 2` 重复占用 `86` → 改至空缺位 `122`），消除存档/按 ID 查找引擎时的碰撞覆盖；并将 42 处西里尔字母误拼的 `[DАTE]` 统一规范为标准 ASCII `[DATE]`。
+- **补丁级硬编码英文与细节修复**：
+  - 自动在中文模式下汉化 DLL 内硬编码的「笔记本机身」「PC 机箱」名称以及第三方 NPC 厂商独占显示名（`V1202HardcodedCnPatch`）。
+  - 增强版 `v1.10.1` 额外修复：云游戏空闲 GPU 算力计算补扣 AI 工具占用（`AiTools.PowerInUse`）、跨存档/开新档自动重置数字商店一键续约窗口参数、以及对常见第三方 Mod（如 `MGT_MODPackage`、`dybhkc` 杂项修改）潜在的空指针/越界/续作清零前作 DLC 数 Bug 提供无侵入自动保护。
 - **F1 配置菜单 100% 汉化**：同步 1.20.2 新增的「独家发行合同」「厂商独占发行」两项配置，全部 48 项开关 / 144 条配置文本全覆盖。
 
 ---
 
-## AI 增强 + 一键续约版附加功能说明（`v1.10.0`）
+## AI 增强 + 一键续约版附加功能说明（`v1.10.1`）
 
 若选择下载 `HolyExpansion_1.20.2_CN_AI_Enhanced.zip`（或用仓库内 `AI与一键续约增强补丁/BepInEx/plugins/000_HolyExpansion_BepInEx_CN.dll` 覆盖纯净版同名 DLL），将额外解锁以下模块（全部支持按 `F1` 实时开关与微调）：
 
@@ -82,11 +87,11 @@
 ```text
 ├── BepInEx/
 │   └── plugins/
-│       ├── 000_HolyExpansion_BepInEx_CN.dll         # 纯净中文与 F1 配置汉化补丁 (v1.4.0)
+│       ├── 000_HolyExpansion_BepInEx_CN.dll         # 纯净中文与 F1 配置汉化补丁 (v1.4.1)
 │       ├── ConfigurationManager.dll                 # F1 游戏内配置面板
 │       └── HolyExpansion/                           # HolyExpansion 1.20.2 本体与全汉化资源
 ├── AI与一键续约增强补丁/
-│   ├── BepInEx/plugins/000_HolyExpansion_BepInEx_CN.dll  # AI 商业扩展 + 一键续约增强补丁 (v1.10.0)
+│   ├── BepInEx/plugins/000_HolyExpansion_BepInEx_CN.dll  # AI 商业扩展 + 一键续约增强补丁 (v1.10.1)
 │   └── 增强补丁说明.txt
 ├── 安装说明.txt
 └── README.md

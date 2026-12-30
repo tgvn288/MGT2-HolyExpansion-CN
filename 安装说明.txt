@@ -1,5 +1,5 @@
 HolyExpansion 1.20.2 全汉化独立版 — 纯净版（简体中文）
-整理日期：2026-12-30
+整理日期：2026-12-31
 
 【包含内容】
 1. HolyExpansion 1.20.2（Version 5）本体及全部 1,222 张资源图标/截图（含 54 套全新随年代演进硬件外观图）
@@ -12,7 +12,9 @@ HolyExpansion 1.20.2 全汉化独立版 — 纯净版（简体中文）
    · 全面清理 world/DATA/EngineFeatures.txt（46 项引擎特性 90 行）、HardwareFeatures.txt、Platforms.txt、Publisher.txt 中历史遗留的繁体字与港台术语
    · 修复 HardwareFeatures.txt 中「向上支持→向下兼容」「无线手柄→遥控器」「多显示器支持漏翻」「局域网连接与电池管理说明错位」等问题
    · 补全 Hardware.txt 中 32 项主机/掌机外壳及「现代手柄6型」「苹果 III 散热机身」中文名称
-4. 纯净中文与兼容补丁（000_HolyExpansion_BepInEx_CN.dll v1.4.0）：
+   · 修复 world/DATA/Platforms.txt 中 Nintendo DS（补 DEC 2013）与 Nintendo 3DS（补 SEP 2020）漏写退市日期导致永久稀释掌机市占率的上游 Bug
+   · 修复 world/DATA/NpcEngines.txt 中 2 组重复引擎 ID（51→61 / 86→122）与 42 处西里尔字母 [DАTE] 拼写错误
+4. 纯净中文与兼容补丁（000_HolyExpansion_BepInEx_CN.dll v1.4.1）：
    · F1 配置菜单 100% 简体中文（覆盖全部 48 项开关 / 144 条配置文本）
    · 1.20.2 硬编码英文自动汉化（笔记本机身名、PC 机箱名、NPC 厂商独占名）
    · 自动修复 RealismMod 路径下的真实平台图标与硬件外壳图标重定向，防止出现 missing.png
